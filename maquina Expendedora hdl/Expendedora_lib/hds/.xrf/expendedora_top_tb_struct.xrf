@@ -1,0 +1,134 @@
+DESIGN @expendedora_@top_tb
+VIEW symbol.sb
+NO_GRAPHIC 0
+DESIGN @expendedora_@top_tb
+VIEW symbol.sb
+GRAPHIC 50,0 8 0 
+DESIGN @expendedora_@top_tb
+VIEW symbol.sb
+GRAPHIC 1,0 11 0 
+DESIGN @expendedora_@top_tb
+VIEW symbol.sb
+GRAPHIC 1,0 12 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 15
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 193,0 24 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 31
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 0,0 34 2 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 75,0 39 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 51,0 40 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 43,0 41 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 67,0 42 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 59,0 43 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 364,0 44 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 45
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 46
+LIBRARY Expendedora_lib
+DESIGN @expendedora_@top
+VIEW struct
+GRAPHIC 699,0 48 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 140,0 50 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 125,0 51 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 120,0 52 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 497,0 53 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 135,0 54 0 
+DESIGN @expendedora_@top
+VIEW symbol.sb
+GRAPHIC 130,0 55 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 91,0 58 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 109,0 60 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 101,0 61 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 133,0 62 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 125,0 63 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 117,0 64 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 141,0 65 0 
+LIBRARY Expendedora_lib
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 68
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 699,0 71 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 91,0 72 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 75
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 77
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 699,0 79 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 77,0 81 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 69,0 82 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 61,0 83 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 85,0 84 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 53,0 85 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 45,0 86 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+GRAPHIC 91,0 88 0 
+DESIGN @expendedora_@top_tb
+VIEW struct.bd
+NO_GRAPHIC 98

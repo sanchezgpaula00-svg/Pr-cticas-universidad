@@ -1,0 +1,1 @@
+ -L Expendedora_lib -L vectores -l transcript.txt -i -t ns -multisource_delay latest +typdelays Expendedora_lib.Expendedora_Top_tb(struct)

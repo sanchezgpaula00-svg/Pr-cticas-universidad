@@ -1,0 +1,133 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Sistemas Empotrados\Expendedora\Expendedora_lib\work
+T_opt
+VTbjN]jMIg3gHOOQbVZhg[0
+04 18 6 work expendedora_top_tb struct 1
+=1-2025640c37de-5bc83ca9-c2-7ac
+o-quiet +acc -auto_acc_if_foreign -work Expendedora_lib -L Expendedora_lib -L vectores
+n@_opt
+Z1 OL;O;10.1c;51
+T_opt1
+VSZUfJ>I7Q5<zjPbL]8gDX1
+04 22 6 work expendedora_top_tester struct 1
+=1-2025640c37de-5bc83bb8-374-1398
+o-quiet +acc -auto_acc_if_foreign -work Expendedora_lib -L vectores -L Expendedora_lib
+n@_opt1
+R1
+Z2 dC:\Sistemas Empotrados\Expendedora\Expendedora_lib\work
+Eexpendedora_top
+Z3 w1539845678
+Z4 DPx4 ieee 15 std_logic_arith 0 22 4`Y?g_lkdn;7UL9IiJck01
+Z5 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z6 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+R2
+Z7 8C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_struct.vhd
+Z8 FC:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_struct.vhd
+l0
+L13
+VdOYS:EG1CH;b5N<N0ESQ40
+Z9 OL;C;10.1c;51
+32
+Z10 !s108 1539849278.960000
+Z11 !s90 -work|Expendedora_lib|-nologo|-f|C:/Users/puesto3/AppData/Local/Temp/Files0|
+Z12 !s107 C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tb_struct.vhd|C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_struct.vhd|
+Z13 o-work Expendedora_lib -nologo
+Z14 tExplicit 1
+!s100 ^UbY_lhFGKflIc;fEbcJ12
+!i10b 1
+Astruct
+DEx4 work 15 expendedora_top 0 22 dOYS:EG1CH;b5N<N0ESQ40
+R4
+R5
+R6
+l64
+L41
+V1IX@i_aefg[FaJ0>5h9B]3
+R9
+32
+R10
+R11
+R12
+R13
+R14
+!s100 ^@RnT6[P3gj@bd3i3U54^0
+!i10b 1
+Eexpendedora_top_tb
+Z15 w1539845776
+R2
+Z16 8C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tb_struct.vhd
+Z17 FC:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tb_struct.vhd
+l0
+L11
+Vd_WDoZziF=Slm<]fGAYC=2
+R9
+32
+Z18 !s108 1539849376.840000
+R11
+Z19 !s107 C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tb_struct.vhd|C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tester_struct.vhd|
+R13
+R14
+!s100 o^W@jk]35i4Sgz]A4?Q8?3
+!i10b 1
+Astruct
+DEx15 expendedora_lib 22 expendedora_top_tester 0 22 gaAj<Yi0_A_I9PC4_?O^;1
+DEx15 expendedora_lib 15 expendedora_top 0 22 dOYS:EG1CH;b5N<N0ESQ40
+DEx4 work 18 expendedora_top_tb 0 22 d_WDoZziF=Slm<]fGAYC=2
+Z20 DPx8 vectores 6 vectio 0 22 bML6L;3o@dS6Zm]MHRnYD0
+R4
+R5
+R6
+l77
+L35
+VJ1PSPA0aKGDK<Vk105ES_3
+R9
+32
+R18
+R11
+R19
+R13
+R14
+!s100 Oe3`?7BNFPWVEoWA]JUE?1
+!i10b 1
+Eexpendedora_top_tester
+Z21 w1539845765
+R20
+R4
+R5
+R6
+R2
+Z22 8C:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tester_struct.vhd
+Z23 FC:/Sistemas Empotrados/Expendedora/Expendedora_lib/hdl/expendedora_top_tester_struct.vhd
+l0
+L17
+VgaAj<Yi0_A_I9PC4_?O^;1
+R9
+32
+R18
+R11
+R19
+R13
+R14
+!s100 J;[EBohA9k;>A`hS3;FeP3
+!i10b 1
+Astruct
+R20
+DEx4 work 22 expendedora_top_tester 0 22 gaAj<Yi0_A_I9PC4_?O^;1
+R4
+R5
+R6
+l53
+L45
+Ve73_1PT>jzWbdj7U`CAHe3
+R9
+32
+R18
+R11
+R19
+R13
+R14
+!s100 Kg`_>BQYZFQ?W2a6:h@eY2
+!i10b 1

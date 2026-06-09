@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+dC:\Sistemas Empotrados\divisor
+Pvectio
+Z0 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z1 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+w1019834458
+Z2 dC:\MentorGraphics\HDS_2012.1\hdl_libs\vectores\work
+8C:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio.vhd
+FC:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio.vhd
+l0
+L5
+VbML6L;3o@dS6Zm]MHRnYD0
+Z3 OL;C;10.1c;51
+32
+b1
+Z4 !s108 1539848377.856000
+Z5 !s90 -work|vectores|-nologo|-f|C:/Users/puesto3/AppData/Local/Temp/Files1|
+Z6 !s107 C:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio_body.vhd|C:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio.vhd|
+Z7 o-work vectores -nologo
+Z8 tExplicit 1
+!s100 1@@RMi396eFizAnOBL;Ha3
+!i10b 1
+Bbody
+DPx4 work 6 vectio 0 22 bML6L;3o@dS6Zm]MHRnYD0
+Z9 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+R1
+w1019834746
+8C:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio_body.vhd
+FC:/MentorGraphics/HDS_2012.1/hdl_libs/vectores/hdl/vectio_body.vhd
+l0
+L1
+VzcjA`G8f?Kb?nABF`0kGS2
+!s100 3UJK_L;XzPA<H7B>Y2TKL1
+R3
+32
+R4
+R5
+R6
+R7
+R8
+nbody
+!i10b 1

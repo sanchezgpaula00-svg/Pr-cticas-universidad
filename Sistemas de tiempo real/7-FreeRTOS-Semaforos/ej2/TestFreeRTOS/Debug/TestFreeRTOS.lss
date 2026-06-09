@@ -1,0 +1,3997 @@
+
+TestFreeRTOS.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         0000000c  00800100  00001fe4  00002078  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         00001fe4  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000640  0080010c  0080010c  00002084  2**0
+                  ALLOC
+  3 .comment      00000060  00000000  00000000  00002084  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  000020e4  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000330  00000000  00000000  00002124  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00002573  00000000  00000000  00002454  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00000737  00000000  00000000  000049c7  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   00002487  00000000  00000000  000050fe  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  00000bdc  00000000  00000000  00007588  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    000011d3  00000000  00000000  00008164  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    000018db  00000000  00000000  00009337  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 000002d0  00000000  00000000  0000ac12  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+       0:	0c 94 34 00 	jmp	0x68	; 0x68 <__ctors_end>
+       4:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+       8:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+       c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      10:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      14:	0c 94 a1 0f 	jmp	0x1f42	; 0x1f42 <__vector_5>
+      18:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      1c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      20:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      24:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      28:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      2c:	0c 94 06 05 	jmp	0xa0c	; 0xa0c <__vector_11>
+      30:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      34:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      38:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      3c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      40:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      44:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      48:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      4c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      50:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      54:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      58:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      5c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      60:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+      64:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+
+00000068 <__ctors_end>:
+      68:	11 24       	eor	r1, r1
+      6a:	1f be       	out	0x3f, r1	; 63
+      6c:	cf ef       	ldi	r28, 0xFF	; 255
+      6e:	d8 e0       	ldi	r29, 0x08	; 8
+      70:	de bf       	out	0x3e, r29	; 62
+      72:	cd bf       	out	0x3d, r28	; 61
+
+00000074 <__do_copy_data>:
+      74:	11 e0       	ldi	r17, 0x01	; 1
+      76:	a0 e0       	ldi	r26, 0x00	; 0
+      78:	b1 e0       	ldi	r27, 0x01	; 1
+      7a:	e4 ee       	ldi	r30, 0xE4	; 228
+      7c:	ff e1       	ldi	r31, 0x1F	; 31
+      7e:	02 c0       	rjmp	.+4      	; 0x84 <__do_copy_data+0x10>
+      80:	05 90       	lpm	r0, Z+
+      82:	0d 92       	st	X+, r0
+      84:	ac 30       	cpi	r26, 0x0C	; 12
+      86:	b1 07       	cpc	r27, r17
+      88:	d9 f7       	brne	.-10     	; 0x80 <__do_copy_data+0xc>
+
+0000008a <__do_clear_bss>:
+      8a:	27 e0       	ldi	r18, 0x07	; 7
+      8c:	ac e0       	ldi	r26, 0x0C	; 12
+      8e:	b1 e0       	ldi	r27, 0x01	; 1
+      90:	01 c0       	rjmp	.+2      	; 0x94 <.do_clear_bss_start>
+
+00000092 <.do_clear_bss_loop>:
+      92:	1d 92       	st	X+, r1
+
+00000094 <.do_clear_bss_start>:
+      94:	ac 34       	cpi	r26, 0x4C	; 76
+      96:	b2 07       	cpc	r27, r18
+      98:	e1 f7       	brne	.-8      	; 0x92 <.do_clear_bss_loop>
+      9a:	0e 94 4b 0f 	call	0x1e96	; 0x1e96 <main>
+      9e:	0c 94 f0 0f 	jmp	0x1fe0	; 0x1fe0 <_exit>
+
+000000a2 <__bad_interrupt>:
+      a2:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+000000a6 <vListInitialise>:
+      a6:	cf 93       	push	r28
+      a8:	df 93       	push	r29
+      aa:	00 d0       	rcall	.+0      	; 0xac <vListInitialise+0x6>
+      ac:	cd b7       	in	r28, 0x3d	; 61
+      ae:	de b7       	in	r29, 0x3e	; 62
+      b0:	9a 83       	std	Y+2, r25	; 0x02
+      b2:	89 83       	std	Y+1, r24	; 0x01
+      b4:	89 81       	ldd	r24, Y+1	; 0x01
+      b6:	9a 81       	ldd	r25, Y+2	; 0x02
+      b8:	9c 01       	movw	r18, r24
+      ba:	2d 5f       	subi	r18, 0xFD	; 253
+      bc:	3f 4f       	sbci	r19, 0xFF	; 255
+      be:	89 81       	ldd	r24, Y+1	; 0x01
+      c0:	9a 81       	ldd	r25, Y+2	; 0x02
+      c2:	fc 01       	movw	r30, r24
+      c4:	32 83       	std	Z+2, r19	; 0x02
+      c6:	21 83       	std	Z+1, r18	; 0x01
+      c8:	89 81       	ldd	r24, Y+1	; 0x01
+      ca:	9a 81       	ldd	r25, Y+2	; 0x02
+      cc:	2f ef       	ldi	r18, 0xFF	; 255
+      ce:	3f ef       	ldi	r19, 0xFF	; 255
+      d0:	fc 01       	movw	r30, r24
+      d2:	34 83       	std	Z+4, r19	; 0x04
+      d4:	23 83       	std	Z+3, r18	; 0x03
+      d6:	89 81       	ldd	r24, Y+1	; 0x01
+      d8:	9a 81       	ldd	r25, Y+2	; 0x02
+      da:	9c 01       	movw	r18, r24
+      dc:	2d 5f       	subi	r18, 0xFD	; 253
+      de:	3f 4f       	sbci	r19, 0xFF	; 255
+      e0:	89 81       	ldd	r24, Y+1	; 0x01
+      e2:	9a 81       	ldd	r25, Y+2	; 0x02
+      e4:	fc 01       	movw	r30, r24
+      e6:	36 83       	std	Z+6, r19	; 0x06
+      e8:	25 83       	std	Z+5, r18	; 0x05
+      ea:	89 81       	ldd	r24, Y+1	; 0x01
+      ec:	9a 81       	ldd	r25, Y+2	; 0x02
+      ee:	9c 01       	movw	r18, r24
+      f0:	2d 5f       	subi	r18, 0xFD	; 253
+      f2:	3f 4f       	sbci	r19, 0xFF	; 255
+      f4:	89 81       	ldd	r24, Y+1	; 0x01
+      f6:	9a 81       	ldd	r25, Y+2	; 0x02
+      f8:	fc 01       	movw	r30, r24
+      fa:	30 87       	std	Z+8, r19	; 0x08
+      fc:	27 83       	std	Z+7, r18	; 0x07
+      fe:	89 81       	ldd	r24, Y+1	; 0x01
+     100:	9a 81       	ldd	r25, Y+2	; 0x02
+     102:	fc 01       	movw	r30, r24
+     104:	10 82       	st	Z, r1
+     106:	00 00       	nop
+     108:	0f 90       	pop	r0
+     10a:	0f 90       	pop	r0
+     10c:	df 91       	pop	r29
+     10e:	cf 91       	pop	r28
+     110:	08 95       	ret
+
+00000112 <vListInitialiseItem>:
+     112:	cf 93       	push	r28
+     114:	df 93       	push	r29
+     116:	00 d0       	rcall	.+0      	; 0x118 <vListInitialiseItem+0x6>
+     118:	cd b7       	in	r28, 0x3d	; 61
+     11a:	de b7       	in	r29, 0x3e	; 62
+     11c:	9a 83       	std	Y+2, r25	; 0x02
+     11e:	89 83       	std	Y+1, r24	; 0x01
+     120:	89 81       	ldd	r24, Y+1	; 0x01
+     122:	9a 81       	ldd	r25, Y+2	; 0x02
+     124:	fc 01       	movw	r30, r24
+     126:	11 86       	std	Z+9, r1	; 0x09
+     128:	10 86       	std	Z+8, r1	; 0x08
+     12a:	00 00       	nop
+     12c:	0f 90       	pop	r0
+     12e:	0f 90       	pop	r0
+     130:	df 91       	pop	r29
+     132:	cf 91       	pop	r28
+     134:	08 95       	ret
+
+00000136 <vListInsertEnd>:
+     136:	cf 93       	push	r28
+     138:	df 93       	push	r29
+     13a:	00 d0       	rcall	.+0      	; 0x13c <vListInsertEnd+0x6>
+     13c:	00 d0       	rcall	.+0      	; 0x13e <vListInsertEnd+0x8>
+     13e:	00 d0       	rcall	.+0      	; 0x140 <vListInsertEnd+0xa>
+     140:	cd b7       	in	r28, 0x3d	; 61
+     142:	de b7       	in	r29, 0x3e	; 62
+     144:	9c 83       	std	Y+4, r25	; 0x04
+     146:	8b 83       	std	Y+3, r24	; 0x03
+     148:	7e 83       	std	Y+6, r23	; 0x06
+     14a:	6d 83       	std	Y+5, r22	; 0x05
+     14c:	8b 81       	ldd	r24, Y+3	; 0x03
+     14e:	9c 81       	ldd	r25, Y+4	; 0x04
+     150:	fc 01       	movw	r30, r24
+     152:	81 81       	ldd	r24, Z+1	; 0x01
+     154:	92 81       	ldd	r25, Z+2	; 0x02
+     156:	9a 83       	std	Y+2, r25	; 0x02
+     158:	89 83       	std	Y+1, r24	; 0x01
+     15a:	8d 81       	ldd	r24, Y+5	; 0x05
+     15c:	9e 81       	ldd	r25, Y+6	; 0x06
+     15e:	29 81       	ldd	r18, Y+1	; 0x01
+     160:	3a 81       	ldd	r19, Y+2	; 0x02
+     162:	fc 01       	movw	r30, r24
+     164:	33 83       	std	Z+3, r19	; 0x03
+     166:	22 83       	std	Z+2, r18	; 0x02
+     168:	89 81       	ldd	r24, Y+1	; 0x01
+     16a:	9a 81       	ldd	r25, Y+2	; 0x02
+     16c:	fc 01       	movw	r30, r24
+     16e:	24 81       	ldd	r18, Z+4	; 0x04
+     170:	35 81       	ldd	r19, Z+5	; 0x05
+     172:	8d 81       	ldd	r24, Y+5	; 0x05
+     174:	9e 81       	ldd	r25, Y+6	; 0x06
+     176:	fc 01       	movw	r30, r24
+     178:	35 83       	std	Z+5, r19	; 0x05
+     17a:	24 83       	std	Z+4, r18	; 0x04
+     17c:	89 81       	ldd	r24, Y+1	; 0x01
+     17e:	9a 81       	ldd	r25, Y+2	; 0x02
+     180:	fc 01       	movw	r30, r24
+     182:	84 81       	ldd	r24, Z+4	; 0x04
+     184:	95 81       	ldd	r25, Z+5	; 0x05
+     186:	2d 81       	ldd	r18, Y+5	; 0x05
+     188:	3e 81       	ldd	r19, Y+6	; 0x06
+     18a:	fc 01       	movw	r30, r24
+     18c:	33 83       	std	Z+3, r19	; 0x03
+     18e:	22 83       	std	Z+2, r18	; 0x02
+     190:	89 81       	ldd	r24, Y+1	; 0x01
+     192:	9a 81       	ldd	r25, Y+2	; 0x02
+     194:	2d 81       	ldd	r18, Y+5	; 0x05
+     196:	3e 81       	ldd	r19, Y+6	; 0x06
+     198:	fc 01       	movw	r30, r24
+     19a:	35 83       	std	Z+5, r19	; 0x05
+     19c:	24 83       	std	Z+4, r18	; 0x04
+     19e:	8d 81       	ldd	r24, Y+5	; 0x05
+     1a0:	9e 81       	ldd	r25, Y+6	; 0x06
+     1a2:	2b 81       	ldd	r18, Y+3	; 0x03
+     1a4:	3c 81       	ldd	r19, Y+4	; 0x04
+     1a6:	fc 01       	movw	r30, r24
+     1a8:	31 87       	std	Z+9, r19	; 0x09
+     1aa:	20 87       	std	Z+8, r18	; 0x08
+     1ac:	8b 81       	ldd	r24, Y+3	; 0x03
+     1ae:	9c 81       	ldd	r25, Y+4	; 0x04
+     1b0:	fc 01       	movw	r30, r24
+     1b2:	80 81       	ld	r24, Z
+     1b4:	21 e0       	ldi	r18, 0x01	; 1
+     1b6:	28 0f       	add	r18, r24
+     1b8:	8b 81       	ldd	r24, Y+3	; 0x03
+     1ba:	9c 81       	ldd	r25, Y+4	; 0x04
+     1bc:	fc 01       	movw	r30, r24
+     1be:	20 83       	st	Z, r18
+     1c0:	00 00       	nop
+     1c2:	26 96       	adiw	r28, 0x06	; 6
+     1c4:	0f b6       	in	r0, 0x3f	; 63
+     1c6:	f8 94       	cli
+     1c8:	de bf       	out	0x3e, r29	; 62
+     1ca:	0f be       	out	0x3f, r0	; 63
+     1cc:	cd bf       	out	0x3d, r28	; 61
+     1ce:	df 91       	pop	r29
+     1d0:	cf 91       	pop	r28
+     1d2:	08 95       	ret
+
+000001d4 <vListInsert>:
+     1d4:	cf 93       	push	r28
+     1d6:	df 93       	push	r29
+     1d8:	cd b7       	in	r28, 0x3d	; 61
+     1da:	de b7       	in	r29, 0x3e	; 62
+     1dc:	28 97       	sbiw	r28, 0x08	; 8
+     1de:	0f b6       	in	r0, 0x3f	; 63
+     1e0:	f8 94       	cli
+     1e2:	de bf       	out	0x3e, r29	; 62
+     1e4:	0f be       	out	0x3f, r0	; 63
+     1e6:	cd bf       	out	0x3d, r28	; 61
+     1e8:	9e 83       	std	Y+6, r25	; 0x06
+     1ea:	8d 83       	std	Y+5, r24	; 0x05
+     1ec:	78 87       	std	Y+8, r23	; 0x08
+     1ee:	6f 83       	std	Y+7, r22	; 0x07
+     1f0:	8f 81       	ldd	r24, Y+7	; 0x07
+     1f2:	98 85       	ldd	r25, Y+8	; 0x08
+     1f4:	fc 01       	movw	r30, r24
+     1f6:	80 81       	ld	r24, Z
+     1f8:	91 81       	ldd	r25, Z+1	; 0x01
+     1fa:	9c 83       	std	Y+4, r25	; 0x04
+     1fc:	8b 83       	std	Y+3, r24	; 0x03
+     1fe:	8b 81       	ldd	r24, Y+3	; 0x03
+     200:	9c 81       	ldd	r25, Y+4	; 0x04
+     202:	01 96       	adiw	r24, 0x01	; 1
+     204:	41 f4       	brne	.+16     	; 0x216 <vListInsert+0x42>
+     206:	8d 81       	ldd	r24, Y+5	; 0x05
+     208:	9e 81       	ldd	r25, Y+6	; 0x06
+     20a:	fc 01       	movw	r30, r24
+     20c:	87 81       	ldd	r24, Z+7	; 0x07
+     20e:	90 85       	ldd	r25, Z+8	; 0x08
+     210:	9a 83       	std	Y+2, r25	; 0x02
+     212:	89 83       	std	Y+1, r24	; 0x01
+     214:	1a c0       	rjmp	.+52     	; 0x24a <vListInsert+0x76>
+     216:	8d 81       	ldd	r24, Y+5	; 0x05
+     218:	9e 81       	ldd	r25, Y+6	; 0x06
+     21a:	03 96       	adiw	r24, 0x03	; 3
+     21c:	9a 83       	std	Y+2, r25	; 0x02
+     21e:	89 83       	std	Y+1, r24	; 0x01
+     220:	07 c0       	rjmp	.+14     	; 0x230 <vListInsert+0x5c>
+     222:	89 81       	ldd	r24, Y+1	; 0x01
+     224:	9a 81       	ldd	r25, Y+2	; 0x02
+     226:	fc 01       	movw	r30, r24
+     228:	82 81       	ldd	r24, Z+2	; 0x02
+     22a:	93 81       	ldd	r25, Z+3	; 0x03
+     22c:	9a 83       	std	Y+2, r25	; 0x02
+     22e:	89 83       	std	Y+1, r24	; 0x01
+     230:	89 81       	ldd	r24, Y+1	; 0x01
+     232:	9a 81       	ldd	r25, Y+2	; 0x02
+     234:	fc 01       	movw	r30, r24
+     236:	82 81       	ldd	r24, Z+2	; 0x02
+     238:	93 81       	ldd	r25, Z+3	; 0x03
+     23a:	fc 01       	movw	r30, r24
+     23c:	20 81       	ld	r18, Z
+     23e:	31 81       	ldd	r19, Z+1	; 0x01
+     240:	8b 81       	ldd	r24, Y+3	; 0x03
+     242:	9c 81       	ldd	r25, Y+4	; 0x04
+     244:	82 17       	cp	r24, r18
+     246:	93 07       	cpc	r25, r19
+     248:	60 f7       	brcc	.-40     	; 0x222 <vListInsert+0x4e>
+     24a:	89 81       	ldd	r24, Y+1	; 0x01
+     24c:	9a 81       	ldd	r25, Y+2	; 0x02
+     24e:	fc 01       	movw	r30, r24
+     250:	22 81       	ldd	r18, Z+2	; 0x02
+     252:	33 81       	ldd	r19, Z+3	; 0x03
+     254:	8f 81       	ldd	r24, Y+7	; 0x07
+     256:	98 85       	ldd	r25, Y+8	; 0x08
+     258:	fc 01       	movw	r30, r24
+     25a:	33 83       	std	Z+3, r19	; 0x03
+     25c:	22 83       	std	Z+2, r18	; 0x02
+     25e:	8f 81       	ldd	r24, Y+7	; 0x07
+     260:	98 85       	ldd	r25, Y+8	; 0x08
+     262:	fc 01       	movw	r30, r24
+     264:	82 81       	ldd	r24, Z+2	; 0x02
+     266:	93 81       	ldd	r25, Z+3	; 0x03
+     268:	2f 81       	ldd	r18, Y+7	; 0x07
+     26a:	38 85       	ldd	r19, Y+8	; 0x08
+     26c:	fc 01       	movw	r30, r24
+     26e:	35 83       	std	Z+5, r19	; 0x05
+     270:	24 83       	std	Z+4, r18	; 0x04
+     272:	8f 81       	ldd	r24, Y+7	; 0x07
+     274:	98 85       	ldd	r25, Y+8	; 0x08
+     276:	29 81       	ldd	r18, Y+1	; 0x01
+     278:	3a 81       	ldd	r19, Y+2	; 0x02
+     27a:	fc 01       	movw	r30, r24
+     27c:	35 83       	std	Z+5, r19	; 0x05
+     27e:	24 83       	std	Z+4, r18	; 0x04
+     280:	89 81       	ldd	r24, Y+1	; 0x01
+     282:	9a 81       	ldd	r25, Y+2	; 0x02
+     284:	2f 81       	ldd	r18, Y+7	; 0x07
+     286:	38 85       	ldd	r19, Y+8	; 0x08
+     288:	fc 01       	movw	r30, r24
+     28a:	33 83       	std	Z+3, r19	; 0x03
+     28c:	22 83       	std	Z+2, r18	; 0x02
+     28e:	8f 81       	ldd	r24, Y+7	; 0x07
+     290:	98 85       	ldd	r25, Y+8	; 0x08
+     292:	2d 81       	ldd	r18, Y+5	; 0x05
+     294:	3e 81       	ldd	r19, Y+6	; 0x06
+     296:	fc 01       	movw	r30, r24
+     298:	31 87       	std	Z+9, r19	; 0x09
+     29a:	20 87       	std	Z+8, r18	; 0x08
+     29c:	8d 81       	ldd	r24, Y+5	; 0x05
+     29e:	9e 81       	ldd	r25, Y+6	; 0x06
+     2a0:	fc 01       	movw	r30, r24
+     2a2:	80 81       	ld	r24, Z
+     2a4:	21 e0       	ldi	r18, 0x01	; 1
+     2a6:	28 0f       	add	r18, r24
+     2a8:	8d 81       	ldd	r24, Y+5	; 0x05
+     2aa:	9e 81       	ldd	r25, Y+6	; 0x06
+     2ac:	fc 01       	movw	r30, r24
+     2ae:	20 83       	st	Z, r18
+     2b0:	00 00       	nop
+     2b2:	28 96       	adiw	r28, 0x08	; 8
+     2b4:	0f b6       	in	r0, 0x3f	; 63
+     2b6:	f8 94       	cli
+     2b8:	de bf       	out	0x3e, r29	; 62
+     2ba:	0f be       	out	0x3f, r0	; 63
+     2bc:	cd bf       	out	0x3d, r28	; 61
+     2be:	df 91       	pop	r29
+     2c0:	cf 91       	pop	r28
+     2c2:	08 95       	ret
+
+000002c4 <uxListRemove>:
+     2c4:	cf 93       	push	r28
+     2c6:	df 93       	push	r29
+     2c8:	00 d0       	rcall	.+0      	; 0x2ca <uxListRemove+0x6>
+     2ca:	00 d0       	rcall	.+0      	; 0x2cc <uxListRemove+0x8>
+     2cc:	cd b7       	in	r28, 0x3d	; 61
+     2ce:	de b7       	in	r29, 0x3e	; 62
+     2d0:	9c 83       	std	Y+4, r25	; 0x04
+     2d2:	8b 83       	std	Y+3, r24	; 0x03
+     2d4:	8b 81       	ldd	r24, Y+3	; 0x03
+     2d6:	9c 81       	ldd	r25, Y+4	; 0x04
+     2d8:	fc 01       	movw	r30, r24
+     2da:	80 85       	ldd	r24, Z+8	; 0x08
+     2dc:	91 85       	ldd	r25, Z+9	; 0x09
+     2de:	9a 83       	std	Y+2, r25	; 0x02
+     2e0:	89 83       	std	Y+1, r24	; 0x01
+     2e2:	8b 81       	ldd	r24, Y+3	; 0x03
+     2e4:	9c 81       	ldd	r25, Y+4	; 0x04
+     2e6:	fc 01       	movw	r30, r24
+     2e8:	82 81       	ldd	r24, Z+2	; 0x02
+     2ea:	93 81       	ldd	r25, Z+3	; 0x03
+     2ec:	2b 81       	ldd	r18, Y+3	; 0x03
+     2ee:	3c 81       	ldd	r19, Y+4	; 0x04
+     2f0:	f9 01       	movw	r30, r18
+     2f2:	24 81       	ldd	r18, Z+4	; 0x04
+     2f4:	35 81       	ldd	r19, Z+5	; 0x05
+     2f6:	fc 01       	movw	r30, r24
+     2f8:	35 83       	std	Z+5, r19	; 0x05
+     2fa:	24 83       	std	Z+4, r18	; 0x04
+     2fc:	8b 81       	ldd	r24, Y+3	; 0x03
+     2fe:	9c 81       	ldd	r25, Y+4	; 0x04
+     300:	fc 01       	movw	r30, r24
+     302:	84 81       	ldd	r24, Z+4	; 0x04
+     304:	95 81       	ldd	r25, Z+5	; 0x05
+     306:	2b 81       	ldd	r18, Y+3	; 0x03
+     308:	3c 81       	ldd	r19, Y+4	; 0x04
+     30a:	f9 01       	movw	r30, r18
+     30c:	22 81       	ldd	r18, Z+2	; 0x02
+     30e:	33 81       	ldd	r19, Z+3	; 0x03
+     310:	fc 01       	movw	r30, r24
+     312:	33 83       	std	Z+3, r19	; 0x03
+     314:	22 83       	std	Z+2, r18	; 0x02
+     316:	89 81       	ldd	r24, Y+1	; 0x01
+     318:	9a 81       	ldd	r25, Y+2	; 0x02
+     31a:	fc 01       	movw	r30, r24
+     31c:	21 81       	ldd	r18, Z+1	; 0x01
+     31e:	32 81       	ldd	r19, Z+2	; 0x02
+     320:	8b 81       	ldd	r24, Y+3	; 0x03
+     322:	9c 81       	ldd	r25, Y+4	; 0x04
+     324:	28 17       	cp	r18, r24
+     326:	39 07       	cpc	r19, r25
+     328:	51 f4       	brne	.+20     	; 0x33e <uxListRemove+0x7a>
+     32a:	8b 81       	ldd	r24, Y+3	; 0x03
+     32c:	9c 81       	ldd	r25, Y+4	; 0x04
+     32e:	fc 01       	movw	r30, r24
+     330:	24 81       	ldd	r18, Z+4	; 0x04
+     332:	35 81       	ldd	r19, Z+5	; 0x05
+     334:	89 81       	ldd	r24, Y+1	; 0x01
+     336:	9a 81       	ldd	r25, Y+2	; 0x02
+     338:	fc 01       	movw	r30, r24
+     33a:	32 83       	std	Z+2, r19	; 0x02
+     33c:	21 83       	std	Z+1, r18	; 0x01
+     33e:	8b 81       	ldd	r24, Y+3	; 0x03
+     340:	9c 81       	ldd	r25, Y+4	; 0x04
+     342:	fc 01       	movw	r30, r24
+     344:	11 86       	std	Z+9, r1	; 0x09
+     346:	10 86       	std	Z+8, r1	; 0x08
+     348:	89 81       	ldd	r24, Y+1	; 0x01
+     34a:	9a 81       	ldd	r25, Y+2	; 0x02
+     34c:	fc 01       	movw	r30, r24
+     34e:	80 81       	ld	r24, Z
+     350:	2f ef       	ldi	r18, 0xFF	; 255
+     352:	28 0f       	add	r18, r24
+     354:	89 81       	ldd	r24, Y+1	; 0x01
+     356:	9a 81       	ldd	r25, Y+2	; 0x02
+     358:	fc 01       	movw	r30, r24
+     35a:	20 83       	st	Z, r18
+     35c:	89 81       	ldd	r24, Y+1	; 0x01
+     35e:	9a 81       	ldd	r25, Y+2	; 0x02
+     360:	fc 01       	movw	r30, r24
+     362:	80 81       	ld	r24, Z
+     364:	0f 90       	pop	r0
+     366:	0f 90       	pop	r0
+     368:	0f 90       	pop	r0
+     36a:	0f 90       	pop	r0
+     36c:	df 91       	pop	r29
+     36e:	cf 91       	pop	r28
+     370:	08 95       	ret
+
+00000372 <pvPortMalloc>:
+     372:	cf 93       	push	r28
+     374:	df 93       	push	r29
+     376:	00 d0       	rcall	.+0      	; 0x378 <pvPortMalloc+0x6>
+     378:	00 d0       	rcall	.+0      	; 0x37a <pvPortMalloc+0x8>
+     37a:	cd b7       	in	r28, 0x3d	; 61
+     37c:	de b7       	in	r29, 0x3e	; 62
+     37e:	9c 83       	std	Y+4, r25	; 0x04
+     380:	8b 83       	std	Y+3, r24	; 0x03
+     382:	1a 82       	std	Y+2, r1	; 0x02
+     384:	19 82       	std	Y+1, r1	; 0x01
+     386:	0e 94 3f 0a 	call	0x147e	; 0x147e <vTaskSuspendAll>
+     38a:	80 91 ea 06 	lds	r24, 0x06EA	; 0x8006ea <pucAlignedHeap.2074>
+     38e:	90 91 eb 06 	lds	r25, 0x06EB	; 0x8006eb <pucAlignedHeap.2074+0x1>
+     392:	89 2b       	or	r24, r25
+     394:	31 f4       	brne	.+12     	; 0x3a2 <pvPortMalloc+0x30>
+     396:	8d e0       	ldi	r24, 0x0D	; 13
+     398:	91 e0       	ldi	r25, 0x01	; 1
+     39a:	90 93 eb 06 	sts	0x06EB, r25	; 0x8006eb <pucAlignedHeap.2074+0x1>
+     39e:	80 93 ea 06 	sts	0x06EA, r24	; 0x8006ea <pucAlignedHeap.2074>
+     3a2:	20 91 e8 06 	lds	r18, 0x06E8	; 0x8006e8 <xNextFreeByte>
+     3a6:	30 91 e9 06 	lds	r19, 0x06E9	; 0x8006e9 <xNextFreeByte+0x1>
+     3aa:	8b 81       	ldd	r24, Y+3	; 0x03
+     3ac:	9c 81       	ldd	r25, Y+4	; 0x04
+     3ae:	82 0f       	add	r24, r18
+     3b0:	93 1f       	adc	r25, r19
+     3b2:	8b 3d       	cpi	r24, 0xDB	; 219
+     3b4:	95 40       	sbci	r25, 0x05	; 5
+     3b6:	38 f5       	brcc	.+78     	; 0x406 <__FUSE_REGION_LENGTH__+0x6>
+     3b8:	20 91 e8 06 	lds	r18, 0x06E8	; 0x8006e8 <xNextFreeByte>
+     3bc:	30 91 e9 06 	lds	r19, 0x06E9	; 0x8006e9 <xNextFreeByte+0x1>
+     3c0:	8b 81       	ldd	r24, Y+3	; 0x03
+     3c2:	9c 81       	ldd	r25, Y+4	; 0x04
+     3c4:	28 0f       	add	r18, r24
+     3c6:	39 1f       	adc	r19, r25
+     3c8:	80 91 e8 06 	lds	r24, 0x06E8	; 0x8006e8 <xNextFreeByte>
+     3cc:	90 91 e9 06 	lds	r25, 0x06E9	; 0x8006e9 <xNextFreeByte+0x1>
+     3d0:	82 17       	cp	r24, r18
+     3d2:	93 07       	cpc	r25, r19
+     3d4:	c0 f4       	brcc	.+48     	; 0x406 <__FUSE_REGION_LENGTH__+0x6>
+     3d6:	20 91 ea 06 	lds	r18, 0x06EA	; 0x8006ea <pucAlignedHeap.2074>
+     3da:	30 91 eb 06 	lds	r19, 0x06EB	; 0x8006eb <pucAlignedHeap.2074+0x1>
+     3de:	80 91 e8 06 	lds	r24, 0x06E8	; 0x8006e8 <xNextFreeByte>
+     3e2:	90 91 e9 06 	lds	r25, 0x06E9	; 0x8006e9 <xNextFreeByte+0x1>
+     3e6:	82 0f       	add	r24, r18
+     3e8:	93 1f       	adc	r25, r19
+     3ea:	9a 83       	std	Y+2, r25	; 0x02
+     3ec:	89 83       	std	Y+1, r24	; 0x01
+     3ee:	20 91 e8 06 	lds	r18, 0x06E8	; 0x8006e8 <xNextFreeByte>
+     3f2:	30 91 e9 06 	lds	r19, 0x06E9	; 0x8006e9 <xNextFreeByte+0x1>
+     3f6:	8b 81       	ldd	r24, Y+3	; 0x03
+     3f8:	9c 81       	ldd	r25, Y+4	; 0x04
+     3fa:	82 0f       	add	r24, r18
+     3fc:	93 1f       	adc	r25, r19
+     3fe:	90 93 e9 06 	sts	0x06E9, r25	; 0x8006e9 <xNextFreeByte+0x1>
+     402:	80 93 e8 06 	sts	0x06E8, r24	; 0x8006e8 <xNextFreeByte>
+     406:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+     40a:	89 81       	ldd	r24, Y+1	; 0x01
+     40c:	9a 81       	ldd	r25, Y+2	; 0x02
+     40e:	0f 90       	pop	r0
+     410:	0f 90       	pop	r0
+     412:	0f 90       	pop	r0
+     414:	0f 90       	pop	r0
+     416:	df 91       	pop	r29
+     418:	cf 91       	pop	r28
+     41a:	08 95       	ret
+
+0000041c <vPortFree>:
+     41c:	cf 93       	push	r28
+     41e:	df 93       	push	r29
+     420:	00 d0       	rcall	.+0      	; 0x422 <vPortFree+0x6>
+     422:	cd b7       	in	r28, 0x3d	; 61
+     424:	de b7       	in	r29, 0x3e	; 62
+     426:	9a 83       	std	Y+2, r25	; 0x02
+     428:	89 83       	std	Y+1, r24	; 0x01
+     42a:	00 00       	nop
+     42c:	0f 90       	pop	r0
+     42e:	0f 90       	pop	r0
+     430:	df 91       	pop	r29
+     432:	cf 91       	pop	r28
+     434:	08 95       	ret
+
+00000436 <pxPortInitialiseStack>:
+     436:	cf 93       	push	r28
+     438:	df 93       	push	r29
+     43a:	cd b7       	in	r28, 0x3d	; 61
+     43c:	de b7       	in	r29, 0x3e	; 62
+     43e:	28 97       	sbiw	r28, 0x08	; 8
+     440:	0f b6       	in	r0, 0x3f	; 63
+     442:	f8 94       	cli
+     444:	de bf       	out	0x3e, r29	; 62
+     446:	0f be       	out	0x3f, r0	; 63
+     448:	cd bf       	out	0x3d, r28	; 61
+     44a:	9c 83       	std	Y+4, r25	; 0x04
+     44c:	8b 83       	std	Y+3, r24	; 0x03
+     44e:	7e 83       	std	Y+6, r23	; 0x06
+     450:	6d 83       	std	Y+5, r22	; 0x05
+     452:	58 87       	std	Y+8, r21	; 0x08
+     454:	4f 83       	std	Y+7, r20	; 0x07
+     456:	8b 81       	ldd	r24, Y+3	; 0x03
+     458:	9c 81       	ldd	r25, Y+4	; 0x04
+     45a:	21 e1       	ldi	r18, 0x11	; 17
+     45c:	fc 01       	movw	r30, r24
+     45e:	20 83       	st	Z, r18
+     460:	8b 81       	ldd	r24, Y+3	; 0x03
+     462:	9c 81       	ldd	r25, Y+4	; 0x04
+     464:	01 97       	sbiw	r24, 0x01	; 1
+     466:	9c 83       	std	Y+4, r25	; 0x04
+     468:	8b 83       	std	Y+3, r24	; 0x03
+     46a:	8b 81       	ldd	r24, Y+3	; 0x03
+     46c:	9c 81       	ldd	r25, Y+4	; 0x04
+     46e:	22 e2       	ldi	r18, 0x22	; 34
+     470:	fc 01       	movw	r30, r24
+     472:	20 83       	st	Z, r18
+     474:	8b 81       	ldd	r24, Y+3	; 0x03
+     476:	9c 81       	ldd	r25, Y+4	; 0x04
+     478:	01 97       	sbiw	r24, 0x01	; 1
+     47a:	9c 83       	std	Y+4, r25	; 0x04
+     47c:	8b 83       	std	Y+3, r24	; 0x03
+     47e:	8b 81       	ldd	r24, Y+3	; 0x03
+     480:	9c 81       	ldd	r25, Y+4	; 0x04
+     482:	23 e3       	ldi	r18, 0x33	; 51
+     484:	fc 01       	movw	r30, r24
+     486:	20 83       	st	Z, r18
+     488:	8b 81       	ldd	r24, Y+3	; 0x03
+     48a:	9c 81       	ldd	r25, Y+4	; 0x04
+     48c:	01 97       	sbiw	r24, 0x01	; 1
+     48e:	9c 83       	std	Y+4, r25	; 0x04
+     490:	8b 83       	std	Y+3, r24	; 0x03
+     492:	8d 81       	ldd	r24, Y+5	; 0x05
+     494:	9e 81       	ldd	r25, Y+6	; 0x06
+     496:	9a 83       	std	Y+2, r25	; 0x02
+     498:	89 83       	std	Y+1, r24	; 0x01
+     49a:	29 81       	ldd	r18, Y+1	; 0x01
+     49c:	8b 81       	ldd	r24, Y+3	; 0x03
+     49e:	9c 81       	ldd	r25, Y+4	; 0x04
+     4a0:	fc 01       	movw	r30, r24
+     4a2:	20 83       	st	Z, r18
+     4a4:	8b 81       	ldd	r24, Y+3	; 0x03
+     4a6:	9c 81       	ldd	r25, Y+4	; 0x04
+     4a8:	01 97       	sbiw	r24, 0x01	; 1
+     4aa:	9c 83       	std	Y+4, r25	; 0x04
+     4ac:	8b 83       	std	Y+3, r24	; 0x03
+     4ae:	89 81       	ldd	r24, Y+1	; 0x01
+     4b0:	9a 81       	ldd	r25, Y+2	; 0x02
+     4b2:	89 2f       	mov	r24, r25
+     4b4:	99 27       	eor	r25, r25
+     4b6:	9a 83       	std	Y+2, r25	; 0x02
+     4b8:	89 83       	std	Y+1, r24	; 0x01
+     4ba:	29 81       	ldd	r18, Y+1	; 0x01
+     4bc:	8b 81       	ldd	r24, Y+3	; 0x03
+     4be:	9c 81       	ldd	r25, Y+4	; 0x04
+     4c0:	fc 01       	movw	r30, r24
+     4c2:	20 83       	st	Z, r18
+     4c4:	8b 81       	ldd	r24, Y+3	; 0x03
+     4c6:	9c 81       	ldd	r25, Y+4	; 0x04
+     4c8:	01 97       	sbiw	r24, 0x01	; 1
+     4ca:	9c 83       	std	Y+4, r25	; 0x04
+     4cc:	8b 83       	std	Y+3, r24	; 0x03
+     4ce:	8b 81       	ldd	r24, Y+3	; 0x03
+     4d0:	9c 81       	ldd	r25, Y+4	; 0x04
+     4d2:	fc 01       	movw	r30, r24
+     4d4:	10 82       	st	Z, r1
+     4d6:	8b 81       	ldd	r24, Y+3	; 0x03
+     4d8:	9c 81       	ldd	r25, Y+4	; 0x04
+     4da:	01 97       	sbiw	r24, 0x01	; 1
+     4dc:	9c 83       	std	Y+4, r25	; 0x04
+     4de:	8b 83       	std	Y+3, r24	; 0x03
+     4e0:	8b 81       	ldd	r24, Y+3	; 0x03
+     4e2:	9c 81       	ldd	r25, Y+4	; 0x04
+     4e4:	20 e8       	ldi	r18, 0x80	; 128
+     4e6:	fc 01       	movw	r30, r24
+     4e8:	20 83       	st	Z, r18
+     4ea:	8b 81       	ldd	r24, Y+3	; 0x03
+     4ec:	9c 81       	ldd	r25, Y+4	; 0x04
+     4ee:	01 97       	sbiw	r24, 0x01	; 1
+     4f0:	9c 83       	std	Y+4, r25	; 0x04
+     4f2:	8b 83       	std	Y+3, r24	; 0x03
+     4f4:	8b 81       	ldd	r24, Y+3	; 0x03
+     4f6:	9c 81       	ldd	r25, Y+4	; 0x04
+     4f8:	fc 01       	movw	r30, r24
+     4fa:	10 82       	st	Z, r1
+     4fc:	8b 81       	ldd	r24, Y+3	; 0x03
+     4fe:	9c 81       	ldd	r25, Y+4	; 0x04
+     500:	01 97       	sbiw	r24, 0x01	; 1
+     502:	9c 83       	std	Y+4, r25	; 0x04
+     504:	8b 83       	std	Y+3, r24	; 0x03
+     506:	8b 81       	ldd	r24, Y+3	; 0x03
+     508:	9c 81       	ldd	r25, Y+4	; 0x04
+     50a:	22 e0       	ldi	r18, 0x02	; 2
+     50c:	fc 01       	movw	r30, r24
+     50e:	20 83       	st	Z, r18
+     510:	8b 81       	ldd	r24, Y+3	; 0x03
+     512:	9c 81       	ldd	r25, Y+4	; 0x04
+     514:	01 97       	sbiw	r24, 0x01	; 1
+     516:	9c 83       	std	Y+4, r25	; 0x04
+     518:	8b 83       	std	Y+3, r24	; 0x03
+     51a:	8b 81       	ldd	r24, Y+3	; 0x03
+     51c:	9c 81       	ldd	r25, Y+4	; 0x04
+     51e:	23 e0       	ldi	r18, 0x03	; 3
+     520:	fc 01       	movw	r30, r24
+     522:	20 83       	st	Z, r18
+     524:	8b 81       	ldd	r24, Y+3	; 0x03
+     526:	9c 81       	ldd	r25, Y+4	; 0x04
+     528:	01 97       	sbiw	r24, 0x01	; 1
+     52a:	9c 83       	std	Y+4, r25	; 0x04
+     52c:	8b 83       	std	Y+3, r24	; 0x03
+     52e:	8b 81       	ldd	r24, Y+3	; 0x03
+     530:	9c 81       	ldd	r25, Y+4	; 0x04
+     532:	24 e0       	ldi	r18, 0x04	; 4
+     534:	fc 01       	movw	r30, r24
+     536:	20 83       	st	Z, r18
+     538:	8b 81       	ldd	r24, Y+3	; 0x03
+     53a:	9c 81       	ldd	r25, Y+4	; 0x04
+     53c:	01 97       	sbiw	r24, 0x01	; 1
+     53e:	9c 83       	std	Y+4, r25	; 0x04
+     540:	8b 83       	std	Y+3, r24	; 0x03
+     542:	8b 81       	ldd	r24, Y+3	; 0x03
+     544:	9c 81       	ldd	r25, Y+4	; 0x04
+     546:	25 e0       	ldi	r18, 0x05	; 5
+     548:	fc 01       	movw	r30, r24
+     54a:	20 83       	st	Z, r18
+     54c:	8b 81       	ldd	r24, Y+3	; 0x03
+     54e:	9c 81       	ldd	r25, Y+4	; 0x04
+     550:	01 97       	sbiw	r24, 0x01	; 1
+     552:	9c 83       	std	Y+4, r25	; 0x04
+     554:	8b 83       	std	Y+3, r24	; 0x03
+     556:	8b 81       	ldd	r24, Y+3	; 0x03
+     558:	9c 81       	ldd	r25, Y+4	; 0x04
+     55a:	26 e0       	ldi	r18, 0x06	; 6
+     55c:	fc 01       	movw	r30, r24
+     55e:	20 83       	st	Z, r18
+     560:	8b 81       	ldd	r24, Y+3	; 0x03
+     562:	9c 81       	ldd	r25, Y+4	; 0x04
+     564:	01 97       	sbiw	r24, 0x01	; 1
+     566:	9c 83       	std	Y+4, r25	; 0x04
+     568:	8b 83       	std	Y+3, r24	; 0x03
+     56a:	8b 81       	ldd	r24, Y+3	; 0x03
+     56c:	9c 81       	ldd	r25, Y+4	; 0x04
+     56e:	27 e0       	ldi	r18, 0x07	; 7
+     570:	fc 01       	movw	r30, r24
+     572:	20 83       	st	Z, r18
+     574:	8b 81       	ldd	r24, Y+3	; 0x03
+     576:	9c 81       	ldd	r25, Y+4	; 0x04
+     578:	01 97       	sbiw	r24, 0x01	; 1
+     57a:	9c 83       	std	Y+4, r25	; 0x04
+     57c:	8b 83       	std	Y+3, r24	; 0x03
+     57e:	8b 81       	ldd	r24, Y+3	; 0x03
+     580:	9c 81       	ldd	r25, Y+4	; 0x04
+     582:	28 e0       	ldi	r18, 0x08	; 8
+     584:	fc 01       	movw	r30, r24
+     586:	20 83       	st	Z, r18
+     588:	8b 81       	ldd	r24, Y+3	; 0x03
+     58a:	9c 81       	ldd	r25, Y+4	; 0x04
+     58c:	01 97       	sbiw	r24, 0x01	; 1
+     58e:	9c 83       	std	Y+4, r25	; 0x04
+     590:	8b 83       	std	Y+3, r24	; 0x03
+     592:	8b 81       	ldd	r24, Y+3	; 0x03
+     594:	9c 81       	ldd	r25, Y+4	; 0x04
+     596:	29 e0       	ldi	r18, 0x09	; 9
+     598:	fc 01       	movw	r30, r24
+     59a:	20 83       	st	Z, r18
+     59c:	8b 81       	ldd	r24, Y+3	; 0x03
+     59e:	9c 81       	ldd	r25, Y+4	; 0x04
+     5a0:	01 97       	sbiw	r24, 0x01	; 1
+     5a2:	9c 83       	std	Y+4, r25	; 0x04
+     5a4:	8b 83       	std	Y+3, r24	; 0x03
+     5a6:	8b 81       	ldd	r24, Y+3	; 0x03
+     5a8:	9c 81       	ldd	r25, Y+4	; 0x04
+     5aa:	20 e1       	ldi	r18, 0x10	; 16
+     5ac:	fc 01       	movw	r30, r24
+     5ae:	20 83       	st	Z, r18
+     5b0:	8b 81       	ldd	r24, Y+3	; 0x03
+     5b2:	9c 81       	ldd	r25, Y+4	; 0x04
+     5b4:	01 97       	sbiw	r24, 0x01	; 1
+     5b6:	9c 83       	std	Y+4, r25	; 0x04
+     5b8:	8b 83       	std	Y+3, r24	; 0x03
+     5ba:	8b 81       	ldd	r24, Y+3	; 0x03
+     5bc:	9c 81       	ldd	r25, Y+4	; 0x04
+     5be:	21 e1       	ldi	r18, 0x11	; 17
+     5c0:	fc 01       	movw	r30, r24
+     5c2:	20 83       	st	Z, r18
+     5c4:	8b 81       	ldd	r24, Y+3	; 0x03
+     5c6:	9c 81       	ldd	r25, Y+4	; 0x04
+     5c8:	01 97       	sbiw	r24, 0x01	; 1
+     5ca:	9c 83       	std	Y+4, r25	; 0x04
+     5cc:	8b 83       	std	Y+3, r24	; 0x03
+     5ce:	8b 81       	ldd	r24, Y+3	; 0x03
+     5d0:	9c 81       	ldd	r25, Y+4	; 0x04
+     5d2:	22 e1       	ldi	r18, 0x12	; 18
+     5d4:	fc 01       	movw	r30, r24
+     5d6:	20 83       	st	Z, r18
+     5d8:	8b 81       	ldd	r24, Y+3	; 0x03
+     5da:	9c 81       	ldd	r25, Y+4	; 0x04
+     5dc:	01 97       	sbiw	r24, 0x01	; 1
+     5de:	9c 83       	std	Y+4, r25	; 0x04
+     5e0:	8b 83       	std	Y+3, r24	; 0x03
+     5e2:	8b 81       	ldd	r24, Y+3	; 0x03
+     5e4:	9c 81       	ldd	r25, Y+4	; 0x04
+     5e6:	23 e1       	ldi	r18, 0x13	; 19
+     5e8:	fc 01       	movw	r30, r24
+     5ea:	20 83       	st	Z, r18
+     5ec:	8b 81       	ldd	r24, Y+3	; 0x03
+     5ee:	9c 81       	ldd	r25, Y+4	; 0x04
+     5f0:	01 97       	sbiw	r24, 0x01	; 1
+     5f2:	9c 83       	std	Y+4, r25	; 0x04
+     5f4:	8b 83       	std	Y+3, r24	; 0x03
+     5f6:	8b 81       	ldd	r24, Y+3	; 0x03
+     5f8:	9c 81       	ldd	r25, Y+4	; 0x04
+     5fa:	24 e1       	ldi	r18, 0x14	; 20
+     5fc:	fc 01       	movw	r30, r24
+     5fe:	20 83       	st	Z, r18
+     600:	8b 81       	ldd	r24, Y+3	; 0x03
+     602:	9c 81       	ldd	r25, Y+4	; 0x04
+     604:	01 97       	sbiw	r24, 0x01	; 1
+     606:	9c 83       	std	Y+4, r25	; 0x04
+     608:	8b 83       	std	Y+3, r24	; 0x03
+     60a:	8b 81       	ldd	r24, Y+3	; 0x03
+     60c:	9c 81       	ldd	r25, Y+4	; 0x04
+     60e:	25 e1       	ldi	r18, 0x15	; 21
+     610:	fc 01       	movw	r30, r24
+     612:	20 83       	st	Z, r18
+     614:	8b 81       	ldd	r24, Y+3	; 0x03
+     616:	9c 81       	ldd	r25, Y+4	; 0x04
+     618:	01 97       	sbiw	r24, 0x01	; 1
+     61a:	9c 83       	std	Y+4, r25	; 0x04
+     61c:	8b 83       	std	Y+3, r24	; 0x03
+     61e:	8b 81       	ldd	r24, Y+3	; 0x03
+     620:	9c 81       	ldd	r25, Y+4	; 0x04
+     622:	26 e1       	ldi	r18, 0x16	; 22
+     624:	fc 01       	movw	r30, r24
+     626:	20 83       	st	Z, r18
+     628:	8b 81       	ldd	r24, Y+3	; 0x03
+     62a:	9c 81       	ldd	r25, Y+4	; 0x04
+     62c:	01 97       	sbiw	r24, 0x01	; 1
+     62e:	9c 83       	std	Y+4, r25	; 0x04
+     630:	8b 83       	std	Y+3, r24	; 0x03
+     632:	8b 81       	ldd	r24, Y+3	; 0x03
+     634:	9c 81       	ldd	r25, Y+4	; 0x04
+     636:	27 e1       	ldi	r18, 0x17	; 23
+     638:	fc 01       	movw	r30, r24
+     63a:	20 83       	st	Z, r18
+     63c:	8b 81       	ldd	r24, Y+3	; 0x03
+     63e:	9c 81       	ldd	r25, Y+4	; 0x04
+     640:	01 97       	sbiw	r24, 0x01	; 1
+     642:	9c 83       	std	Y+4, r25	; 0x04
+     644:	8b 83       	std	Y+3, r24	; 0x03
+     646:	8b 81       	ldd	r24, Y+3	; 0x03
+     648:	9c 81       	ldd	r25, Y+4	; 0x04
+     64a:	28 e1       	ldi	r18, 0x18	; 24
+     64c:	fc 01       	movw	r30, r24
+     64e:	20 83       	st	Z, r18
+     650:	8b 81       	ldd	r24, Y+3	; 0x03
+     652:	9c 81       	ldd	r25, Y+4	; 0x04
+     654:	01 97       	sbiw	r24, 0x01	; 1
+     656:	9c 83       	std	Y+4, r25	; 0x04
+     658:	8b 83       	std	Y+3, r24	; 0x03
+     65a:	8b 81       	ldd	r24, Y+3	; 0x03
+     65c:	9c 81       	ldd	r25, Y+4	; 0x04
+     65e:	29 e1       	ldi	r18, 0x19	; 25
+     660:	fc 01       	movw	r30, r24
+     662:	20 83       	st	Z, r18
+     664:	8b 81       	ldd	r24, Y+3	; 0x03
+     666:	9c 81       	ldd	r25, Y+4	; 0x04
+     668:	01 97       	sbiw	r24, 0x01	; 1
+     66a:	9c 83       	std	Y+4, r25	; 0x04
+     66c:	8b 83       	std	Y+3, r24	; 0x03
+     66e:	8b 81       	ldd	r24, Y+3	; 0x03
+     670:	9c 81       	ldd	r25, Y+4	; 0x04
+     672:	20 e2       	ldi	r18, 0x20	; 32
+     674:	fc 01       	movw	r30, r24
+     676:	20 83       	st	Z, r18
+     678:	8b 81       	ldd	r24, Y+3	; 0x03
+     67a:	9c 81       	ldd	r25, Y+4	; 0x04
+     67c:	01 97       	sbiw	r24, 0x01	; 1
+     67e:	9c 83       	std	Y+4, r25	; 0x04
+     680:	8b 83       	std	Y+3, r24	; 0x03
+     682:	8b 81       	ldd	r24, Y+3	; 0x03
+     684:	9c 81       	ldd	r25, Y+4	; 0x04
+     686:	21 e2       	ldi	r18, 0x21	; 33
+     688:	fc 01       	movw	r30, r24
+     68a:	20 83       	st	Z, r18
+     68c:	8b 81       	ldd	r24, Y+3	; 0x03
+     68e:	9c 81       	ldd	r25, Y+4	; 0x04
+     690:	01 97       	sbiw	r24, 0x01	; 1
+     692:	9c 83       	std	Y+4, r25	; 0x04
+     694:	8b 83       	std	Y+3, r24	; 0x03
+     696:	8b 81       	ldd	r24, Y+3	; 0x03
+     698:	9c 81       	ldd	r25, Y+4	; 0x04
+     69a:	22 e2       	ldi	r18, 0x22	; 34
+     69c:	fc 01       	movw	r30, r24
+     69e:	20 83       	st	Z, r18
+     6a0:	8b 81       	ldd	r24, Y+3	; 0x03
+     6a2:	9c 81       	ldd	r25, Y+4	; 0x04
+     6a4:	01 97       	sbiw	r24, 0x01	; 1
+     6a6:	9c 83       	std	Y+4, r25	; 0x04
+     6a8:	8b 83       	std	Y+3, r24	; 0x03
+     6aa:	8b 81       	ldd	r24, Y+3	; 0x03
+     6ac:	9c 81       	ldd	r25, Y+4	; 0x04
+     6ae:	23 e2       	ldi	r18, 0x23	; 35
+     6b0:	fc 01       	movw	r30, r24
+     6b2:	20 83       	st	Z, r18
+     6b4:	8b 81       	ldd	r24, Y+3	; 0x03
+     6b6:	9c 81       	ldd	r25, Y+4	; 0x04
+     6b8:	01 97       	sbiw	r24, 0x01	; 1
+     6ba:	9c 83       	std	Y+4, r25	; 0x04
+     6bc:	8b 83       	std	Y+3, r24	; 0x03
+     6be:	8f 81       	ldd	r24, Y+7	; 0x07
+     6c0:	98 85       	ldd	r25, Y+8	; 0x08
+     6c2:	9a 83       	std	Y+2, r25	; 0x02
+     6c4:	89 83       	std	Y+1, r24	; 0x01
+     6c6:	29 81       	ldd	r18, Y+1	; 0x01
+     6c8:	8b 81       	ldd	r24, Y+3	; 0x03
+     6ca:	9c 81       	ldd	r25, Y+4	; 0x04
+     6cc:	fc 01       	movw	r30, r24
+     6ce:	20 83       	st	Z, r18
+     6d0:	8b 81       	ldd	r24, Y+3	; 0x03
+     6d2:	9c 81       	ldd	r25, Y+4	; 0x04
+     6d4:	01 97       	sbiw	r24, 0x01	; 1
+     6d6:	9c 83       	std	Y+4, r25	; 0x04
+     6d8:	8b 83       	std	Y+3, r24	; 0x03
+     6da:	89 81       	ldd	r24, Y+1	; 0x01
+     6dc:	9a 81       	ldd	r25, Y+2	; 0x02
+     6de:	89 2f       	mov	r24, r25
+     6e0:	99 27       	eor	r25, r25
+     6e2:	9a 83       	std	Y+2, r25	; 0x02
+     6e4:	89 83       	std	Y+1, r24	; 0x01
+     6e6:	29 81       	ldd	r18, Y+1	; 0x01
+     6e8:	8b 81       	ldd	r24, Y+3	; 0x03
+     6ea:	9c 81       	ldd	r25, Y+4	; 0x04
+     6ec:	fc 01       	movw	r30, r24
+     6ee:	20 83       	st	Z, r18
+     6f0:	8b 81       	ldd	r24, Y+3	; 0x03
+     6f2:	9c 81       	ldd	r25, Y+4	; 0x04
+     6f4:	01 97       	sbiw	r24, 0x01	; 1
+     6f6:	9c 83       	std	Y+4, r25	; 0x04
+     6f8:	8b 83       	std	Y+3, r24	; 0x03
+     6fa:	8b 81       	ldd	r24, Y+3	; 0x03
+     6fc:	9c 81       	ldd	r25, Y+4	; 0x04
+     6fe:	26 e2       	ldi	r18, 0x26	; 38
+     700:	fc 01       	movw	r30, r24
+     702:	20 83       	st	Z, r18
+     704:	8b 81       	ldd	r24, Y+3	; 0x03
+     706:	9c 81       	ldd	r25, Y+4	; 0x04
+     708:	01 97       	sbiw	r24, 0x01	; 1
+     70a:	9c 83       	std	Y+4, r25	; 0x04
+     70c:	8b 83       	std	Y+3, r24	; 0x03
+     70e:	8b 81       	ldd	r24, Y+3	; 0x03
+     710:	9c 81       	ldd	r25, Y+4	; 0x04
+     712:	27 e2       	ldi	r18, 0x27	; 39
+     714:	fc 01       	movw	r30, r24
+     716:	20 83       	st	Z, r18
+     718:	8b 81       	ldd	r24, Y+3	; 0x03
+     71a:	9c 81       	ldd	r25, Y+4	; 0x04
+     71c:	01 97       	sbiw	r24, 0x01	; 1
+     71e:	9c 83       	std	Y+4, r25	; 0x04
+     720:	8b 83       	std	Y+3, r24	; 0x03
+     722:	8b 81       	ldd	r24, Y+3	; 0x03
+     724:	9c 81       	ldd	r25, Y+4	; 0x04
+     726:	28 e2       	ldi	r18, 0x28	; 40
+     728:	fc 01       	movw	r30, r24
+     72a:	20 83       	st	Z, r18
+     72c:	8b 81       	ldd	r24, Y+3	; 0x03
+     72e:	9c 81       	ldd	r25, Y+4	; 0x04
+     730:	01 97       	sbiw	r24, 0x01	; 1
+     732:	9c 83       	std	Y+4, r25	; 0x04
+     734:	8b 83       	std	Y+3, r24	; 0x03
+     736:	8b 81       	ldd	r24, Y+3	; 0x03
+     738:	9c 81       	ldd	r25, Y+4	; 0x04
+     73a:	29 e2       	ldi	r18, 0x29	; 41
+     73c:	fc 01       	movw	r30, r24
+     73e:	20 83       	st	Z, r18
+     740:	8b 81       	ldd	r24, Y+3	; 0x03
+     742:	9c 81       	ldd	r25, Y+4	; 0x04
+     744:	01 97       	sbiw	r24, 0x01	; 1
+     746:	9c 83       	std	Y+4, r25	; 0x04
+     748:	8b 83       	std	Y+3, r24	; 0x03
+     74a:	8b 81       	ldd	r24, Y+3	; 0x03
+     74c:	9c 81       	ldd	r25, Y+4	; 0x04
+     74e:	20 e3       	ldi	r18, 0x30	; 48
+     750:	fc 01       	movw	r30, r24
+     752:	20 83       	st	Z, r18
+     754:	8b 81       	ldd	r24, Y+3	; 0x03
+     756:	9c 81       	ldd	r25, Y+4	; 0x04
+     758:	01 97       	sbiw	r24, 0x01	; 1
+     75a:	9c 83       	std	Y+4, r25	; 0x04
+     75c:	8b 83       	std	Y+3, r24	; 0x03
+     75e:	8b 81       	ldd	r24, Y+3	; 0x03
+     760:	9c 81       	ldd	r25, Y+4	; 0x04
+     762:	21 e3       	ldi	r18, 0x31	; 49
+     764:	fc 01       	movw	r30, r24
+     766:	20 83       	st	Z, r18
+     768:	8b 81       	ldd	r24, Y+3	; 0x03
+     76a:	9c 81       	ldd	r25, Y+4	; 0x04
+     76c:	01 97       	sbiw	r24, 0x01	; 1
+     76e:	9c 83       	std	Y+4, r25	; 0x04
+     770:	8b 83       	std	Y+3, r24	; 0x03
+     772:	8b 81       	ldd	r24, Y+3	; 0x03
+     774:	9c 81       	ldd	r25, Y+4	; 0x04
+     776:	28 96       	adiw	r28, 0x08	; 8
+     778:	0f b6       	in	r0, 0x3f	; 63
+     77a:	f8 94       	cli
+     77c:	de bf       	out	0x3e, r29	; 62
+     77e:	0f be       	out	0x3f, r0	; 63
+     780:	cd bf       	out	0x3d, r28	; 61
+     782:	df 91       	pop	r29
+     784:	cf 91       	pop	r28
+     786:	08 95       	ret
+
+00000788 <xPortStartScheduler>:
+     788:	cf 93       	push	r28
+     78a:	df 93       	push	r29
+     78c:	cd b7       	in	r28, 0x3d	; 61
+     78e:	de b7       	in	r29, 0x3e	; 62
+     790:	0e 94 af 04 	call	0x95e	; 0x95e <prvSetupTimerInterrupt>
+     794:	a0 91 ec 06 	lds	r26, 0x06EC	; 0x8006ec <pxCurrentTCB>
+     798:	b0 91 ed 06 	lds	r27, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+     79c:	cd 91       	ld	r28, X+
+     79e:	cd bf       	out	0x3d, r28	; 61
+     7a0:	dd 91       	ld	r29, X+
+     7a2:	de bf       	out	0x3e, r29	; 62
+     7a4:	ff 91       	pop	r31
+     7a6:	ef 91       	pop	r30
+     7a8:	df 91       	pop	r29
+     7aa:	cf 91       	pop	r28
+     7ac:	bf 91       	pop	r27
+     7ae:	af 91       	pop	r26
+     7b0:	9f 91       	pop	r25
+     7b2:	8f 91       	pop	r24
+     7b4:	7f 91       	pop	r23
+     7b6:	6f 91       	pop	r22
+     7b8:	5f 91       	pop	r21
+     7ba:	4f 91       	pop	r20
+     7bc:	3f 91       	pop	r19
+     7be:	2f 91       	pop	r18
+     7c0:	1f 91       	pop	r17
+     7c2:	0f 91       	pop	r16
+     7c4:	ff 90       	pop	r15
+     7c6:	ef 90       	pop	r14
+     7c8:	df 90       	pop	r13
+     7ca:	cf 90       	pop	r12
+     7cc:	bf 90       	pop	r11
+     7ce:	af 90       	pop	r10
+     7d0:	9f 90       	pop	r9
+     7d2:	8f 90       	pop	r8
+     7d4:	7f 90       	pop	r7
+     7d6:	6f 90       	pop	r6
+     7d8:	5f 90       	pop	r5
+     7da:	4f 90       	pop	r4
+     7dc:	3f 90       	pop	r3
+     7de:	2f 90       	pop	r2
+     7e0:	1f 90       	pop	r1
+     7e2:	0f 90       	pop	r0
+     7e4:	0f be       	out	0x3f, r0	; 63
+     7e6:	0f 90       	pop	r0
+     7e8:	08 95       	ret
+     7ea:	81 e0       	ldi	r24, 0x01	; 1
+     7ec:	df 91       	pop	r29
+     7ee:	cf 91       	pop	r28
+     7f0:	08 95       	ret
+
+000007f2 <vPortYield>:
+     7f2:	0f 92       	push	r0
+     7f4:	0f b6       	in	r0, 0x3f	; 63
+     7f6:	f8 94       	cli
+     7f8:	0f 92       	push	r0
+     7fa:	1f 92       	push	r1
+     7fc:	11 24       	eor	r1, r1
+     7fe:	2f 92       	push	r2
+     800:	3f 92       	push	r3
+     802:	4f 92       	push	r4
+     804:	5f 92       	push	r5
+     806:	6f 92       	push	r6
+     808:	7f 92       	push	r7
+     80a:	8f 92       	push	r8
+     80c:	9f 92       	push	r9
+     80e:	af 92       	push	r10
+     810:	bf 92       	push	r11
+     812:	cf 92       	push	r12
+     814:	df 92       	push	r13
+     816:	ef 92       	push	r14
+     818:	ff 92       	push	r15
+     81a:	0f 93       	push	r16
+     81c:	1f 93       	push	r17
+     81e:	2f 93       	push	r18
+     820:	3f 93       	push	r19
+     822:	4f 93       	push	r20
+     824:	5f 93       	push	r21
+     826:	6f 93       	push	r22
+     828:	7f 93       	push	r23
+     82a:	8f 93       	push	r24
+     82c:	9f 93       	push	r25
+     82e:	af 93       	push	r26
+     830:	bf 93       	push	r27
+     832:	cf 93       	push	r28
+     834:	df 93       	push	r29
+     836:	ef 93       	push	r30
+     838:	ff 93       	push	r31
+     83a:	a0 91 ec 06 	lds	r26, 0x06EC	; 0x8006ec <pxCurrentTCB>
+     83e:	b0 91 ed 06 	lds	r27, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+     842:	0d b6       	in	r0, 0x3d	; 61
+     844:	0d 92       	st	X+, r0
+     846:	0e b6       	in	r0, 0x3e	; 62
+     848:	0d 92       	st	X+, r0
+     84a:	0e 94 d0 0b 	call	0x17a0	; 0x17a0 <vTaskSwitchContext>
+     84e:	a0 91 ec 06 	lds	r26, 0x06EC	; 0x8006ec <pxCurrentTCB>
+     852:	b0 91 ed 06 	lds	r27, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+     856:	cd 91       	ld	r28, X+
+     858:	cd bf       	out	0x3d, r28	; 61
+     85a:	dd 91       	ld	r29, X+
+     85c:	de bf       	out	0x3e, r29	; 62
+     85e:	ff 91       	pop	r31
+     860:	ef 91       	pop	r30
+     862:	df 91       	pop	r29
+     864:	cf 91       	pop	r28
+     866:	bf 91       	pop	r27
+     868:	af 91       	pop	r26
+     86a:	9f 91       	pop	r25
+     86c:	8f 91       	pop	r24
+     86e:	7f 91       	pop	r23
+     870:	6f 91       	pop	r22
+     872:	5f 91       	pop	r21
+     874:	4f 91       	pop	r20
+     876:	3f 91       	pop	r19
+     878:	2f 91       	pop	r18
+     87a:	1f 91       	pop	r17
+     87c:	0f 91       	pop	r16
+     87e:	ff 90       	pop	r15
+     880:	ef 90       	pop	r14
+     882:	df 90       	pop	r13
+     884:	cf 90       	pop	r12
+     886:	bf 90       	pop	r11
+     888:	af 90       	pop	r10
+     88a:	9f 90       	pop	r9
+     88c:	8f 90       	pop	r8
+     88e:	7f 90       	pop	r7
+     890:	6f 90       	pop	r6
+     892:	5f 90       	pop	r5
+     894:	4f 90       	pop	r4
+     896:	3f 90       	pop	r3
+     898:	2f 90       	pop	r2
+     89a:	1f 90       	pop	r1
+     89c:	0f 90       	pop	r0
+     89e:	0f be       	out	0x3f, r0	; 63
+     8a0:	0f 90       	pop	r0
+     8a2:	08 95       	ret
+	...
+
+000008a6 <vPortYieldFromTick>:
+     8a6:	0f 92       	push	r0
+     8a8:	0f b6       	in	r0, 0x3f	; 63
+     8aa:	f8 94       	cli
+     8ac:	0f 92       	push	r0
+     8ae:	1f 92       	push	r1
+     8b0:	11 24       	eor	r1, r1
+     8b2:	2f 92       	push	r2
+     8b4:	3f 92       	push	r3
+     8b6:	4f 92       	push	r4
+     8b8:	5f 92       	push	r5
+     8ba:	6f 92       	push	r6
+     8bc:	7f 92       	push	r7
+     8be:	8f 92       	push	r8
+     8c0:	9f 92       	push	r9
+     8c2:	af 92       	push	r10
+     8c4:	bf 92       	push	r11
+     8c6:	cf 92       	push	r12
+     8c8:	df 92       	push	r13
+     8ca:	ef 92       	push	r14
+     8cc:	ff 92       	push	r15
+     8ce:	0f 93       	push	r16
+     8d0:	1f 93       	push	r17
+     8d2:	2f 93       	push	r18
+     8d4:	3f 93       	push	r19
+     8d6:	4f 93       	push	r20
+     8d8:	5f 93       	push	r21
+     8da:	6f 93       	push	r22
+     8dc:	7f 93       	push	r23
+     8de:	8f 93       	push	r24
+     8e0:	9f 93       	push	r25
+     8e2:	af 93       	push	r26
+     8e4:	bf 93       	push	r27
+     8e6:	cf 93       	push	r28
+     8e8:	df 93       	push	r29
+     8ea:	ef 93       	push	r30
+     8ec:	ff 93       	push	r31
+     8ee:	a0 91 ec 06 	lds	r26, 0x06EC	; 0x8006ec <pxCurrentTCB>
+     8f2:	b0 91 ed 06 	lds	r27, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+     8f6:	0d b6       	in	r0, 0x3d	; 61
+     8f8:	0d 92       	st	X+, r0
+     8fa:	0e b6       	in	r0, 0x3e	; 62
+     8fc:	0d 92       	st	X+, r0
+     8fe:	0e 94 e3 0a 	call	0x15c6	; 0x15c6 <xTaskIncrementTick>
+     902:	0e 94 d0 0b 	call	0x17a0	; 0x17a0 <vTaskSwitchContext>
+     906:	a0 91 ec 06 	lds	r26, 0x06EC	; 0x8006ec <pxCurrentTCB>
+     90a:	b0 91 ed 06 	lds	r27, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+     90e:	cd 91       	ld	r28, X+
+     910:	cd bf       	out	0x3d, r28	; 61
+     912:	dd 91       	ld	r29, X+
+     914:	de bf       	out	0x3e, r29	; 62
+     916:	ff 91       	pop	r31
+     918:	ef 91       	pop	r30
+     91a:	df 91       	pop	r29
+     91c:	cf 91       	pop	r28
+     91e:	bf 91       	pop	r27
+     920:	af 91       	pop	r26
+     922:	9f 91       	pop	r25
+     924:	8f 91       	pop	r24
+     926:	7f 91       	pop	r23
+     928:	6f 91       	pop	r22
+     92a:	5f 91       	pop	r21
+     92c:	4f 91       	pop	r20
+     92e:	3f 91       	pop	r19
+     930:	2f 91       	pop	r18
+     932:	1f 91       	pop	r17
+     934:	0f 91       	pop	r16
+     936:	ff 90       	pop	r15
+     938:	ef 90       	pop	r14
+     93a:	df 90       	pop	r13
+     93c:	cf 90       	pop	r12
+     93e:	bf 90       	pop	r11
+     940:	af 90       	pop	r10
+     942:	9f 90       	pop	r9
+     944:	8f 90       	pop	r8
+     946:	7f 90       	pop	r7
+     948:	6f 90       	pop	r6
+     94a:	5f 90       	pop	r5
+     94c:	4f 90       	pop	r4
+     94e:	3f 90       	pop	r3
+     950:	2f 90       	pop	r2
+     952:	1f 90       	pop	r1
+     954:	0f 90       	pop	r0
+     956:	0f be       	out	0x3f, r0	; 63
+     958:	0f 90       	pop	r0
+     95a:	08 95       	ret
+	...
+
+0000095e <prvSetupTimerInterrupt>:
+     95e:	cf 93       	push	r28
+     960:	df 93       	push	r29
+     962:	00 d0       	rcall	.+0      	; 0x964 <prvSetupTimerInterrupt+0x6>
+     964:	00 d0       	rcall	.+0      	; 0x966 <prvSetupTimerInterrupt+0x8>
+     966:	1f 92       	push	r1
+     968:	cd b7       	in	r28, 0x3d	; 61
+     96a:	de b7       	in	r29, 0x3e	; 62
+     96c:	80 e8       	ldi	r24, 0x80	; 128
+     96e:	9e e3       	ldi	r25, 0x3E	; 62
+     970:	a0 e0       	ldi	r26, 0x00	; 0
+     972:	b0 e0       	ldi	r27, 0x00	; 0
+     974:	89 83       	std	Y+1, r24	; 0x01
+     976:	9a 83       	std	Y+2, r25	; 0x02
+     978:	ab 83       	std	Y+3, r26	; 0x03
+     97a:	bc 83       	std	Y+4, r27	; 0x04
+     97c:	89 81       	ldd	r24, Y+1	; 0x01
+     97e:	9a 81       	ldd	r25, Y+2	; 0x02
+     980:	ab 81       	ldd	r26, Y+3	; 0x03
+     982:	bc 81       	ldd	r27, Y+4	; 0x04
+     984:	68 94       	set
+     986:	15 f8       	bld	r1, 5
+     988:	b6 95       	lsr	r27
+     98a:	a7 95       	ror	r26
+     98c:	97 95       	ror	r25
+     98e:	87 95       	ror	r24
+     990:	16 94       	lsr	r1
+     992:	d1 f7       	brne	.-12     	; 0x988 <prvSetupTimerInterrupt+0x2a>
+     994:	89 83       	std	Y+1, r24	; 0x01
+     996:	9a 83       	std	Y+2, r25	; 0x02
+     998:	ab 83       	std	Y+3, r26	; 0x03
+     99a:	bc 83       	std	Y+4, r27	; 0x04
+     99c:	89 81       	ldd	r24, Y+1	; 0x01
+     99e:	9a 81       	ldd	r25, Y+2	; 0x02
+     9a0:	ab 81       	ldd	r26, Y+3	; 0x03
+     9a2:	bc 81       	ldd	r27, Y+4	; 0x04
+     9a4:	01 97       	sbiw	r24, 0x01	; 1
+     9a6:	a1 09       	sbc	r26, r1
+     9a8:	b1 09       	sbc	r27, r1
+     9aa:	89 83       	std	Y+1, r24	; 0x01
+     9ac:	9a 83       	std	Y+2, r25	; 0x02
+     9ae:	ab 83       	std	Y+3, r26	; 0x03
+     9b0:	bc 83       	std	Y+4, r27	; 0x04
+     9b2:	88 e8       	ldi	r24, 0x88	; 136
+     9b4:	90 e0       	ldi	r25, 0x00	; 0
+     9b6:	29 81       	ldd	r18, Y+1	; 0x01
+     9b8:	3a 81       	ldd	r19, Y+2	; 0x02
+     9ba:	fc 01       	movw	r30, r24
+     9bc:	31 83       	std	Z+1, r19	; 0x01
+     9be:	20 83       	st	Z, r18
+     9c0:	80 e8       	ldi	r24, 0x80	; 128
+     9c2:	90 e0       	ldi	r25, 0x00	; 0
+     9c4:	20 e8       	ldi	r18, 0x80	; 128
+     9c6:	30 e0       	ldi	r19, 0x00	; 0
+     9c8:	f9 01       	movw	r30, r18
+     9ca:	20 81       	ld	r18, Z
+     9cc:	2c 7f       	andi	r18, 0xFC	; 252
+     9ce:	fc 01       	movw	r30, r24
+     9d0:	20 83       	st	Z, r18
+     9d2:	8b e0       	ldi	r24, 0x0B	; 11
+     9d4:	8d 83       	std	Y+5, r24	; 0x05
+     9d6:	81 e8       	ldi	r24, 0x81	; 129
+     9d8:	90 e0       	ldi	r25, 0x00	; 0
+     9da:	2d 81       	ldd	r18, Y+5	; 0x05
+     9dc:	fc 01       	movw	r30, r24
+     9de:	20 83       	st	Z, r18
+     9e0:	8f e6       	ldi	r24, 0x6F	; 111
+     9e2:	90 e0       	ldi	r25, 0x00	; 0
+     9e4:	fc 01       	movw	r30, r24
+     9e6:	80 81       	ld	r24, Z
+     9e8:	8d 83       	std	Y+5, r24	; 0x05
+     9ea:	8d 81       	ldd	r24, Y+5	; 0x05
+     9ec:	82 60       	ori	r24, 0x02	; 2
+     9ee:	8d 83       	std	Y+5, r24	; 0x05
+     9f0:	8f e6       	ldi	r24, 0x6F	; 111
+     9f2:	90 e0       	ldi	r25, 0x00	; 0
+     9f4:	2d 81       	ldd	r18, Y+5	; 0x05
+     9f6:	fc 01       	movw	r30, r24
+     9f8:	20 83       	st	Z, r18
+     9fa:	00 00       	nop
+     9fc:	0f 90       	pop	r0
+     9fe:	0f 90       	pop	r0
+     a00:	0f 90       	pop	r0
+     a02:	0f 90       	pop	r0
+     a04:	0f 90       	pop	r0
+     a06:	df 91       	pop	r29
+     a08:	cf 91       	pop	r28
+     a0a:	08 95       	ret
+
+00000a0c <__vector_11>:
+     a0c:	0e 94 53 04 	call	0x8a6	; 0x8a6 <vPortYieldFromTick>
+     a10:	18 95       	reti
+	...
+
+00000a14 <xQueueGenericReset>:
+     a14:	cf 93       	push	r28
+     a16:	df 93       	push	r29
+     a18:	00 d0       	rcall	.+0      	; 0xa1a <xQueueGenericReset+0x6>
+     a1a:	00 d0       	rcall	.+0      	; 0xa1c <xQueueGenericReset+0x8>
+     a1c:	1f 92       	push	r1
+     a1e:	cd b7       	in	r28, 0x3d	; 61
+     a20:	de b7       	in	r29, 0x3e	; 62
+     a22:	9c 83       	std	Y+4, r25	; 0x04
+     a24:	8b 83       	std	Y+3, r24	; 0x03
+     a26:	6d 83       	std	Y+5, r22	; 0x05
+     a28:	8b 81       	ldd	r24, Y+3	; 0x03
+     a2a:	9c 81       	ldd	r25, Y+4	; 0x04
+     a2c:	9a 83       	std	Y+2, r25	; 0x02
+     a2e:	89 83       	std	Y+1, r24	; 0x01
+     a30:	0f b6       	in	r0, 0x3f	; 63
+     a32:	f8 94       	cli
+     a34:	0f 92       	push	r0
+     a36:	89 81       	ldd	r24, Y+1	; 0x01
+     a38:	9a 81       	ldd	r25, Y+2	; 0x02
+     a3a:	fc 01       	movw	r30, r24
+     a3c:	80 81       	ld	r24, Z
+     a3e:	91 81       	ldd	r25, Z+1	; 0x01
+     a40:	29 81       	ldd	r18, Y+1	; 0x01
+     a42:	3a 81       	ldd	r19, Y+2	; 0x02
+     a44:	f9 01       	movw	r30, r18
+     a46:	23 8d       	ldd	r18, Z+27	; 0x1b
+     a48:	42 2f       	mov	r20, r18
+     a4a:	50 e0       	ldi	r21, 0x00	; 0
+     a4c:	29 81       	ldd	r18, Y+1	; 0x01
+     a4e:	3a 81       	ldd	r19, Y+2	; 0x02
+     a50:	f9 01       	movw	r30, r18
+     a52:	24 8d       	ldd	r18, Z+28	; 0x1c
+     a54:	22 2f       	mov	r18, r18
+     a56:	30 e0       	ldi	r19, 0x00	; 0
+     a58:	42 9f       	mul	r20, r18
+     a5a:	b0 01       	movw	r22, r0
+     a5c:	43 9f       	mul	r20, r19
+     a5e:	70 0d       	add	r23, r0
+     a60:	52 9f       	mul	r21, r18
+     a62:	70 0d       	add	r23, r0
+     a64:	11 24       	eor	r1, r1
+     a66:	9b 01       	movw	r18, r22
+     a68:	28 0f       	add	r18, r24
+     a6a:	39 1f       	adc	r19, r25
+     a6c:	89 81       	ldd	r24, Y+1	; 0x01
+     a6e:	9a 81       	ldd	r25, Y+2	; 0x02
+     a70:	fc 01       	movw	r30, r24
+     a72:	33 83       	std	Z+3, r19	; 0x03
+     a74:	22 83       	std	Z+2, r18	; 0x02
+     a76:	89 81       	ldd	r24, Y+1	; 0x01
+     a78:	9a 81       	ldd	r25, Y+2	; 0x02
+     a7a:	fc 01       	movw	r30, r24
+     a7c:	12 8e       	std	Z+26, r1	; 0x1a
+     a7e:	89 81       	ldd	r24, Y+1	; 0x01
+     a80:	9a 81       	ldd	r25, Y+2	; 0x02
+     a82:	fc 01       	movw	r30, r24
+     a84:	20 81       	ld	r18, Z
+     a86:	31 81       	ldd	r19, Z+1	; 0x01
+     a88:	89 81       	ldd	r24, Y+1	; 0x01
+     a8a:	9a 81       	ldd	r25, Y+2	; 0x02
+     a8c:	fc 01       	movw	r30, r24
+     a8e:	35 83       	std	Z+5, r19	; 0x05
+     a90:	24 83       	std	Z+4, r18	; 0x04
+     a92:	89 81       	ldd	r24, Y+1	; 0x01
+     a94:	9a 81       	ldd	r25, Y+2	; 0x02
+     a96:	fc 01       	movw	r30, r24
+     a98:	80 81       	ld	r24, Z
+     a9a:	91 81       	ldd	r25, Z+1	; 0x01
+     a9c:	29 81       	ldd	r18, Y+1	; 0x01
+     a9e:	3a 81       	ldd	r19, Y+2	; 0x02
+     aa0:	f9 01       	movw	r30, r18
+     aa2:	23 8d       	ldd	r18, Z+27	; 0x1b
+     aa4:	22 2f       	mov	r18, r18
+     aa6:	30 e0       	ldi	r19, 0x00	; 0
+     aa8:	a9 01       	movw	r20, r18
+     aaa:	41 50       	subi	r20, 0x01	; 1
+     aac:	51 09       	sbc	r21, r1
+     aae:	29 81       	ldd	r18, Y+1	; 0x01
+     ab0:	3a 81       	ldd	r19, Y+2	; 0x02
+     ab2:	f9 01       	movw	r30, r18
+     ab4:	24 8d       	ldd	r18, Z+28	; 0x1c
+     ab6:	22 2f       	mov	r18, r18
+     ab8:	30 e0       	ldi	r19, 0x00	; 0
+     aba:	42 9f       	mul	r20, r18
+     abc:	b0 01       	movw	r22, r0
+     abe:	43 9f       	mul	r20, r19
+     ac0:	70 0d       	add	r23, r0
+     ac2:	52 9f       	mul	r21, r18
+     ac4:	70 0d       	add	r23, r0
+     ac6:	11 24       	eor	r1, r1
+     ac8:	9b 01       	movw	r18, r22
+     aca:	28 0f       	add	r18, r24
+     acc:	39 1f       	adc	r19, r25
+     ace:	89 81       	ldd	r24, Y+1	; 0x01
+     ad0:	9a 81       	ldd	r25, Y+2	; 0x02
+     ad2:	fc 01       	movw	r30, r24
+     ad4:	37 83       	std	Z+7, r19	; 0x07
+     ad6:	26 83       	std	Z+6, r18	; 0x06
+     ad8:	89 81       	ldd	r24, Y+1	; 0x01
+     ada:	9a 81       	ldd	r25, Y+2	; 0x02
+     adc:	2f ef       	ldi	r18, 0xFF	; 255
+     ade:	fc 01       	movw	r30, r24
+     ae0:	25 8f       	std	Z+29, r18	; 0x1d
+     ae2:	89 81       	ldd	r24, Y+1	; 0x01
+     ae4:	9a 81       	ldd	r25, Y+2	; 0x02
+     ae6:	2f ef       	ldi	r18, 0xFF	; 255
+     ae8:	fc 01       	movw	r30, r24
+     aea:	26 8f       	std	Z+30, r18	; 0x1e
+     aec:	8d 81       	ldd	r24, Y+5	; 0x05
+     aee:	88 23       	and	r24, r24
+     af0:	81 f4       	brne	.+32     	; 0xb12 <xQueueGenericReset+0xfe>
+     af2:	89 81       	ldd	r24, Y+1	; 0x01
+     af4:	9a 81       	ldd	r25, Y+2	; 0x02
+     af6:	fc 01       	movw	r30, r24
+     af8:	80 85       	ldd	r24, Z+8	; 0x08
+     afa:	88 23       	and	r24, r24
+     afc:	a1 f0       	breq	.+40     	; 0xb26 <xQueueGenericReset+0x112>
+     afe:	89 81       	ldd	r24, Y+1	; 0x01
+     b00:	9a 81       	ldd	r25, Y+2	; 0x02
+     b02:	08 96       	adiw	r24, 0x08	; 8
+     b04:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     b08:	88 23       	and	r24, r24
+     b0a:	69 f0       	breq	.+26     	; 0xb26 <xQueueGenericReset+0x112>
+     b0c:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+     b10:	0a c0       	rjmp	.+20     	; 0xb26 <xQueueGenericReset+0x112>
+     b12:	89 81       	ldd	r24, Y+1	; 0x01
+     b14:	9a 81       	ldd	r25, Y+2	; 0x02
+     b16:	08 96       	adiw	r24, 0x08	; 8
+     b18:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+     b1c:	89 81       	ldd	r24, Y+1	; 0x01
+     b1e:	9a 81       	ldd	r25, Y+2	; 0x02
+     b20:	41 96       	adiw	r24, 0x11	; 17
+     b22:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+     b26:	0f 90       	pop	r0
+     b28:	0f be       	out	0x3f, r0	; 63
+     b2a:	81 e0       	ldi	r24, 0x01	; 1
+     b2c:	0f 90       	pop	r0
+     b2e:	0f 90       	pop	r0
+     b30:	0f 90       	pop	r0
+     b32:	0f 90       	pop	r0
+     b34:	0f 90       	pop	r0
+     b36:	df 91       	pop	r29
+     b38:	cf 91       	pop	r28
+     b3a:	08 95       	ret
+
+00000b3c <xQueueGenericCreate>:
+     b3c:	0f 93       	push	r16
+     b3e:	1f 93       	push	r17
+     b40:	cf 93       	push	r28
+     b42:	df 93       	push	r29
+     b44:	cd b7       	in	r28, 0x3d	; 61
+     b46:	de b7       	in	r29, 0x3e	; 62
+     b48:	29 97       	sbiw	r28, 0x09	; 9
+     b4a:	0f b6       	in	r0, 0x3f	; 63
+     b4c:	f8 94       	cli
+     b4e:	de bf       	out	0x3e, r29	; 62
+     b50:	0f be       	out	0x3f, r0	; 63
+     b52:	cd bf       	out	0x3d, r28	; 61
+     b54:	8f 83       	std	Y+7, r24	; 0x07
+     b56:	68 87       	std	Y+8, r22	; 0x08
+     b58:	49 87       	std	Y+9, r20	; 0x09
+     b5a:	88 85       	ldd	r24, Y+8	; 0x08
+     b5c:	88 23       	and	r24, r24
+     b5e:	19 f4       	brne	.+6      	; 0xb66 <xQueueGenericCreate+0x2a>
+     b60:	1a 82       	std	Y+2, r1	; 0x02
+     b62:	19 82       	std	Y+1, r1	; 0x01
+     b64:	0f c0       	rjmp	.+30     	; 0xb84 <xQueueGenericCreate+0x48>
+     b66:	8f 81       	ldd	r24, Y+7	; 0x07
+     b68:	48 2f       	mov	r20, r24
+     b6a:	50 e0       	ldi	r21, 0x00	; 0
+     b6c:	88 85       	ldd	r24, Y+8	; 0x08
+     b6e:	28 2f       	mov	r18, r24
+     b70:	30 e0       	ldi	r19, 0x00	; 0
+     b72:	42 9f       	mul	r20, r18
+     b74:	c0 01       	movw	r24, r0
+     b76:	43 9f       	mul	r20, r19
+     b78:	90 0d       	add	r25, r0
+     b7a:	52 9f       	mul	r21, r18
+     b7c:	90 0d       	add	r25, r0
+     b7e:	11 24       	eor	r1, r1
+     b80:	9a 83       	std	Y+2, r25	; 0x02
+     b82:	89 83       	std	Y+1, r24	; 0x01
+     b84:	89 81       	ldd	r24, Y+1	; 0x01
+     b86:	9a 81       	ldd	r25, Y+2	; 0x02
+     b88:	4f 96       	adiw	r24, 0x1f	; 31
+     b8a:	0e 94 b9 01 	call	0x372	; 0x372 <pvPortMalloc>
+     b8e:	9c 83       	std	Y+4, r25	; 0x04
+     b90:	8b 83       	std	Y+3, r24	; 0x03
+     b92:	8b 81       	ldd	r24, Y+3	; 0x03
+     b94:	9c 81       	ldd	r25, Y+4	; 0x04
+     b96:	89 2b       	or	r24, r25
+     b98:	81 f0       	breq	.+32     	; 0xbba <xQueueGenericCreate+0x7e>
+     b9a:	8b 81       	ldd	r24, Y+3	; 0x03
+     b9c:	9c 81       	ldd	r25, Y+4	; 0x04
+     b9e:	4f 96       	adiw	r24, 0x1f	; 31
+     ba0:	9e 83       	std	Y+6, r25	; 0x06
+     ba2:	8d 83       	std	Y+5, r24	; 0x05
+     ba4:	2b 81       	ldd	r18, Y+3	; 0x03
+     ba6:	3c 81       	ldd	r19, Y+4	; 0x04
+     ba8:	8d 81       	ldd	r24, Y+5	; 0x05
+     baa:	9e 81       	ldd	r25, Y+6	; 0x06
+     bac:	89 01       	movw	r16, r18
+     bae:	29 85       	ldd	r18, Y+9	; 0x09
+     bb0:	ac 01       	movw	r20, r24
+     bb2:	68 85       	ldd	r22, Y+8	; 0x08
+     bb4:	8f 81       	ldd	r24, Y+7	; 0x07
+     bb6:	0e 94 ea 05 	call	0xbd4	; 0xbd4 <prvInitialiseNewQueue>
+     bba:	8b 81       	ldd	r24, Y+3	; 0x03
+     bbc:	9c 81       	ldd	r25, Y+4	; 0x04
+     bbe:	29 96       	adiw	r28, 0x09	; 9
+     bc0:	0f b6       	in	r0, 0x3f	; 63
+     bc2:	f8 94       	cli
+     bc4:	de bf       	out	0x3e, r29	; 62
+     bc6:	0f be       	out	0x3f, r0	; 63
+     bc8:	cd bf       	out	0x3d, r28	; 61
+     bca:	df 91       	pop	r29
+     bcc:	cf 91       	pop	r28
+     bce:	1f 91       	pop	r17
+     bd0:	0f 91       	pop	r16
+     bd2:	08 95       	ret
+
+00000bd4 <prvInitialiseNewQueue>:
+     bd4:	0f 93       	push	r16
+     bd6:	1f 93       	push	r17
+     bd8:	cf 93       	push	r28
+     bda:	df 93       	push	r29
+     bdc:	cd b7       	in	r28, 0x3d	; 61
+     bde:	de b7       	in	r29, 0x3e	; 62
+     be0:	27 97       	sbiw	r28, 0x07	; 7
+     be2:	0f b6       	in	r0, 0x3f	; 63
+     be4:	f8 94       	cli
+     be6:	de bf       	out	0x3e, r29	; 62
+     be8:	0f be       	out	0x3f, r0	; 63
+     bea:	cd bf       	out	0x3d, r28	; 61
+     bec:	89 83       	std	Y+1, r24	; 0x01
+     bee:	6a 83       	std	Y+2, r22	; 0x02
+     bf0:	5c 83       	std	Y+4, r21	; 0x04
+     bf2:	4b 83       	std	Y+3, r20	; 0x03
+     bf4:	2d 83       	std	Y+5, r18	; 0x05
+     bf6:	1f 83       	std	Y+7, r17	; 0x07
+     bf8:	0e 83       	std	Y+6, r16	; 0x06
+     bfa:	8a 81       	ldd	r24, Y+2	; 0x02
+     bfc:	88 23       	and	r24, r24
+     bfe:	41 f4       	brne	.+16     	; 0xc10 <prvInitialiseNewQueue+0x3c>
+     c00:	8e 81       	ldd	r24, Y+6	; 0x06
+     c02:	9f 81       	ldd	r25, Y+7	; 0x07
+     c04:	2e 81       	ldd	r18, Y+6	; 0x06
+     c06:	3f 81       	ldd	r19, Y+7	; 0x07
+     c08:	fc 01       	movw	r30, r24
+     c0a:	31 83       	std	Z+1, r19	; 0x01
+     c0c:	20 83       	st	Z, r18
+     c0e:	07 c0       	rjmp	.+14     	; 0xc1e <prvInitialiseNewQueue+0x4a>
+     c10:	8e 81       	ldd	r24, Y+6	; 0x06
+     c12:	9f 81       	ldd	r25, Y+7	; 0x07
+     c14:	2b 81       	ldd	r18, Y+3	; 0x03
+     c16:	3c 81       	ldd	r19, Y+4	; 0x04
+     c18:	fc 01       	movw	r30, r24
+     c1a:	31 83       	std	Z+1, r19	; 0x01
+     c1c:	20 83       	st	Z, r18
+     c1e:	8e 81       	ldd	r24, Y+6	; 0x06
+     c20:	9f 81       	ldd	r25, Y+7	; 0x07
+     c22:	29 81       	ldd	r18, Y+1	; 0x01
+     c24:	fc 01       	movw	r30, r24
+     c26:	23 8f       	std	Z+27, r18	; 0x1b
+     c28:	8e 81       	ldd	r24, Y+6	; 0x06
+     c2a:	9f 81       	ldd	r25, Y+7	; 0x07
+     c2c:	2a 81       	ldd	r18, Y+2	; 0x02
+     c2e:	fc 01       	movw	r30, r24
+     c30:	24 8f       	std	Z+28, r18	; 0x1c
+     c32:	8e 81       	ldd	r24, Y+6	; 0x06
+     c34:	9f 81       	ldd	r25, Y+7	; 0x07
+     c36:	61 e0       	ldi	r22, 0x01	; 1
+     c38:	0e 94 0a 05 	call	0xa14	; 0xa14 <xQueueGenericReset>
+     c3c:	00 00       	nop
+     c3e:	27 96       	adiw	r28, 0x07	; 7
+     c40:	0f b6       	in	r0, 0x3f	; 63
+     c42:	f8 94       	cli
+     c44:	de bf       	out	0x3e, r29	; 62
+     c46:	0f be       	out	0x3f, r0	; 63
+     c48:	cd bf       	out	0x3d, r28	; 61
+     c4a:	df 91       	pop	r29
+     c4c:	cf 91       	pop	r28
+     c4e:	1f 91       	pop	r17
+     c50:	0f 91       	pop	r16
+     c52:	08 95       	ret
+
+00000c54 <xQueueGiveFromISR>:
+     c54:	cf 93       	push	r28
+     c56:	df 93       	push	r29
+     c58:	cd b7       	in	r28, 0x3d	; 61
+     c5a:	de b7       	in	r29, 0x3e	; 62
+     c5c:	2a 97       	sbiw	r28, 0x0a	; 10
+     c5e:	0f b6       	in	r0, 0x3f	; 63
+     c60:	f8 94       	cli
+     c62:	de bf       	out	0x3e, r29	; 62
+     c64:	0f be       	out	0x3f, r0	; 63
+     c66:	cd bf       	out	0x3d, r28	; 61
+     c68:	98 87       	std	Y+8, r25	; 0x08
+     c6a:	8f 83       	std	Y+7, r24	; 0x07
+     c6c:	7a 87       	std	Y+10, r23	; 0x0a
+     c6e:	69 87       	std	Y+9, r22	; 0x09
+     c70:	8f 81       	ldd	r24, Y+7	; 0x07
+     c72:	98 85       	ldd	r25, Y+8	; 0x08
+     c74:	9b 83       	std	Y+3, r25	; 0x03
+     c76:	8a 83       	std	Y+2, r24	; 0x02
+     c78:	1c 82       	std	Y+4, r1	; 0x04
+     c7a:	8a 81       	ldd	r24, Y+2	; 0x02
+     c7c:	9b 81       	ldd	r25, Y+3	; 0x03
+     c7e:	fc 01       	movw	r30, r24
+     c80:	82 8d       	ldd	r24, Z+26	; 0x1a
+     c82:	8d 83       	std	Y+5, r24	; 0x05
+     c84:	8a 81       	ldd	r24, Y+2	; 0x02
+     c86:	9b 81       	ldd	r25, Y+3	; 0x03
+     c88:	fc 01       	movw	r30, r24
+     c8a:	93 8d       	ldd	r25, Z+27	; 0x1b
+     c8c:	8d 81       	ldd	r24, Y+5	; 0x05
+     c8e:	89 17       	cp	r24, r25
+     c90:	80 f5       	brcc	.+96     	; 0xcf2 <xQueueGiveFromISR+0x9e>
+     c92:	8a 81       	ldd	r24, Y+2	; 0x02
+     c94:	9b 81       	ldd	r25, Y+3	; 0x03
+     c96:	fc 01       	movw	r30, r24
+     c98:	86 8d       	ldd	r24, Z+30	; 0x1e
+     c9a:	8e 83       	std	Y+6, r24	; 0x06
+     c9c:	8d 81       	ldd	r24, Y+5	; 0x05
+     c9e:	21 e0       	ldi	r18, 0x01	; 1
+     ca0:	28 0f       	add	r18, r24
+     ca2:	8a 81       	ldd	r24, Y+2	; 0x02
+     ca4:	9b 81       	ldd	r25, Y+3	; 0x03
+     ca6:	fc 01       	movw	r30, r24
+     ca8:	22 8f       	std	Z+26, r18	; 0x1a
+     caa:	8e 81       	ldd	r24, Y+6	; 0x06
+     cac:	8f 3f       	cpi	r24, 0xFF	; 255
+     cae:	b9 f4       	brne	.+46     	; 0xcde <xQueueGiveFromISR+0x8a>
+     cb0:	8a 81       	ldd	r24, Y+2	; 0x02
+     cb2:	9b 81       	ldd	r25, Y+3	; 0x03
+     cb4:	fc 01       	movw	r30, r24
+     cb6:	81 89       	ldd	r24, Z+17	; 0x11
+     cb8:	88 23       	and	r24, r24
+     cba:	c1 f0       	breq	.+48     	; 0xcec <xQueueGiveFromISR+0x98>
+     cbc:	8a 81       	ldd	r24, Y+2	; 0x02
+     cbe:	9b 81       	ldd	r25, Y+3	; 0x03
+     cc0:	41 96       	adiw	r24, 0x11	; 17
+     cc2:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     cc6:	88 23       	and	r24, r24
+     cc8:	89 f0       	breq	.+34     	; 0xcec <xQueueGiveFromISR+0x98>
+     cca:	89 85       	ldd	r24, Y+9	; 0x09
+     ccc:	9a 85       	ldd	r25, Y+10	; 0x0a
+     cce:	89 2b       	or	r24, r25
+     cd0:	69 f0       	breq	.+26     	; 0xcec <xQueueGiveFromISR+0x98>
+     cd2:	89 85       	ldd	r24, Y+9	; 0x09
+     cd4:	9a 85       	ldd	r25, Y+10	; 0x0a
+     cd6:	21 e0       	ldi	r18, 0x01	; 1
+     cd8:	fc 01       	movw	r30, r24
+     cda:	20 83       	st	Z, r18
+     cdc:	07 c0       	rjmp	.+14     	; 0xcec <xQueueGiveFromISR+0x98>
+     cde:	8e 81       	ldd	r24, Y+6	; 0x06
+     ce0:	8f 5f       	subi	r24, 0xFF	; 255
+     ce2:	28 2f       	mov	r18, r24
+     ce4:	8a 81       	ldd	r24, Y+2	; 0x02
+     ce6:	9b 81       	ldd	r25, Y+3	; 0x03
+     ce8:	fc 01       	movw	r30, r24
+     cea:	26 8f       	std	Z+30, r18	; 0x1e
+     cec:	81 e0       	ldi	r24, 0x01	; 1
+     cee:	89 83       	std	Y+1, r24	; 0x01
+     cf0:	01 c0       	rjmp	.+2      	; 0xcf4 <xQueueGiveFromISR+0xa0>
+     cf2:	19 82       	std	Y+1, r1	; 0x01
+     cf4:	89 81       	ldd	r24, Y+1	; 0x01
+     cf6:	2a 96       	adiw	r28, 0x0a	; 10
+     cf8:	0f b6       	in	r0, 0x3f	; 63
+     cfa:	f8 94       	cli
+     cfc:	de bf       	out	0x3e, r29	; 62
+     cfe:	0f be       	out	0x3f, r0	; 63
+     d00:	cd bf       	out	0x3d, r28	; 61
+     d02:	df 91       	pop	r29
+     d04:	cf 91       	pop	r28
+     d06:	08 95       	ret
+
+00000d08 <xQueueGenericReceive>:
+     d08:	cf 93       	push	r28
+     d0a:	df 93       	push	r29
+     d0c:	cd b7       	in	r28, 0x3d	; 61
+     d0e:	de b7       	in	r29, 0x3e	; 62
+     d10:	60 97       	sbiw	r28, 0x10	; 16
+     d12:	0f b6       	in	r0, 0x3f	; 63
+     d14:	f8 94       	cli
+     d16:	de bf       	out	0x3e, r29	; 62
+     d18:	0f be       	out	0x3f, r0	; 63
+     d1a:	cd bf       	out	0x3d, r28	; 61
+     d1c:	9b 87       	std	Y+11, r25	; 0x0b
+     d1e:	8a 87       	std	Y+10, r24	; 0x0a
+     d20:	7d 87       	std	Y+13, r23	; 0x0d
+     d22:	6c 87       	std	Y+12, r22	; 0x0c
+     d24:	5f 87       	std	Y+15, r21	; 0x0f
+     d26:	4e 87       	std	Y+14, r20	; 0x0e
+     d28:	28 8b       	std	Y+16, r18	; 0x10
+     d2a:	19 82       	std	Y+1, r1	; 0x01
+     d2c:	8a 85       	ldd	r24, Y+10	; 0x0a
+     d2e:	9b 85       	ldd	r25, Y+11	; 0x0b
+     d30:	9b 83       	std	Y+3, r25	; 0x03
+     d32:	8a 83       	std	Y+2, r24	; 0x02
+     d34:	0f b6       	in	r0, 0x3f	; 63
+     d36:	f8 94       	cli
+     d38:	0f 92       	push	r0
+     d3a:	8a 81       	ldd	r24, Y+2	; 0x02
+     d3c:	9b 81       	ldd	r25, Y+3	; 0x03
+     d3e:	fc 01       	movw	r30, r24
+     d40:	82 8d       	ldd	r24, Z+26	; 0x1a
+     d42:	8c 83       	std	Y+4, r24	; 0x04
+     d44:	8c 81       	ldd	r24, Y+4	; 0x04
+     d46:	88 23       	and	r24, r24
+     d48:	09 f4       	brne	.+2      	; 0xd4c <xQueueGenericReceive+0x44>
+     d4a:	42 c0       	rjmp	.+132    	; 0xdd0 <xQueueGenericReceive+0xc8>
+     d4c:	8a 81       	ldd	r24, Y+2	; 0x02
+     d4e:	9b 81       	ldd	r25, Y+3	; 0x03
+     d50:	fc 01       	movw	r30, r24
+     d52:	86 81       	ldd	r24, Z+6	; 0x06
+     d54:	97 81       	ldd	r25, Z+7	; 0x07
+     d56:	9e 83       	std	Y+6, r25	; 0x06
+     d58:	8d 83       	std	Y+5, r24	; 0x05
+     d5a:	2c 85       	ldd	r18, Y+12	; 0x0c
+     d5c:	3d 85       	ldd	r19, Y+13	; 0x0d
+     d5e:	8a 81       	ldd	r24, Y+2	; 0x02
+     d60:	9b 81       	ldd	r25, Y+3	; 0x03
+     d62:	b9 01       	movw	r22, r18
+     d64:	0e 94 58 07 	call	0xeb0	; 0xeb0 <prvCopyDataFromQueue>
+     d68:	88 89       	ldd	r24, Y+16	; 0x10
+     d6a:	88 23       	and	r24, r24
+     d6c:	b9 f4       	brne	.+46     	; 0xd9c <xQueueGenericReceive+0x94>
+     d6e:	8c 81       	ldd	r24, Y+4	; 0x04
+     d70:	2f ef       	ldi	r18, 0xFF	; 255
+     d72:	28 0f       	add	r18, r24
+     d74:	8a 81       	ldd	r24, Y+2	; 0x02
+     d76:	9b 81       	ldd	r25, Y+3	; 0x03
+     d78:	fc 01       	movw	r30, r24
+     d7a:	22 8f       	std	Z+26, r18	; 0x1a
+     d7c:	8a 81       	ldd	r24, Y+2	; 0x02
+     d7e:	9b 81       	ldd	r25, Y+3	; 0x03
+     d80:	fc 01       	movw	r30, r24
+     d82:	80 85       	ldd	r24, Z+8	; 0x08
+     d84:	88 23       	and	r24, r24
+     d86:	01 f1       	breq	.+64     	; 0xdc8 <xQueueGenericReceive+0xc0>
+     d88:	8a 81       	ldd	r24, Y+2	; 0x02
+     d8a:	9b 81       	ldd	r25, Y+3	; 0x03
+     d8c:	08 96       	adiw	r24, 0x08	; 8
+     d8e:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     d92:	88 23       	and	r24, r24
+     d94:	c9 f0       	breq	.+50     	; 0xdc8 <xQueueGenericReceive+0xc0>
+     d96:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+     d9a:	16 c0       	rjmp	.+44     	; 0xdc8 <xQueueGenericReceive+0xc0>
+     d9c:	8a 81       	ldd	r24, Y+2	; 0x02
+     d9e:	9b 81       	ldd	r25, Y+3	; 0x03
+     da0:	2d 81       	ldd	r18, Y+5	; 0x05
+     da2:	3e 81       	ldd	r19, Y+6	; 0x06
+     da4:	fc 01       	movw	r30, r24
+     da6:	37 83       	std	Z+7, r19	; 0x07
+     da8:	26 83       	std	Z+6, r18	; 0x06
+     daa:	8a 81       	ldd	r24, Y+2	; 0x02
+     dac:	9b 81       	ldd	r25, Y+3	; 0x03
+     dae:	fc 01       	movw	r30, r24
+     db0:	81 89       	ldd	r24, Z+17	; 0x11
+     db2:	88 23       	and	r24, r24
+     db4:	49 f0       	breq	.+18     	; 0xdc8 <xQueueGenericReceive+0xc0>
+     db6:	8a 81       	ldd	r24, Y+2	; 0x02
+     db8:	9b 81       	ldd	r25, Y+3	; 0x03
+     dba:	41 96       	adiw	r24, 0x11	; 17
+     dbc:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     dc0:	88 23       	and	r24, r24
+     dc2:	11 f0       	breq	.+4      	; 0xdc8 <xQueueGenericReceive+0xc0>
+     dc4:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+     dc8:	0f 90       	pop	r0
+     dca:	0f be       	out	0x3f, r0	; 63
+     dcc:	81 e0       	ldi	r24, 0x01	; 1
+     dce:	67 c0       	rjmp	.+206    	; 0xe9e <xQueueGenericReceive+0x196>
+     dd0:	8e 85       	ldd	r24, Y+14	; 0x0e
+     dd2:	9f 85       	ldd	r25, Y+15	; 0x0f
+     dd4:	89 2b       	or	r24, r25
+     dd6:	21 f4       	brne	.+8      	; 0xde0 <xQueueGenericReceive+0xd8>
+     dd8:	0f 90       	pop	r0
+     dda:	0f be       	out	0x3f, r0	; 63
+     ddc:	80 e0       	ldi	r24, 0x00	; 0
+     dde:	5f c0       	rjmp	.+190    	; 0xe9e <xQueueGenericReceive+0x196>
+     de0:	89 81       	ldd	r24, Y+1	; 0x01
+     de2:	88 23       	and	r24, r24
+     de4:	31 f4       	brne	.+12     	; 0xdf2 <xQueueGenericReceive+0xea>
+     de6:	ce 01       	movw	r24, r28
+     de8:	07 96       	adiw	r24, 0x07	; 7
+     dea:	0e 94 d4 0c 	call	0x19a8	; 0x19a8 <vTaskSetTimeOutState>
+     dee:	81 e0       	ldi	r24, 0x01	; 1
+     df0:	89 83       	std	Y+1, r24	; 0x01
+     df2:	0f 90       	pop	r0
+     df4:	0f be       	out	0x3f, r0	; 63
+     df6:	0e 94 3f 0a 	call	0x147e	; 0x147e <vTaskSuspendAll>
+     dfa:	0f b6       	in	r0, 0x3f	; 63
+     dfc:	f8 94       	cli
+     dfe:	0f 92       	push	r0
+     e00:	8a 81       	ldd	r24, Y+2	; 0x02
+     e02:	9b 81       	ldd	r25, Y+3	; 0x03
+     e04:	fc 01       	movw	r30, r24
+     e06:	85 8d       	ldd	r24, Z+29	; 0x1d
+     e08:	8f 3f       	cpi	r24, 0xFF	; 255
+     e0a:	21 f4       	brne	.+8      	; 0xe14 <xQueueGenericReceive+0x10c>
+     e0c:	8a 81       	ldd	r24, Y+2	; 0x02
+     e0e:	9b 81       	ldd	r25, Y+3	; 0x03
+     e10:	fc 01       	movw	r30, r24
+     e12:	15 8e       	std	Z+29, r1	; 0x1d
+     e14:	8a 81       	ldd	r24, Y+2	; 0x02
+     e16:	9b 81       	ldd	r25, Y+3	; 0x03
+     e18:	fc 01       	movw	r30, r24
+     e1a:	86 8d       	ldd	r24, Z+30	; 0x1e
+     e1c:	8f 3f       	cpi	r24, 0xFF	; 255
+     e1e:	21 f4       	brne	.+8      	; 0xe28 <xQueueGenericReceive+0x120>
+     e20:	8a 81       	ldd	r24, Y+2	; 0x02
+     e22:	9b 81       	ldd	r25, Y+3	; 0x03
+     e24:	fc 01       	movw	r30, r24
+     e26:	16 8e       	std	Z+30, r1	; 0x1e
+     e28:	0f 90       	pop	r0
+     e2a:	0f be       	out	0x3f, r0	; 63
+     e2c:	9e 01       	movw	r18, r28
+     e2e:	22 5f       	subi	r18, 0xF2	; 242
+     e30:	3f 4f       	sbci	r19, 0xFF	; 255
+     e32:	ce 01       	movw	r24, r28
+     e34:	07 96       	adiw	r24, 0x07	; 7
+     e36:	b9 01       	movw	r22, r18
+     e38:	0e 94 f0 0c 	call	0x19e0	; 0x19e0 <xTaskCheckForTimeOut>
+     e3c:	88 23       	and	r24, r24
+     e3e:	09 f5       	brne	.+66     	; 0xe82 <xQueueGenericReceive+0x17a>
+     e40:	8a 81       	ldd	r24, Y+2	; 0x02
+     e42:	9b 81       	ldd	r25, Y+3	; 0x03
+     e44:	0e 94 07 08 	call	0x100e	; 0x100e <prvIsQueueEmpty>
+     e48:	88 23       	and	r24, r24
+     e4a:	a1 f0       	breq	.+40     	; 0xe74 <xQueueGenericReceive+0x16c>
+     e4c:	2e 85       	ldd	r18, Y+14	; 0x0e
+     e4e:	3f 85       	ldd	r19, Y+15	; 0x0f
+     e50:	8a 81       	ldd	r24, Y+2	; 0x02
+     e52:	9b 81       	ldd	r25, Y+3	; 0x03
+     e54:	41 96       	adiw	r24, 0x11	; 17
+     e56:	b9 01       	movw	r22, r18
+     e58:	0e 94 44 0c 	call	0x1888	; 0x1888 <vTaskPlaceOnEventList>
+     e5c:	8a 81       	ldd	r24, Y+2	; 0x02
+     e5e:	9b 81       	ldd	r25, Y+3	; 0x03
+     e60:	0e 94 a9 07 	call	0xf52	; 0xf52 <prvUnlockQueue>
+     e64:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+     e68:	88 23       	and	r24, r24
+     e6a:	09 f0       	breq	.+2      	; 0xe6e <xQueueGenericReceive+0x166>
+     e6c:	63 cf       	rjmp	.-314    	; 0xd34 <xQueueGenericReceive+0x2c>
+     e6e:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+     e72:	60 cf       	rjmp	.-320    	; 0xd34 <xQueueGenericReceive+0x2c>
+     e74:	8a 81       	ldd	r24, Y+2	; 0x02
+     e76:	9b 81       	ldd	r25, Y+3	; 0x03
+     e78:	0e 94 a9 07 	call	0xf52	; 0xf52 <prvUnlockQueue>
+     e7c:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+     e80:	59 cf       	rjmp	.-334    	; 0xd34 <xQueueGenericReceive+0x2c>
+     e82:	8a 81       	ldd	r24, Y+2	; 0x02
+     e84:	9b 81       	ldd	r25, Y+3	; 0x03
+     e86:	0e 94 a9 07 	call	0xf52	; 0xf52 <prvUnlockQueue>
+     e8a:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+     e8e:	8a 81       	ldd	r24, Y+2	; 0x02
+     e90:	9b 81       	ldd	r25, Y+3	; 0x03
+     e92:	0e 94 07 08 	call	0x100e	; 0x100e <prvIsQueueEmpty>
+     e96:	88 23       	and	r24, r24
+     e98:	09 f4       	brne	.+2      	; 0xe9c <xQueueGenericReceive+0x194>
+     e9a:	4c cf       	rjmp	.-360    	; 0xd34 <xQueueGenericReceive+0x2c>
+     e9c:	80 e0       	ldi	r24, 0x00	; 0
+     e9e:	60 96       	adiw	r28, 0x10	; 16
+     ea0:	0f b6       	in	r0, 0x3f	; 63
+     ea2:	f8 94       	cli
+     ea4:	de bf       	out	0x3e, r29	; 62
+     ea6:	0f be       	out	0x3f, r0	; 63
+     ea8:	cd bf       	out	0x3d, r28	; 61
+     eaa:	df 91       	pop	r29
+     eac:	cf 91       	pop	r28
+     eae:	08 95       	ret
+
+00000eb0 <prvCopyDataFromQueue>:
+     eb0:	cf 93       	push	r28
+     eb2:	df 93       	push	r29
+     eb4:	00 d0       	rcall	.+0      	; 0xeb6 <prvCopyDataFromQueue+0x6>
+     eb6:	00 d0       	rcall	.+0      	; 0xeb8 <prvCopyDataFromQueue+0x8>
+     eb8:	cd b7       	in	r28, 0x3d	; 61
+     eba:	de b7       	in	r29, 0x3e	; 62
+     ebc:	9a 83       	std	Y+2, r25	; 0x02
+     ebe:	89 83       	std	Y+1, r24	; 0x01
+     ec0:	7c 83       	std	Y+4, r23	; 0x04
+     ec2:	6b 83       	std	Y+3, r22	; 0x03
+     ec4:	89 81       	ldd	r24, Y+1	; 0x01
+     ec6:	9a 81       	ldd	r25, Y+2	; 0x02
+     ec8:	fc 01       	movw	r30, r24
+     eca:	84 8d       	ldd	r24, Z+28	; 0x1c
+     ecc:	88 23       	and	r24, r24
+     ece:	c9 f1       	breq	.+114    	; 0xf42 <prvCopyDataFromQueue+0x92>
+     ed0:	89 81       	ldd	r24, Y+1	; 0x01
+     ed2:	9a 81       	ldd	r25, Y+2	; 0x02
+     ed4:	fc 01       	movw	r30, r24
+     ed6:	26 81       	ldd	r18, Z+6	; 0x06
+     ed8:	37 81       	ldd	r19, Z+7	; 0x07
+     eda:	89 81       	ldd	r24, Y+1	; 0x01
+     edc:	9a 81       	ldd	r25, Y+2	; 0x02
+     ede:	fc 01       	movw	r30, r24
+     ee0:	84 8d       	ldd	r24, Z+28	; 0x1c
+     ee2:	88 2f       	mov	r24, r24
+     ee4:	90 e0       	ldi	r25, 0x00	; 0
+     ee6:	28 0f       	add	r18, r24
+     ee8:	39 1f       	adc	r19, r25
+     eea:	89 81       	ldd	r24, Y+1	; 0x01
+     eec:	9a 81       	ldd	r25, Y+2	; 0x02
+     eee:	fc 01       	movw	r30, r24
+     ef0:	37 83       	std	Z+7, r19	; 0x07
+     ef2:	26 83       	std	Z+6, r18	; 0x06
+     ef4:	89 81       	ldd	r24, Y+1	; 0x01
+     ef6:	9a 81       	ldd	r25, Y+2	; 0x02
+     ef8:	fc 01       	movw	r30, r24
+     efa:	26 81       	ldd	r18, Z+6	; 0x06
+     efc:	37 81       	ldd	r19, Z+7	; 0x07
+     efe:	89 81       	ldd	r24, Y+1	; 0x01
+     f00:	9a 81       	ldd	r25, Y+2	; 0x02
+     f02:	fc 01       	movw	r30, r24
+     f04:	82 81       	ldd	r24, Z+2	; 0x02
+     f06:	93 81       	ldd	r25, Z+3	; 0x03
+     f08:	28 17       	cp	r18, r24
+     f0a:	39 07       	cpc	r19, r25
+     f0c:	50 f0       	brcs	.+20     	; 0xf22 <prvCopyDataFromQueue+0x72>
+     f0e:	89 81       	ldd	r24, Y+1	; 0x01
+     f10:	9a 81       	ldd	r25, Y+2	; 0x02
+     f12:	fc 01       	movw	r30, r24
+     f14:	20 81       	ld	r18, Z
+     f16:	31 81       	ldd	r19, Z+1	; 0x01
+     f18:	89 81       	ldd	r24, Y+1	; 0x01
+     f1a:	9a 81       	ldd	r25, Y+2	; 0x02
+     f1c:	fc 01       	movw	r30, r24
+     f1e:	37 83       	std	Z+7, r19	; 0x07
+     f20:	26 83       	std	Z+6, r18	; 0x06
+     f22:	89 81       	ldd	r24, Y+1	; 0x01
+     f24:	9a 81       	ldd	r25, Y+2	; 0x02
+     f26:	fc 01       	movw	r30, r24
+     f28:	84 8d       	ldd	r24, Z+28	; 0x1c
+     f2a:	48 2f       	mov	r20, r24
+     f2c:	50 e0       	ldi	r21, 0x00	; 0
+     f2e:	89 81       	ldd	r24, Y+1	; 0x01
+     f30:	9a 81       	ldd	r25, Y+2	; 0x02
+     f32:	fc 01       	movw	r30, r24
+     f34:	26 81       	ldd	r18, Z+6	; 0x06
+     f36:	37 81       	ldd	r19, Z+7	; 0x07
+     f38:	8b 81       	ldd	r24, Y+3	; 0x03
+     f3a:	9c 81       	ldd	r25, Y+4	; 0x04
+     f3c:	b9 01       	movw	r22, r18
+     f3e:	0e 94 e7 0f 	call	0x1fce	; 0x1fce <memcpy>
+     f42:	00 00       	nop
+     f44:	0f 90       	pop	r0
+     f46:	0f 90       	pop	r0
+     f48:	0f 90       	pop	r0
+     f4a:	0f 90       	pop	r0
+     f4c:	df 91       	pop	r29
+     f4e:	cf 91       	pop	r28
+     f50:	08 95       	ret
+
+00000f52 <prvUnlockQueue>:
+     f52:	cf 93       	push	r28
+     f54:	df 93       	push	r29
+     f56:	00 d0       	rcall	.+0      	; 0xf58 <prvUnlockQueue+0x6>
+     f58:	00 d0       	rcall	.+0      	; 0xf5a <prvUnlockQueue+0x8>
+     f5a:	cd b7       	in	r28, 0x3d	; 61
+     f5c:	de b7       	in	r29, 0x3e	; 62
+     f5e:	9c 83       	std	Y+4, r25	; 0x04
+     f60:	8b 83       	std	Y+3, r24	; 0x03
+     f62:	0f b6       	in	r0, 0x3f	; 63
+     f64:	f8 94       	cli
+     f66:	0f 92       	push	r0
+     f68:	8b 81       	ldd	r24, Y+3	; 0x03
+     f6a:	9c 81       	ldd	r25, Y+4	; 0x04
+     f6c:	fc 01       	movw	r30, r24
+     f6e:	86 8d       	ldd	r24, Z+30	; 0x1e
+     f70:	89 83       	std	Y+1, r24	; 0x01
+     f72:	12 c0       	rjmp	.+36     	; 0xf98 <prvUnlockQueue+0x46>
+     f74:	8b 81       	ldd	r24, Y+3	; 0x03
+     f76:	9c 81       	ldd	r25, Y+4	; 0x04
+     f78:	fc 01       	movw	r30, r24
+     f7a:	81 89       	ldd	r24, Z+17	; 0x11
+     f7c:	88 23       	and	r24, r24
+     f7e:	81 f0       	breq	.+32     	; 0xfa0 <prvUnlockQueue+0x4e>
+     f80:	8b 81       	ldd	r24, Y+3	; 0x03
+     f82:	9c 81       	ldd	r25, Y+4	; 0x04
+     f84:	41 96       	adiw	r24, 0x11	; 17
+     f86:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     f8a:	88 23       	and	r24, r24
+     f8c:	11 f0       	breq	.+4      	; 0xf92 <prvUnlockQueue+0x40>
+     f8e:	0e 94 58 0d 	call	0x1ab0	; 0x1ab0 <vTaskMissedYield>
+     f92:	89 81       	ldd	r24, Y+1	; 0x01
+     f94:	81 50       	subi	r24, 0x01	; 1
+     f96:	89 83       	std	Y+1, r24	; 0x01
+     f98:	89 81       	ldd	r24, Y+1	; 0x01
+     f9a:	18 16       	cp	r1, r24
+     f9c:	5c f3       	brlt	.-42     	; 0xf74 <prvUnlockQueue+0x22>
+     f9e:	01 c0       	rjmp	.+2      	; 0xfa2 <prvUnlockQueue+0x50>
+     fa0:	00 00       	nop
+     fa2:	8b 81       	ldd	r24, Y+3	; 0x03
+     fa4:	9c 81       	ldd	r25, Y+4	; 0x04
+     fa6:	2f ef       	ldi	r18, 0xFF	; 255
+     fa8:	fc 01       	movw	r30, r24
+     faa:	26 8f       	std	Z+30, r18	; 0x1e
+     fac:	0f 90       	pop	r0
+     fae:	0f be       	out	0x3f, r0	; 63
+     fb0:	0f b6       	in	r0, 0x3f	; 63
+     fb2:	f8 94       	cli
+     fb4:	0f 92       	push	r0
+     fb6:	8b 81       	ldd	r24, Y+3	; 0x03
+     fb8:	9c 81       	ldd	r25, Y+4	; 0x04
+     fba:	fc 01       	movw	r30, r24
+     fbc:	85 8d       	ldd	r24, Z+29	; 0x1d
+     fbe:	8a 83       	std	Y+2, r24	; 0x02
+     fc0:	12 c0       	rjmp	.+36     	; 0xfe6 <prvUnlockQueue+0x94>
+     fc2:	8b 81       	ldd	r24, Y+3	; 0x03
+     fc4:	9c 81       	ldd	r25, Y+4	; 0x04
+     fc6:	fc 01       	movw	r30, r24
+     fc8:	80 85       	ldd	r24, Z+8	; 0x08
+     fca:	88 23       	and	r24, r24
+     fcc:	81 f0       	breq	.+32     	; 0xfee <prvUnlockQueue+0x9c>
+     fce:	8b 81       	ldd	r24, Y+3	; 0x03
+     fd0:	9c 81       	ldd	r25, Y+4	; 0x04
+     fd2:	08 96       	adiw	r24, 0x08	; 8
+     fd4:	0e 94 67 0c 	call	0x18ce	; 0x18ce <xTaskRemoveFromEventList>
+     fd8:	88 23       	and	r24, r24
+     fda:	11 f0       	breq	.+4      	; 0xfe0 <prvUnlockQueue+0x8e>
+     fdc:	0e 94 58 0d 	call	0x1ab0	; 0x1ab0 <vTaskMissedYield>
+     fe0:	8a 81       	ldd	r24, Y+2	; 0x02
+     fe2:	81 50       	subi	r24, 0x01	; 1
+     fe4:	8a 83       	std	Y+2, r24	; 0x02
+     fe6:	8a 81       	ldd	r24, Y+2	; 0x02
+     fe8:	18 16       	cp	r1, r24
+     fea:	5c f3       	brlt	.-42     	; 0xfc2 <prvUnlockQueue+0x70>
+     fec:	01 c0       	rjmp	.+2      	; 0xff0 <prvUnlockQueue+0x9e>
+     fee:	00 00       	nop
+     ff0:	8b 81       	ldd	r24, Y+3	; 0x03
+     ff2:	9c 81       	ldd	r25, Y+4	; 0x04
+     ff4:	2f ef       	ldi	r18, 0xFF	; 255
+     ff6:	fc 01       	movw	r30, r24
+     ff8:	25 8f       	std	Z+29, r18	; 0x1d
+     ffa:	0f 90       	pop	r0
+     ffc:	0f be       	out	0x3f, r0	; 63
+     ffe:	00 00       	nop
+    1000:	0f 90       	pop	r0
+    1002:	0f 90       	pop	r0
+    1004:	0f 90       	pop	r0
+    1006:	0f 90       	pop	r0
+    1008:	df 91       	pop	r29
+    100a:	cf 91       	pop	r28
+    100c:	08 95       	ret
+
+0000100e <prvIsQueueEmpty>:
+    100e:	cf 93       	push	r28
+    1010:	df 93       	push	r29
+    1012:	00 d0       	rcall	.+0      	; 0x1014 <prvIsQueueEmpty+0x6>
+    1014:	1f 92       	push	r1
+    1016:	cd b7       	in	r28, 0x3d	; 61
+    1018:	de b7       	in	r29, 0x3e	; 62
+    101a:	9b 83       	std	Y+3, r25	; 0x03
+    101c:	8a 83       	std	Y+2, r24	; 0x02
+    101e:	0f b6       	in	r0, 0x3f	; 63
+    1020:	f8 94       	cli
+    1022:	0f 92       	push	r0
+    1024:	8a 81       	ldd	r24, Y+2	; 0x02
+    1026:	9b 81       	ldd	r25, Y+3	; 0x03
+    1028:	fc 01       	movw	r30, r24
+    102a:	82 8d       	ldd	r24, Z+26	; 0x1a
+    102c:	88 23       	and	r24, r24
+    102e:	19 f4       	brne	.+6      	; 0x1036 <prvIsQueueEmpty+0x28>
+    1030:	81 e0       	ldi	r24, 0x01	; 1
+    1032:	89 83       	std	Y+1, r24	; 0x01
+    1034:	01 c0       	rjmp	.+2      	; 0x1038 <prvIsQueueEmpty+0x2a>
+    1036:	19 82       	std	Y+1, r1	; 0x01
+    1038:	0f 90       	pop	r0
+    103a:	0f be       	out	0x3f, r0	; 63
+    103c:	89 81       	ldd	r24, Y+1	; 0x01
+    103e:	0f 90       	pop	r0
+    1040:	0f 90       	pop	r0
+    1042:	0f 90       	pop	r0
+    1044:	df 91       	pop	r29
+    1046:	cf 91       	pop	r28
+    1048:	08 95       	ret
+
+0000104a <xTaskCreate>:
+    104a:	8f 92       	push	r8
+    104c:	9f 92       	push	r9
+    104e:	af 92       	push	r10
+    1050:	bf 92       	push	r11
+    1052:	cf 92       	push	r12
+    1054:	df 92       	push	r13
+    1056:	ef 92       	push	r14
+    1058:	ff 92       	push	r15
+    105a:	0f 93       	push	r16
+    105c:	1f 93       	push	r17
+    105e:	cf 93       	push	r28
+    1060:	df 93       	push	r29
+    1062:	cd b7       	in	r28, 0x3d	; 61
+    1064:	de b7       	in	r29, 0x3e	; 62
+    1066:	60 97       	sbiw	r28, 0x10	; 16
+    1068:	0f b6       	in	r0, 0x3f	; 63
+    106a:	f8 94       	cli
+    106c:	de bf       	out	0x3e, r29	; 62
+    106e:	0f be       	out	0x3f, r0	; 63
+    1070:	cd bf       	out	0x3d, r28	; 61
+    1072:	9f 83       	std	Y+7, r25	; 0x07
+    1074:	8e 83       	std	Y+6, r24	; 0x06
+    1076:	79 87       	std	Y+9, r23	; 0x09
+    1078:	68 87       	std	Y+8, r22	; 0x08
+    107a:	5b 87       	std	Y+11, r21	; 0x0b
+    107c:	4a 87       	std	Y+10, r20	; 0x0a
+    107e:	3d 87       	std	Y+13, r19	; 0x0d
+    1080:	2c 87       	std	Y+12, r18	; 0x0c
+    1082:	0e 87       	std	Y+14, r16	; 0x0e
+    1084:	f8 8a       	std	Y+16, r15	; 0x10
+    1086:	ef 86       	std	Y+15, r14	; 0x0f
+    1088:	8a 85       	ldd	r24, Y+10	; 0x0a
+    108a:	9b 85       	ldd	r25, Y+11	; 0x0b
+    108c:	0e 94 b9 01 	call	0x372	; 0x372 <pvPortMalloc>
+    1090:	9d 83       	std	Y+5, r25	; 0x05
+    1092:	8c 83       	std	Y+4, r24	; 0x04
+    1094:	8c 81       	ldd	r24, Y+4	; 0x04
+    1096:	9d 81       	ldd	r25, Y+5	; 0x05
+    1098:	89 2b       	or	r24, r25
+    109a:	b9 f0       	breq	.+46     	; 0x10ca <xTaskCreate+0x80>
+    109c:	88 e2       	ldi	r24, 0x28	; 40
+    109e:	90 e0       	ldi	r25, 0x00	; 0
+    10a0:	0e 94 b9 01 	call	0x372	; 0x372 <pvPortMalloc>
+    10a4:	9a 83       	std	Y+2, r25	; 0x02
+    10a6:	89 83       	std	Y+1, r24	; 0x01
+    10a8:	89 81       	ldd	r24, Y+1	; 0x01
+    10aa:	9a 81       	ldd	r25, Y+2	; 0x02
+    10ac:	89 2b       	or	r24, r25
+    10ae:	41 f0       	breq	.+16     	; 0x10c0 <xTaskCreate+0x76>
+    10b0:	89 81       	ldd	r24, Y+1	; 0x01
+    10b2:	9a 81       	ldd	r25, Y+2	; 0x02
+    10b4:	2c 81       	ldd	r18, Y+4	; 0x04
+    10b6:	3d 81       	ldd	r19, Y+5	; 0x05
+    10b8:	fc 01       	movw	r30, r24
+    10ba:	30 8f       	std	Z+24, r19	; 0x18
+    10bc:	27 8b       	std	Z+23, r18	; 0x17
+    10be:	07 c0       	rjmp	.+14     	; 0x10ce <xTaskCreate+0x84>
+    10c0:	8c 81       	ldd	r24, Y+4	; 0x04
+    10c2:	9d 81       	ldd	r25, Y+5	; 0x05
+    10c4:	0e 94 0e 02 	call	0x41c	; 0x41c <vPortFree>
+    10c8:	02 c0       	rjmp	.+4      	; 0x10ce <xTaskCreate+0x84>
+    10ca:	1a 82       	std	Y+2, r1	; 0x02
+    10cc:	19 82       	std	Y+1, r1	; 0x01
+    10ce:	89 81       	ldd	r24, Y+1	; 0x01
+    10d0:	9a 81       	ldd	r25, Y+2	; 0x02
+    10d2:	89 2b       	or	r24, r25
+    10d4:	09 f1       	breq	.+66     	; 0x1118 <xTaskCreate+0xce>
+    10d6:	8a 85       	ldd	r24, Y+10	; 0x0a
+    10d8:	9b 85       	ldd	r25, Y+11	; 0x0b
+    10da:	cc 01       	movw	r24, r24
+    10dc:	a0 e0       	ldi	r26, 0x00	; 0
+    10de:	b0 e0       	ldi	r27, 0x00	; 0
+    10e0:	09 81       	ldd	r16, Y+1	; 0x01
+    10e2:	1a 81       	ldd	r17, Y+2	; 0x02
+    10e4:	4f 85       	ldd	r20, Y+15	; 0x0f
+    10e6:	58 89       	ldd	r21, Y+16	; 0x10
+    10e8:	2c 85       	ldd	r18, Y+12	; 0x0c
+    10ea:	3d 85       	ldd	r19, Y+13	; 0x0d
+    10ec:	68 85       	ldd	r22, Y+8	; 0x08
+    10ee:	79 85       	ldd	r23, Y+9	; 0x09
+    10f0:	ee 81       	ldd	r30, Y+6	; 0x06
+    10f2:	ff 81       	ldd	r31, Y+7	; 0x07
+    10f4:	81 2c       	mov	r8, r1
+    10f6:	91 2c       	mov	r9, r1
+    10f8:	58 01       	movw	r10, r16
+    10fa:	6a 01       	movw	r12, r20
+    10fc:	ee 84       	ldd	r14, Y+14	; 0x0e
+    10fe:	89 01       	movw	r16, r18
+    1100:	9c 01       	movw	r18, r24
+    1102:	ad 01       	movw	r20, r26
+    1104:	cf 01       	movw	r24, r30
+    1106:	0e 94 a2 08 	call	0x1144	; 0x1144 <prvInitialiseNewTask>
+    110a:	89 81       	ldd	r24, Y+1	; 0x01
+    110c:	9a 81       	ldd	r25, Y+2	; 0x02
+    110e:	0e 94 69 09 	call	0x12d2	; 0x12d2 <prvAddNewTaskToReadyList>
+    1112:	81 e0       	ldi	r24, 0x01	; 1
+    1114:	8b 83       	std	Y+3, r24	; 0x03
+    1116:	02 c0       	rjmp	.+4      	; 0x111c <xTaskCreate+0xd2>
+    1118:	8f ef       	ldi	r24, 0xFF	; 255
+    111a:	8b 83       	std	Y+3, r24	; 0x03
+    111c:	8b 81       	ldd	r24, Y+3	; 0x03
+    111e:	60 96       	adiw	r28, 0x10	; 16
+    1120:	0f b6       	in	r0, 0x3f	; 63
+    1122:	f8 94       	cli
+    1124:	de bf       	out	0x3e, r29	; 62
+    1126:	0f be       	out	0x3f, r0	; 63
+    1128:	cd bf       	out	0x3d, r28	; 61
+    112a:	df 91       	pop	r29
+    112c:	cf 91       	pop	r28
+    112e:	1f 91       	pop	r17
+    1130:	0f 91       	pop	r16
+    1132:	ff 90       	pop	r15
+    1134:	ef 90       	pop	r14
+    1136:	df 90       	pop	r13
+    1138:	cf 90       	pop	r12
+    113a:	bf 90       	pop	r11
+    113c:	af 90       	pop	r10
+    113e:	9f 90       	pop	r9
+    1140:	8f 90       	pop	r8
+    1142:	08 95       	ret
+
+00001144 <prvInitialiseNewTask>:
+    1144:	8f 92       	push	r8
+    1146:	9f 92       	push	r9
+    1148:	af 92       	push	r10
+    114a:	bf 92       	push	r11
+    114c:	cf 92       	push	r12
+    114e:	df 92       	push	r13
+    1150:	ef 92       	push	r14
+    1152:	0f 93       	push	r16
+    1154:	1f 93       	push	r17
+    1156:	cf 93       	push	r28
+    1158:	df 93       	push	r29
+    115a:	cd b7       	in	r28, 0x3d	; 61
+    115c:	de b7       	in	r29, 0x3e	; 62
+    115e:	64 97       	sbiw	r28, 0x14	; 20
+    1160:	0f b6       	in	r0, 0x3f	; 63
+    1162:	f8 94       	cli
+    1164:	de bf       	out	0x3e, r29	; 62
+    1166:	0f be       	out	0x3f, r0	; 63
+    1168:	cd bf       	out	0x3d, r28	; 61
+    116a:	9d 83       	std	Y+5, r25	; 0x05
+    116c:	8c 83       	std	Y+4, r24	; 0x04
+    116e:	7f 83       	std	Y+7, r23	; 0x07
+    1170:	6e 83       	std	Y+6, r22	; 0x06
+    1172:	28 87       	std	Y+8, r18	; 0x08
+    1174:	39 87       	std	Y+9, r19	; 0x09
+    1176:	4a 87       	std	Y+10, r20	; 0x0a
+    1178:	5b 87       	std	Y+11, r21	; 0x0b
+    117a:	1d 87       	std	Y+13, r17	; 0x0d
+    117c:	0c 87       	std	Y+12, r16	; 0x0c
+    117e:	ee 86       	std	Y+14, r14	; 0x0e
+    1180:	d8 8a       	std	Y+16, r13	; 0x10
+    1182:	cf 86       	std	Y+15, r12	; 0x0f
+    1184:	ba 8a       	std	Y+18, r11	; 0x12
+    1186:	a9 8a       	std	Y+17, r10	; 0x11
+    1188:	9c 8a       	std	Y+20, r9	; 0x14
+    118a:	8b 8a       	std	Y+19, r8	; 0x13
+    118c:	89 89       	ldd	r24, Y+17	; 0x11
+    118e:	9a 89       	ldd	r25, Y+18	; 0x12
+    1190:	fc 01       	movw	r30, r24
+    1192:	27 89       	ldd	r18, Z+23	; 0x17
+    1194:	30 8d       	ldd	r19, Z+24	; 0x18
+    1196:	88 85       	ldd	r24, Y+8	; 0x08
+    1198:	99 85       	ldd	r25, Y+9	; 0x09
+    119a:	01 97       	sbiw	r24, 0x01	; 1
+    119c:	82 0f       	add	r24, r18
+    119e:	93 1f       	adc	r25, r19
+    11a0:	9b 83       	std	Y+3, r25	; 0x03
+    11a2:	8a 83       	std	Y+2, r24	; 0x02
+    11a4:	19 82       	std	Y+1, r1	; 0x01
+    11a6:	21 c0       	rjmp	.+66     	; 0x11ea <prvInitialiseNewTask+0xa6>
+    11a8:	89 81       	ldd	r24, Y+1	; 0x01
+    11aa:	88 2f       	mov	r24, r24
+    11ac:	90 e0       	ldi	r25, 0x00	; 0
+    11ae:	29 81       	ldd	r18, Y+1	; 0x01
+    11b0:	22 2f       	mov	r18, r18
+    11b2:	30 e0       	ldi	r19, 0x00	; 0
+    11b4:	4e 81       	ldd	r20, Y+6	; 0x06
+    11b6:	5f 81       	ldd	r21, Y+7	; 0x07
+    11b8:	24 0f       	add	r18, r20
+    11ba:	35 1f       	adc	r19, r21
+    11bc:	f9 01       	movw	r30, r18
+    11be:	40 81       	ld	r20, Z
+    11c0:	29 89       	ldd	r18, Y+17	; 0x11
+    11c2:	3a 89       	ldd	r19, Y+18	; 0x12
+    11c4:	82 0f       	add	r24, r18
+    11c6:	93 1f       	adc	r25, r19
+    11c8:	49 96       	adiw	r24, 0x19	; 25
+    11ca:	fc 01       	movw	r30, r24
+    11cc:	40 83       	st	Z, r20
+    11ce:	89 81       	ldd	r24, Y+1	; 0x01
+    11d0:	88 2f       	mov	r24, r24
+    11d2:	90 e0       	ldi	r25, 0x00	; 0
+    11d4:	2e 81       	ldd	r18, Y+6	; 0x06
+    11d6:	3f 81       	ldd	r19, Y+7	; 0x07
+    11d8:	82 0f       	add	r24, r18
+    11da:	93 1f       	adc	r25, r19
+    11dc:	fc 01       	movw	r30, r24
+    11de:	80 81       	ld	r24, Z
+    11e0:	88 23       	and	r24, r24
+    11e2:	39 f0       	breq	.+14     	; 0x11f2 <prvInitialiseNewTask+0xae>
+    11e4:	89 81       	ldd	r24, Y+1	; 0x01
+    11e6:	8f 5f       	subi	r24, 0xFF	; 255
+    11e8:	89 83       	std	Y+1, r24	; 0x01
+    11ea:	89 81       	ldd	r24, Y+1	; 0x01
+    11ec:	88 30       	cpi	r24, 0x08	; 8
+    11ee:	e0 f2       	brcs	.-72     	; 0x11a8 <prvInitialiseNewTask+0x64>
+    11f0:	01 c0       	rjmp	.+2      	; 0x11f4 <prvInitialiseNewTask+0xb0>
+    11f2:	00 00       	nop
+    11f4:	89 89       	ldd	r24, Y+17	; 0x11
+    11f6:	9a 89       	ldd	r25, Y+18	; 0x12
+    11f8:	fc 01       	movw	r30, r24
+    11fa:	10 a2       	std	Z+32, r1	; 0x20
+    11fc:	8e 85       	ldd	r24, Y+14	; 0x0e
+    11fe:	84 30       	cpi	r24, 0x04	; 4
+    1200:	10 f0       	brcs	.+4      	; 0x1206 <prvInitialiseNewTask+0xc2>
+    1202:	83 e0       	ldi	r24, 0x03	; 3
+    1204:	8e 87       	std	Y+14, r24	; 0x0e
+    1206:	89 89       	ldd	r24, Y+17	; 0x11
+    1208:	9a 89       	ldd	r25, Y+18	; 0x12
+    120a:	2e 85       	ldd	r18, Y+14	; 0x0e
+    120c:	fc 01       	movw	r30, r24
+    120e:	26 8b       	std	Z+22, r18	; 0x16
+    1210:	89 89       	ldd	r24, Y+17	; 0x11
+    1212:	9a 89       	ldd	r25, Y+18	; 0x12
+    1214:	02 96       	adiw	r24, 0x02	; 2
+    1216:	0e 94 89 00 	call	0x112	; 0x112 <vListInitialiseItem>
+    121a:	89 89       	ldd	r24, Y+17	; 0x11
+    121c:	9a 89       	ldd	r25, Y+18	; 0x12
+    121e:	0c 96       	adiw	r24, 0x0c	; 12
+    1220:	0e 94 89 00 	call	0x112	; 0x112 <vListInitialiseItem>
+    1224:	89 89       	ldd	r24, Y+17	; 0x11
+    1226:	9a 89       	ldd	r25, Y+18	; 0x12
+    1228:	29 89       	ldd	r18, Y+17	; 0x11
+    122a:	3a 89       	ldd	r19, Y+18	; 0x12
+    122c:	fc 01       	movw	r30, r24
+    122e:	31 87       	std	Z+9, r19	; 0x09
+    1230:	20 87       	std	Z+8, r18	; 0x08
+    1232:	8e 85       	ldd	r24, Y+14	; 0x0e
+    1234:	88 2f       	mov	r24, r24
+    1236:	90 e0       	ldi	r25, 0x00	; 0
+    1238:	24 e0       	ldi	r18, 0x04	; 4
+    123a:	30 e0       	ldi	r19, 0x00	; 0
+    123c:	28 1b       	sub	r18, r24
+    123e:	39 0b       	sbc	r19, r25
+    1240:	89 89       	ldd	r24, Y+17	; 0x11
+    1242:	9a 89       	ldd	r25, Y+18	; 0x12
+    1244:	fc 01       	movw	r30, r24
+    1246:	35 87       	std	Z+13, r19	; 0x0d
+    1248:	24 87       	std	Z+12, r18	; 0x0c
+    124a:	89 89       	ldd	r24, Y+17	; 0x11
+    124c:	9a 89       	ldd	r25, Y+18	; 0x12
+    124e:	29 89       	ldd	r18, Y+17	; 0x11
+    1250:	3a 89       	ldd	r19, Y+18	; 0x12
+    1252:	fc 01       	movw	r30, r24
+    1254:	33 8b       	std	Z+19, r19	; 0x13
+    1256:	22 8b       	std	Z+18, r18	; 0x12
+    1258:	89 89       	ldd	r24, Y+17	; 0x11
+    125a:	9a 89       	ldd	r25, Y+18	; 0x12
+    125c:	fc 01       	movw	r30, r24
+    125e:	12 a2       	std	Z+34, r1	; 0x22
+    1260:	11 a2       	std	Z+33, r1	; 0x21
+    1262:	89 89       	ldd	r24, Y+17	; 0x11
+    1264:	9a 89       	ldd	r25, Y+18	; 0x12
+    1266:	fc 01       	movw	r30, r24
+    1268:	13 a2       	std	Z+35, r1	; 0x23
+    126a:	14 a2       	std	Z+36, r1	; 0x24
+    126c:	15 a2       	std	Z+37, r1	; 0x25
+    126e:	16 a2       	std	Z+38, r1	; 0x26
+    1270:	89 89       	ldd	r24, Y+17	; 0x11
+    1272:	9a 89       	ldd	r25, Y+18	; 0x12
+    1274:	fc 01       	movw	r30, r24
+    1276:	17 a2       	std	Z+39, r1	; 0x27
+    1278:	4c 85       	ldd	r20, Y+12	; 0x0c
+    127a:	5d 85       	ldd	r21, Y+13	; 0x0d
+    127c:	2c 81       	ldd	r18, Y+4	; 0x04
+    127e:	3d 81       	ldd	r19, Y+5	; 0x05
+    1280:	8a 81       	ldd	r24, Y+2	; 0x02
+    1282:	9b 81       	ldd	r25, Y+3	; 0x03
+    1284:	b9 01       	movw	r22, r18
+    1286:	0e 94 1b 02 	call	0x436	; 0x436 <pxPortInitialiseStack>
+    128a:	9c 01       	movw	r18, r24
+    128c:	89 89       	ldd	r24, Y+17	; 0x11
+    128e:	9a 89       	ldd	r25, Y+18	; 0x12
+    1290:	fc 01       	movw	r30, r24
+    1292:	31 83       	std	Z+1, r19	; 0x01
+    1294:	20 83       	st	Z, r18
+    1296:	8f 85       	ldd	r24, Y+15	; 0x0f
+    1298:	98 89       	ldd	r25, Y+16	; 0x10
+    129a:	89 2b       	or	r24, r25
+    129c:	39 f0       	breq	.+14     	; 0x12ac <prvInitialiseNewTask+0x168>
+    129e:	8f 85       	ldd	r24, Y+15	; 0x0f
+    12a0:	98 89       	ldd	r25, Y+16	; 0x10
+    12a2:	29 89       	ldd	r18, Y+17	; 0x11
+    12a4:	3a 89       	ldd	r19, Y+18	; 0x12
+    12a6:	fc 01       	movw	r30, r24
+    12a8:	31 83       	std	Z+1, r19	; 0x01
+    12aa:	20 83       	st	Z, r18
+    12ac:	00 00       	nop
+    12ae:	64 96       	adiw	r28, 0x14	; 20
+    12b0:	0f b6       	in	r0, 0x3f	; 63
+    12b2:	f8 94       	cli
+    12b4:	de bf       	out	0x3e, r29	; 62
+    12b6:	0f be       	out	0x3f, r0	; 63
+    12b8:	cd bf       	out	0x3d, r28	; 61
+    12ba:	df 91       	pop	r29
+    12bc:	cf 91       	pop	r28
+    12be:	1f 91       	pop	r17
+    12c0:	0f 91       	pop	r16
+    12c2:	ef 90       	pop	r14
+    12c4:	df 90       	pop	r13
+    12c6:	cf 90       	pop	r12
+    12c8:	bf 90       	pop	r11
+    12ca:	af 90       	pop	r10
+    12cc:	9f 90       	pop	r9
+    12ce:	8f 90       	pop	r8
+    12d0:	08 95       	ret
+
+000012d2 <prvAddNewTaskToReadyList>:
+    12d2:	cf 93       	push	r28
+    12d4:	df 93       	push	r29
+    12d6:	00 d0       	rcall	.+0      	; 0x12d8 <prvAddNewTaskToReadyList+0x6>
+    12d8:	cd b7       	in	r28, 0x3d	; 61
+    12da:	de b7       	in	r29, 0x3e	; 62
+    12dc:	9a 83       	std	Y+2, r25	; 0x02
+    12de:	89 83       	std	Y+1, r24	; 0x01
+    12e0:	0f b6       	in	r0, 0x3f	; 63
+    12e2:	f8 94       	cli
+    12e4:	0f 92       	push	r0
+    12e6:	80 91 3b 07 	lds	r24, 0x073B	; 0x80073b <uxCurrentNumberOfTasks>
+    12ea:	8f 5f       	subi	r24, 0xFF	; 255
+    12ec:	80 93 3b 07 	sts	0x073B, r24	; 0x80073b <uxCurrentNumberOfTasks>
+    12f0:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    12f4:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    12f8:	89 2b       	or	r24, r25
+    12fa:	69 f4       	brne	.+26     	; 0x1316 <prvAddNewTaskToReadyList+0x44>
+    12fc:	89 81       	ldd	r24, Y+1	; 0x01
+    12fe:	9a 81       	ldd	r25, Y+2	; 0x02
+    1300:	90 93 ed 06 	sts	0x06ED, r25	; 0x8006ed <pxCurrentTCB+0x1>
+    1304:	80 93 ec 06 	sts	0x06EC, r24	; 0x8006ec <pxCurrentTCB>
+    1308:	80 91 3b 07 	lds	r24, 0x073B	; 0x80073b <uxCurrentNumberOfTasks>
+    130c:	81 30       	cpi	r24, 0x01	; 1
+    130e:	c9 f4       	brne	.+50     	; 0x1342 <prvAddNewTaskToReadyList+0x70>
+    1310:	0e 94 75 0d 	call	0x1aea	; 0x1aea <prvInitialiseTaskLists>
+    1314:	16 c0       	rjmp	.+44     	; 0x1342 <prvAddNewTaskToReadyList+0x70>
+    1316:	80 91 3f 07 	lds	r24, 0x073F	; 0x80073f <xSchedulerRunning>
+    131a:	88 23       	and	r24, r24
+    131c:	91 f4       	brne	.+36     	; 0x1342 <prvAddNewTaskToReadyList+0x70>
+    131e:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1322:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1326:	fc 01       	movw	r30, r24
+    1328:	26 89       	ldd	r18, Z+22	; 0x16
+    132a:	89 81       	ldd	r24, Y+1	; 0x01
+    132c:	9a 81       	ldd	r25, Y+2	; 0x02
+    132e:	fc 01       	movw	r30, r24
+    1330:	86 89       	ldd	r24, Z+22	; 0x16
+    1332:	82 17       	cp	r24, r18
+    1334:	30 f0       	brcs	.+12     	; 0x1342 <prvAddNewTaskToReadyList+0x70>
+    1336:	89 81       	ldd	r24, Y+1	; 0x01
+    1338:	9a 81       	ldd	r25, Y+2	; 0x02
+    133a:	90 93 ed 06 	sts	0x06ED, r25	; 0x8006ed <pxCurrentTCB+0x1>
+    133e:	80 93 ec 06 	sts	0x06EC, r24	; 0x8006ec <pxCurrentTCB>
+    1342:	80 91 43 07 	lds	r24, 0x0743	; 0x800743 <uxTaskNumber>
+    1346:	8f 5f       	subi	r24, 0xFF	; 255
+    1348:	80 93 43 07 	sts	0x0743, r24	; 0x800743 <uxTaskNumber>
+    134c:	89 81       	ldd	r24, Y+1	; 0x01
+    134e:	9a 81       	ldd	r25, Y+2	; 0x02
+    1350:	fc 01       	movw	r30, r24
+    1352:	96 89       	ldd	r25, Z+22	; 0x16
+    1354:	80 91 3e 07 	lds	r24, 0x073E	; 0x80073e <uxTopReadyPriority>
+    1358:	89 17       	cp	r24, r25
+    135a:	30 f4       	brcc	.+12     	; 0x1368 <prvAddNewTaskToReadyList+0x96>
+    135c:	89 81       	ldd	r24, Y+1	; 0x01
+    135e:	9a 81       	ldd	r25, Y+2	; 0x02
+    1360:	fc 01       	movw	r30, r24
+    1362:	86 89       	ldd	r24, Z+22	; 0x16
+    1364:	80 93 3e 07 	sts	0x073E, r24	; 0x80073e <uxTopReadyPriority>
+    1368:	89 81       	ldd	r24, Y+1	; 0x01
+    136a:	9a 81       	ldd	r25, Y+2	; 0x02
+    136c:	ac 01       	movw	r20, r24
+    136e:	4e 5f       	subi	r20, 0xFE	; 254
+    1370:	5f 4f       	sbci	r21, 0xFF	; 255
+    1372:	89 81       	ldd	r24, Y+1	; 0x01
+    1374:	9a 81       	ldd	r25, Y+2	; 0x02
+    1376:	fc 01       	movw	r30, r24
+    1378:	86 89       	ldd	r24, Z+22	; 0x16
+    137a:	28 2f       	mov	r18, r24
+    137c:	30 e0       	ldi	r19, 0x00	; 0
+    137e:	c9 01       	movw	r24, r18
+    1380:	88 0f       	add	r24, r24
+    1382:	99 1f       	adc	r25, r25
+    1384:	88 0f       	add	r24, r24
+    1386:	99 1f       	adc	r25, r25
+    1388:	88 0f       	add	r24, r24
+    138a:	99 1f       	adc	r25, r25
+    138c:	82 0f       	add	r24, r18
+    138e:	93 1f       	adc	r25, r19
+    1390:	82 51       	subi	r24, 0x12	; 18
+    1392:	99 4f       	sbci	r25, 0xF9	; 249
+    1394:	ba 01       	movw	r22, r20
+    1396:	0e 94 9b 00 	call	0x136	; 0x136 <vListInsertEnd>
+    139a:	0f 90       	pop	r0
+    139c:	0f be       	out	0x3f, r0	; 63
+    139e:	80 91 3f 07 	lds	r24, 0x073F	; 0x80073f <xSchedulerRunning>
+    13a2:	88 23       	and	r24, r24
+    13a4:	71 f0       	breq	.+28     	; 0x13c2 <prvAddNewTaskToReadyList+0xf0>
+    13a6:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    13aa:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    13ae:	fc 01       	movw	r30, r24
+    13b0:	26 89       	ldd	r18, Z+22	; 0x16
+    13b2:	89 81       	ldd	r24, Y+1	; 0x01
+    13b4:	9a 81       	ldd	r25, Y+2	; 0x02
+    13b6:	fc 01       	movw	r30, r24
+    13b8:	86 89       	ldd	r24, Z+22	; 0x16
+    13ba:	28 17       	cp	r18, r24
+    13bc:	10 f4       	brcc	.+4      	; 0x13c2 <prvAddNewTaskToReadyList+0xf0>
+    13be:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+    13c2:	00 00       	nop
+    13c4:	0f 90       	pop	r0
+    13c6:	0f 90       	pop	r0
+    13c8:	df 91       	pop	r29
+    13ca:	cf 91       	pop	r28
+    13cc:	08 95       	ret
+
+000013ce <vTaskDelay>:
+    13ce:	cf 93       	push	r28
+    13d0:	df 93       	push	r29
+    13d2:	00 d0       	rcall	.+0      	; 0x13d4 <vTaskDelay+0x6>
+    13d4:	1f 92       	push	r1
+    13d6:	cd b7       	in	r28, 0x3d	; 61
+    13d8:	de b7       	in	r29, 0x3e	; 62
+    13da:	9b 83       	std	Y+3, r25	; 0x03
+    13dc:	8a 83       	std	Y+2, r24	; 0x02
+    13de:	19 82       	std	Y+1, r1	; 0x01
+    13e0:	8a 81       	ldd	r24, Y+2	; 0x02
+    13e2:	9b 81       	ldd	r25, Y+3	; 0x03
+    13e4:	89 2b       	or	r24, r25
+    13e6:	51 f0       	breq	.+20     	; 0x13fc <vTaskDelay+0x2e>
+    13e8:	0e 94 3f 0a 	call	0x147e	; 0x147e <vTaskSuspendAll>
+    13ec:	8a 81       	ldd	r24, Y+2	; 0x02
+    13ee:	9b 81       	ldd	r25, Y+3	; 0x03
+    13f0:	60 e0       	ldi	r22, 0x00	; 0
+    13f2:	0e 94 3b 0e 	call	0x1c76	; 0x1c76 <prvAddCurrentTaskToDelayedList>
+    13f6:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+    13fa:	89 83       	std	Y+1, r24	; 0x01
+    13fc:	89 81       	ldd	r24, Y+1	; 0x01
+    13fe:	88 23       	and	r24, r24
+    1400:	11 f4       	brne	.+4      	; 0x1406 <vTaskDelay+0x38>
+    1402:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+    1406:	00 00       	nop
+    1408:	0f 90       	pop	r0
+    140a:	0f 90       	pop	r0
+    140c:	0f 90       	pop	r0
+    140e:	df 91       	pop	r29
+    1410:	cf 91       	pop	r28
+    1412:	08 95       	ret
+
+00001414 <vTaskStartScheduler>:
+    1414:	ef 92       	push	r14
+    1416:	ff 92       	push	r15
+    1418:	0f 93       	push	r16
+    141a:	cf 93       	push	r28
+    141c:	df 93       	push	r29
+    141e:	1f 92       	push	r1
+    1420:	cd b7       	in	r28, 0x3d	; 61
+    1422:	de b7       	in	r29, 0x3e	; 62
+    1424:	0f 2e       	mov	r0, r31
+    1426:	f6 e4       	ldi	r31, 0x46	; 70
+    1428:	ef 2e       	mov	r14, r31
+    142a:	f7 e0       	ldi	r31, 0x07	; 7
+    142c:	ff 2e       	mov	r15, r31
+    142e:	f0 2d       	mov	r31, r0
+    1430:	00 e0       	ldi	r16, 0x00	; 0
+    1432:	20 e0       	ldi	r18, 0x00	; 0
+    1434:	30 e0       	ldi	r19, 0x00	; 0
+    1436:	45 e5       	ldi	r20, 0x55	; 85
+    1438:	50 e0       	ldi	r21, 0x00	; 0
+    143a:	60 e0       	ldi	r22, 0x00	; 0
+    143c:	71 e0       	ldi	r23, 0x01	; 1
+    143e:	83 e6       	ldi	r24, 0x63	; 99
+    1440:	9d e0       	ldi	r25, 0x0D	; 13
+    1442:	0e 94 25 08 	call	0x104a	; 0x104a <xTaskCreate>
+    1446:	89 83       	std	Y+1, r24	; 0x01
+    1448:	89 81       	ldd	r24, Y+1	; 0x01
+    144a:	81 30       	cpi	r24, 0x01	; 1
+    144c:	81 f4       	brne	.+32     	; 0x146e <vTaskStartScheduler+0x5a>
+    144e:	f8 94       	cli
+    1450:	8f ef       	ldi	r24, 0xFF	; 255
+    1452:	9f ef       	ldi	r25, 0xFF	; 255
+    1454:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1458:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    145c:	81 e0       	ldi	r24, 0x01	; 1
+    145e:	80 93 3f 07 	sts	0x073F, r24	; 0x80073f <xSchedulerRunning>
+    1462:	10 92 3d 07 	sts	0x073D, r1	; 0x80073d <xTickCount+0x1>
+    1466:	10 92 3c 07 	sts	0x073C, r1	; 0x80073c <xTickCount>
+    146a:	0e 94 c4 03 	call	0x788	; 0x788 <xPortStartScheduler>
+    146e:	00 00       	nop
+    1470:	0f 90       	pop	r0
+    1472:	df 91       	pop	r29
+    1474:	cf 91       	pop	r28
+    1476:	0f 91       	pop	r16
+    1478:	ff 90       	pop	r15
+    147a:	ef 90       	pop	r14
+    147c:	08 95       	ret
+
+0000147e <vTaskSuspendAll>:
+    147e:	cf 93       	push	r28
+    1480:	df 93       	push	r29
+    1482:	cd b7       	in	r28, 0x3d	; 61
+    1484:	de b7       	in	r29, 0x3e	; 62
+    1486:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    148a:	8f 5f       	subi	r24, 0xFF	; 255
+    148c:	80 93 48 07 	sts	0x0748, r24	; 0x800748 <uxSchedulerSuspended>
+    1490:	00 00       	nop
+    1492:	df 91       	pop	r29
+    1494:	cf 91       	pop	r28
+    1496:	08 95       	ret
+
+00001498 <xTaskResumeAll>:
+    1498:	cf 93       	push	r28
+    149a:	df 93       	push	r29
+    149c:	00 d0       	rcall	.+0      	; 0x149e <xTaskResumeAll+0x6>
+    149e:	00 d0       	rcall	.+0      	; 0x14a0 <xTaskResumeAll+0x8>
+    14a0:	cd b7       	in	r28, 0x3d	; 61
+    14a2:	de b7       	in	r29, 0x3e	; 62
+    14a4:	1a 82       	std	Y+2, r1	; 0x02
+    14a6:	19 82       	std	Y+1, r1	; 0x01
+    14a8:	1b 82       	std	Y+3, r1	; 0x03
+    14aa:	0f b6       	in	r0, 0x3f	; 63
+    14ac:	f8 94       	cli
+    14ae:	0f 92       	push	r0
+    14b0:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    14b4:	81 50       	subi	r24, 0x01	; 1
+    14b6:	80 93 48 07 	sts	0x0748, r24	; 0x800748 <uxSchedulerSuspended>
+    14ba:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    14be:	88 23       	and	r24, r24
+    14c0:	09 f0       	breq	.+2      	; 0x14c4 <xTaskResumeAll+0x2c>
+    14c2:	77 c0       	rjmp	.+238    	; 0x15b2 <xTaskResumeAll+0x11a>
+    14c4:	80 91 3b 07 	lds	r24, 0x073B	; 0x80073b <uxCurrentNumberOfTasks>
+    14c8:	88 23       	and	r24, r24
+    14ca:	09 f4       	brne	.+2      	; 0x14ce <xTaskResumeAll+0x36>
+    14cc:	72 c0       	rjmp	.+228    	; 0x15b2 <xTaskResumeAll+0x11a>
+    14ce:	49 c0       	rjmp	.+146    	; 0x1562 <xTaskResumeAll+0xca>
+    14d0:	80 91 2d 07 	lds	r24, 0x072D	; 0x80072d <xPendingReadyList+0x5>
+    14d4:	90 91 2e 07 	lds	r25, 0x072E	; 0x80072e <xPendingReadyList+0x6>
+    14d8:	fc 01       	movw	r30, r24
+    14da:	86 81       	ldd	r24, Z+6	; 0x06
+    14dc:	97 81       	ldd	r25, Z+7	; 0x07
+    14de:	9a 83       	std	Y+2, r25	; 0x02
+    14e0:	89 83       	std	Y+1, r24	; 0x01
+    14e2:	89 81       	ldd	r24, Y+1	; 0x01
+    14e4:	9a 81       	ldd	r25, Y+2	; 0x02
+    14e6:	0c 96       	adiw	r24, 0x0c	; 12
+    14e8:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    14ec:	89 81       	ldd	r24, Y+1	; 0x01
+    14ee:	9a 81       	ldd	r25, Y+2	; 0x02
+    14f0:	02 96       	adiw	r24, 0x02	; 2
+    14f2:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    14f6:	89 81       	ldd	r24, Y+1	; 0x01
+    14f8:	9a 81       	ldd	r25, Y+2	; 0x02
+    14fa:	fc 01       	movw	r30, r24
+    14fc:	96 89       	ldd	r25, Z+22	; 0x16
+    14fe:	80 91 3e 07 	lds	r24, 0x073E	; 0x80073e <uxTopReadyPriority>
+    1502:	89 17       	cp	r24, r25
+    1504:	30 f4       	brcc	.+12     	; 0x1512 <xTaskResumeAll+0x7a>
+    1506:	89 81       	ldd	r24, Y+1	; 0x01
+    1508:	9a 81       	ldd	r25, Y+2	; 0x02
+    150a:	fc 01       	movw	r30, r24
+    150c:	86 89       	ldd	r24, Z+22	; 0x16
+    150e:	80 93 3e 07 	sts	0x073E, r24	; 0x80073e <uxTopReadyPriority>
+    1512:	89 81       	ldd	r24, Y+1	; 0x01
+    1514:	9a 81       	ldd	r25, Y+2	; 0x02
+    1516:	ac 01       	movw	r20, r24
+    1518:	4e 5f       	subi	r20, 0xFE	; 254
+    151a:	5f 4f       	sbci	r21, 0xFF	; 255
+    151c:	89 81       	ldd	r24, Y+1	; 0x01
+    151e:	9a 81       	ldd	r25, Y+2	; 0x02
+    1520:	fc 01       	movw	r30, r24
+    1522:	86 89       	ldd	r24, Z+22	; 0x16
+    1524:	28 2f       	mov	r18, r24
+    1526:	30 e0       	ldi	r19, 0x00	; 0
+    1528:	c9 01       	movw	r24, r18
+    152a:	88 0f       	add	r24, r24
+    152c:	99 1f       	adc	r25, r25
+    152e:	88 0f       	add	r24, r24
+    1530:	99 1f       	adc	r25, r25
+    1532:	88 0f       	add	r24, r24
+    1534:	99 1f       	adc	r25, r25
+    1536:	82 0f       	add	r24, r18
+    1538:	93 1f       	adc	r25, r19
+    153a:	82 51       	subi	r24, 0x12	; 18
+    153c:	99 4f       	sbci	r25, 0xF9	; 249
+    153e:	ba 01       	movw	r22, r20
+    1540:	0e 94 9b 00 	call	0x136	; 0x136 <vListInsertEnd>
+    1544:	89 81       	ldd	r24, Y+1	; 0x01
+    1546:	9a 81       	ldd	r25, Y+2	; 0x02
+    1548:	fc 01       	movw	r30, r24
+    154a:	26 89       	ldd	r18, Z+22	; 0x16
+    154c:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1550:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1554:	fc 01       	movw	r30, r24
+    1556:	86 89       	ldd	r24, Z+22	; 0x16
+    1558:	28 17       	cp	r18, r24
+    155a:	18 f0       	brcs	.+6      	; 0x1562 <xTaskResumeAll+0xca>
+    155c:	81 e0       	ldi	r24, 0x01	; 1
+    155e:	80 93 41 07 	sts	0x0741, r24	; 0x800741 <xYieldPending>
+    1562:	80 91 28 07 	lds	r24, 0x0728	; 0x800728 <xPendingReadyList>
+    1566:	88 23       	and	r24, r24
+    1568:	09 f0       	breq	.+2      	; 0x156c <xTaskResumeAll+0xd4>
+    156a:	b2 cf       	rjmp	.-156    	; 0x14d0 <xTaskResumeAll+0x38>
+    156c:	89 81       	ldd	r24, Y+1	; 0x01
+    156e:	9a 81       	ldd	r25, Y+2	; 0x02
+    1570:	89 2b       	or	r24, r25
+    1572:	11 f0       	breq	.+4      	; 0x1578 <xTaskResumeAll+0xe0>
+    1574:	0e 94 0c 0e 	call	0x1c18	; 0x1c18 <prvResetNextTaskUnblockTime>
+    1578:	80 91 40 07 	lds	r24, 0x0740	; 0x800740 <uxPendedTicks>
+    157c:	8c 83       	std	Y+4, r24	; 0x04
+    157e:	8c 81       	ldd	r24, Y+4	; 0x04
+    1580:	88 23       	and	r24, r24
+    1582:	79 f0       	breq	.+30     	; 0x15a2 <xTaskResumeAll+0x10a>
+    1584:	0e 94 e3 0a 	call	0x15c6	; 0x15c6 <xTaskIncrementTick>
+    1588:	88 23       	and	r24, r24
+    158a:	19 f0       	breq	.+6      	; 0x1592 <xTaskResumeAll+0xfa>
+    158c:	81 e0       	ldi	r24, 0x01	; 1
+    158e:	80 93 41 07 	sts	0x0741, r24	; 0x800741 <xYieldPending>
+    1592:	8c 81       	ldd	r24, Y+4	; 0x04
+    1594:	81 50       	subi	r24, 0x01	; 1
+    1596:	8c 83       	std	Y+4, r24	; 0x04
+    1598:	8c 81       	ldd	r24, Y+4	; 0x04
+    159a:	88 23       	and	r24, r24
+    159c:	99 f7       	brne	.-26     	; 0x1584 <xTaskResumeAll+0xec>
+    159e:	10 92 40 07 	sts	0x0740, r1	; 0x800740 <uxPendedTicks>
+    15a2:	80 91 41 07 	lds	r24, 0x0741	; 0x800741 <xYieldPending>
+    15a6:	88 23       	and	r24, r24
+    15a8:	21 f0       	breq	.+8      	; 0x15b2 <xTaskResumeAll+0x11a>
+    15aa:	81 e0       	ldi	r24, 0x01	; 1
+    15ac:	8b 83       	std	Y+3, r24	; 0x03
+    15ae:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+    15b2:	0f 90       	pop	r0
+    15b4:	0f be       	out	0x3f, r0	; 63
+    15b6:	8b 81       	ldd	r24, Y+3	; 0x03
+    15b8:	0f 90       	pop	r0
+    15ba:	0f 90       	pop	r0
+    15bc:	0f 90       	pop	r0
+    15be:	0f 90       	pop	r0
+    15c0:	df 91       	pop	r29
+    15c2:	cf 91       	pop	r28
+    15c4:	08 95       	ret
+
+000015c6 <xTaskIncrementTick>:
+    15c6:	cf 93       	push	r28
+    15c8:	df 93       	push	r29
+    15ca:	cd b7       	in	r28, 0x3d	; 61
+    15cc:	de b7       	in	r29, 0x3e	; 62
+    15ce:	29 97       	sbiw	r28, 0x09	; 9
+    15d0:	0f b6       	in	r0, 0x3f	; 63
+    15d2:	f8 94       	cli
+    15d4:	de bf       	out	0x3e, r29	; 62
+    15d6:	0f be       	out	0x3f, r0	; 63
+    15d8:	cd bf       	out	0x3d, r28	; 61
+    15da:	19 82       	std	Y+1, r1	; 0x01
+    15dc:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    15e0:	88 23       	and	r24, r24
+    15e2:	09 f0       	breq	.+2      	; 0x15e6 <xTaskIncrementTick+0x20>
+    15e4:	c8 c0       	rjmp	.+400    	; 0x1776 <xTaskIncrementTick+0x1b0>
+    15e6:	80 91 3c 07 	lds	r24, 0x073C	; 0x80073c <xTickCount>
+    15ea:	90 91 3d 07 	lds	r25, 0x073D	; 0x80073d <xTickCount+0x1>
+    15ee:	01 96       	adiw	r24, 0x01	; 1
+    15f0:	9b 83       	std	Y+3, r25	; 0x03
+    15f2:	8a 83       	std	Y+2, r24	; 0x02
+    15f4:	8a 81       	ldd	r24, Y+2	; 0x02
+    15f6:	9b 81       	ldd	r25, Y+3	; 0x03
+    15f8:	90 93 3d 07 	sts	0x073D, r25	; 0x80073d <xTickCount+0x1>
+    15fc:	80 93 3c 07 	sts	0x073C, r24	; 0x80073c <xTickCount>
+    1600:	8a 81       	ldd	r24, Y+2	; 0x02
+    1602:	9b 81       	ldd	r25, Y+3	; 0x03
+    1604:	89 2b       	or	r24, r25
+    1606:	d9 f4       	brne	.+54     	; 0x163e <xTaskIncrementTick+0x78>
+    1608:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    160c:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    1610:	9d 83       	std	Y+5, r25	; 0x05
+    1612:	8c 83       	std	Y+4, r24	; 0x04
+    1614:	80 91 26 07 	lds	r24, 0x0726	; 0x800726 <pxOverflowDelayedTaskList>
+    1618:	90 91 27 07 	lds	r25, 0x0727	; 0x800727 <pxOverflowDelayedTaskList+0x1>
+    161c:	90 93 25 07 	sts	0x0725, r25	; 0x800725 <pxDelayedTaskList+0x1>
+    1620:	80 93 24 07 	sts	0x0724, r24	; 0x800724 <pxDelayedTaskList>
+    1624:	8c 81       	ldd	r24, Y+4	; 0x04
+    1626:	9d 81       	ldd	r25, Y+5	; 0x05
+    1628:	90 93 27 07 	sts	0x0727, r25	; 0x800727 <pxOverflowDelayedTaskList+0x1>
+    162c:	80 93 26 07 	sts	0x0726, r24	; 0x800726 <pxOverflowDelayedTaskList>
+    1630:	80 91 42 07 	lds	r24, 0x0742	; 0x800742 <xNumOfOverflows>
+    1634:	8f 5f       	subi	r24, 0xFF	; 255
+    1636:	80 93 42 07 	sts	0x0742, r24	; 0x800742 <xNumOfOverflows>
+    163a:	0e 94 0c 0e 	call	0x1c18	; 0x1c18 <prvResetNextTaskUnblockTime>
+    163e:	80 91 44 07 	lds	r24, 0x0744	; 0x800744 <xNextTaskUnblockTime>
+    1642:	90 91 45 07 	lds	r25, 0x0745	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1646:	2a 81       	ldd	r18, Y+2	; 0x02
+    1648:	3b 81       	ldd	r19, Y+3	; 0x03
+    164a:	28 17       	cp	r18, r24
+    164c:	39 07       	cpc	r19, r25
+    164e:	08 f4       	brcc	.+2      	; 0x1652 <xTaskIncrementTick+0x8c>
+    1650:	78 c0       	rjmp	.+240    	; 0x1742 <xTaskIncrementTick+0x17c>
+    1652:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    1656:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    165a:	fc 01       	movw	r30, r24
+    165c:	80 81       	ld	r24, Z
+    165e:	88 23       	and	r24, r24
+    1660:	39 f4       	brne	.+14     	; 0x1670 <xTaskIncrementTick+0xaa>
+    1662:	8f ef       	ldi	r24, 0xFF	; 255
+    1664:	9f ef       	ldi	r25, 0xFF	; 255
+    1666:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    166a:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    166e:	69 c0       	rjmp	.+210    	; 0x1742 <xTaskIncrementTick+0x17c>
+    1670:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    1674:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    1678:	fc 01       	movw	r30, r24
+    167a:	85 81       	ldd	r24, Z+5	; 0x05
+    167c:	96 81       	ldd	r25, Z+6	; 0x06
+    167e:	fc 01       	movw	r30, r24
+    1680:	86 81       	ldd	r24, Z+6	; 0x06
+    1682:	97 81       	ldd	r25, Z+7	; 0x07
+    1684:	9f 83       	std	Y+7, r25	; 0x07
+    1686:	8e 83       	std	Y+6, r24	; 0x06
+    1688:	8e 81       	ldd	r24, Y+6	; 0x06
+    168a:	9f 81       	ldd	r25, Y+7	; 0x07
+    168c:	fc 01       	movw	r30, r24
+    168e:	82 81       	ldd	r24, Z+2	; 0x02
+    1690:	93 81       	ldd	r25, Z+3	; 0x03
+    1692:	99 87       	std	Y+9, r25	; 0x09
+    1694:	88 87       	std	Y+8, r24	; 0x08
+    1696:	2a 81       	ldd	r18, Y+2	; 0x02
+    1698:	3b 81       	ldd	r19, Y+3	; 0x03
+    169a:	88 85       	ldd	r24, Y+8	; 0x08
+    169c:	99 85       	ldd	r25, Y+9	; 0x09
+    169e:	28 17       	cp	r18, r24
+    16a0:	39 07       	cpc	r19, r25
+    16a2:	38 f4       	brcc	.+14     	; 0x16b2 <xTaskIncrementTick+0xec>
+    16a4:	88 85       	ldd	r24, Y+8	; 0x08
+    16a6:	99 85       	ldd	r25, Y+9	; 0x09
+    16a8:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    16ac:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    16b0:	48 c0       	rjmp	.+144    	; 0x1742 <xTaskIncrementTick+0x17c>
+    16b2:	8e 81       	ldd	r24, Y+6	; 0x06
+    16b4:	9f 81       	ldd	r25, Y+7	; 0x07
+    16b6:	02 96       	adiw	r24, 0x02	; 2
+    16b8:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    16bc:	8e 81       	ldd	r24, Y+6	; 0x06
+    16be:	9f 81       	ldd	r25, Y+7	; 0x07
+    16c0:	fc 01       	movw	r30, r24
+    16c2:	84 89       	ldd	r24, Z+20	; 0x14
+    16c4:	95 89       	ldd	r25, Z+21	; 0x15
+    16c6:	89 2b       	or	r24, r25
+    16c8:	29 f0       	breq	.+10     	; 0x16d4 <xTaskIncrementTick+0x10e>
+    16ca:	8e 81       	ldd	r24, Y+6	; 0x06
+    16cc:	9f 81       	ldd	r25, Y+7	; 0x07
+    16ce:	0c 96       	adiw	r24, 0x0c	; 12
+    16d0:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    16d4:	8e 81       	ldd	r24, Y+6	; 0x06
+    16d6:	9f 81       	ldd	r25, Y+7	; 0x07
+    16d8:	fc 01       	movw	r30, r24
+    16da:	96 89       	ldd	r25, Z+22	; 0x16
+    16dc:	80 91 3e 07 	lds	r24, 0x073E	; 0x80073e <uxTopReadyPriority>
+    16e0:	89 17       	cp	r24, r25
+    16e2:	30 f4       	brcc	.+12     	; 0x16f0 <xTaskIncrementTick+0x12a>
+    16e4:	8e 81       	ldd	r24, Y+6	; 0x06
+    16e6:	9f 81       	ldd	r25, Y+7	; 0x07
+    16e8:	fc 01       	movw	r30, r24
+    16ea:	86 89       	ldd	r24, Z+22	; 0x16
+    16ec:	80 93 3e 07 	sts	0x073E, r24	; 0x80073e <uxTopReadyPriority>
+    16f0:	8e 81       	ldd	r24, Y+6	; 0x06
+    16f2:	9f 81       	ldd	r25, Y+7	; 0x07
+    16f4:	ac 01       	movw	r20, r24
+    16f6:	4e 5f       	subi	r20, 0xFE	; 254
+    16f8:	5f 4f       	sbci	r21, 0xFF	; 255
+    16fa:	8e 81       	ldd	r24, Y+6	; 0x06
+    16fc:	9f 81       	ldd	r25, Y+7	; 0x07
+    16fe:	fc 01       	movw	r30, r24
+    1700:	86 89       	ldd	r24, Z+22	; 0x16
+    1702:	28 2f       	mov	r18, r24
+    1704:	30 e0       	ldi	r19, 0x00	; 0
+    1706:	c9 01       	movw	r24, r18
+    1708:	88 0f       	add	r24, r24
+    170a:	99 1f       	adc	r25, r25
+    170c:	88 0f       	add	r24, r24
+    170e:	99 1f       	adc	r25, r25
+    1710:	88 0f       	add	r24, r24
+    1712:	99 1f       	adc	r25, r25
+    1714:	82 0f       	add	r24, r18
+    1716:	93 1f       	adc	r25, r19
+    1718:	82 51       	subi	r24, 0x12	; 18
+    171a:	99 4f       	sbci	r25, 0xF9	; 249
+    171c:	ba 01       	movw	r22, r20
+    171e:	0e 94 9b 00 	call	0x136	; 0x136 <vListInsertEnd>
+    1722:	8e 81       	ldd	r24, Y+6	; 0x06
+    1724:	9f 81       	ldd	r25, Y+7	; 0x07
+    1726:	fc 01       	movw	r30, r24
+    1728:	26 89       	ldd	r18, Z+22	; 0x16
+    172a:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    172e:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1732:	fc 01       	movw	r30, r24
+    1734:	86 89       	ldd	r24, Z+22	; 0x16
+    1736:	28 17       	cp	r18, r24
+    1738:	08 f4       	brcc	.+2      	; 0x173c <xTaskIncrementTick+0x176>
+    173a:	8b cf       	rjmp	.-234    	; 0x1652 <xTaskIncrementTick+0x8c>
+    173c:	81 e0       	ldi	r24, 0x01	; 1
+    173e:	89 83       	std	Y+1, r24	; 0x01
+    1740:	88 cf       	rjmp	.-240    	; 0x1652 <xTaskIncrementTick+0x8c>
+    1742:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1746:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    174a:	fc 01       	movw	r30, r24
+    174c:	86 89       	ldd	r24, Z+22	; 0x16
+    174e:	28 2f       	mov	r18, r24
+    1750:	30 e0       	ldi	r19, 0x00	; 0
+    1752:	c9 01       	movw	r24, r18
+    1754:	88 0f       	add	r24, r24
+    1756:	99 1f       	adc	r25, r25
+    1758:	88 0f       	add	r24, r24
+    175a:	99 1f       	adc	r25, r25
+    175c:	88 0f       	add	r24, r24
+    175e:	99 1f       	adc	r25, r25
+    1760:	82 0f       	add	r24, r18
+    1762:	93 1f       	adc	r25, r19
+    1764:	82 51       	subi	r24, 0x12	; 18
+    1766:	99 4f       	sbci	r25, 0xF9	; 249
+    1768:	fc 01       	movw	r30, r24
+    176a:	80 81       	ld	r24, Z
+    176c:	82 30       	cpi	r24, 0x02	; 2
+    176e:	40 f0       	brcs	.+16     	; 0x1780 <xTaskIncrementTick+0x1ba>
+    1770:	81 e0       	ldi	r24, 0x01	; 1
+    1772:	89 83       	std	Y+1, r24	; 0x01
+    1774:	05 c0       	rjmp	.+10     	; 0x1780 <xTaskIncrementTick+0x1ba>
+    1776:	80 91 40 07 	lds	r24, 0x0740	; 0x800740 <uxPendedTicks>
+    177a:	8f 5f       	subi	r24, 0xFF	; 255
+    177c:	80 93 40 07 	sts	0x0740, r24	; 0x800740 <uxPendedTicks>
+    1780:	80 91 41 07 	lds	r24, 0x0741	; 0x800741 <xYieldPending>
+    1784:	88 23       	and	r24, r24
+    1786:	11 f0       	breq	.+4      	; 0x178c <xTaskIncrementTick+0x1c6>
+    1788:	81 e0       	ldi	r24, 0x01	; 1
+    178a:	89 83       	std	Y+1, r24	; 0x01
+    178c:	89 81       	ldd	r24, Y+1	; 0x01
+    178e:	29 96       	adiw	r28, 0x09	; 9
+    1790:	0f b6       	in	r0, 0x3f	; 63
+    1792:	f8 94       	cli
+    1794:	de bf       	out	0x3e, r29	; 62
+    1796:	0f be       	out	0x3f, r0	; 63
+    1798:	cd bf       	out	0x3d, r28	; 61
+    179a:	df 91       	pop	r29
+    179c:	cf 91       	pop	r28
+    179e:	08 95       	ret
+
+000017a0 <vTaskSwitchContext>:
+    17a0:	cf 93       	push	r28
+    17a2:	df 93       	push	r29
+    17a4:	00 d0       	rcall	.+0      	; 0x17a6 <vTaskSwitchContext+0x6>
+    17a6:	1f 92       	push	r1
+    17a8:	cd b7       	in	r28, 0x3d	; 61
+    17aa:	de b7       	in	r29, 0x3e	; 62
+    17ac:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    17b0:	88 23       	and	r24, r24
+    17b2:	21 f0       	breq	.+8      	; 0x17bc <vTaskSwitchContext+0x1c>
+    17b4:	81 e0       	ldi	r24, 0x01	; 1
+    17b6:	80 93 41 07 	sts	0x0741, r24	; 0x800741 <xYieldPending>
+    17ba:	5f c0       	rjmp	.+190    	; 0x187a <vTaskSwitchContext+0xda>
+    17bc:	10 92 41 07 	sts	0x0741, r1	; 0x800741 <xYieldPending>
+    17c0:	80 91 3e 07 	lds	r24, 0x073E	; 0x80073e <uxTopReadyPriority>
+    17c4:	89 83       	std	Y+1, r24	; 0x01
+    17c6:	03 c0       	rjmp	.+6      	; 0x17ce <vTaskSwitchContext+0x2e>
+    17c8:	89 81       	ldd	r24, Y+1	; 0x01
+    17ca:	81 50       	subi	r24, 0x01	; 1
+    17cc:	89 83       	std	Y+1, r24	; 0x01
+    17ce:	89 81       	ldd	r24, Y+1	; 0x01
+    17d0:	28 2f       	mov	r18, r24
+    17d2:	30 e0       	ldi	r19, 0x00	; 0
+    17d4:	c9 01       	movw	r24, r18
+    17d6:	88 0f       	add	r24, r24
+    17d8:	99 1f       	adc	r25, r25
+    17da:	88 0f       	add	r24, r24
+    17dc:	99 1f       	adc	r25, r25
+    17de:	88 0f       	add	r24, r24
+    17e0:	99 1f       	adc	r25, r25
+    17e2:	82 0f       	add	r24, r18
+    17e4:	93 1f       	adc	r25, r19
+    17e6:	82 51       	subi	r24, 0x12	; 18
+    17e8:	99 4f       	sbci	r25, 0xF9	; 249
+    17ea:	fc 01       	movw	r30, r24
+    17ec:	80 81       	ld	r24, Z
+    17ee:	88 23       	and	r24, r24
+    17f0:	59 f3       	breq	.-42     	; 0x17c8 <vTaskSwitchContext+0x28>
+    17f2:	89 81       	ldd	r24, Y+1	; 0x01
+    17f4:	28 2f       	mov	r18, r24
+    17f6:	30 e0       	ldi	r19, 0x00	; 0
+    17f8:	c9 01       	movw	r24, r18
+    17fa:	88 0f       	add	r24, r24
+    17fc:	99 1f       	adc	r25, r25
+    17fe:	88 0f       	add	r24, r24
+    1800:	99 1f       	adc	r25, r25
+    1802:	88 0f       	add	r24, r24
+    1804:	99 1f       	adc	r25, r25
+    1806:	82 0f       	add	r24, r18
+    1808:	93 1f       	adc	r25, r19
+    180a:	82 51       	subi	r24, 0x12	; 18
+    180c:	99 4f       	sbci	r25, 0xF9	; 249
+    180e:	9b 83       	std	Y+3, r25	; 0x03
+    1810:	8a 83       	std	Y+2, r24	; 0x02
+    1812:	8a 81       	ldd	r24, Y+2	; 0x02
+    1814:	9b 81       	ldd	r25, Y+3	; 0x03
+    1816:	fc 01       	movw	r30, r24
+    1818:	81 81       	ldd	r24, Z+1	; 0x01
+    181a:	92 81       	ldd	r25, Z+2	; 0x02
+    181c:	fc 01       	movw	r30, r24
+    181e:	22 81       	ldd	r18, Z+2	; 0x02
+    1820:	33 81       	ldd	r19, Z+3	; 0x03
+    1822:	8a 81       	ldd	r24, Y+2	; 0x02
+    1824:	9b 81       	ldd	r25, Y+3	; 0x03
+    1826:	fc 01       	movw	r30, r24
+    1828:	32 83       	std	Z+2, r19	; 0x02
+    182a:	21 83       	std	Z+1, r18	; 0x01
+    182c:	8a 81       	ldd	r24, Y+2	; 0x02
+    182e:	9b 81       	ldd	r25, Y+3	; 0x03
+    1830:	fc 01       	movw	r30, r24
+    1832:	21 81       	ldd	r18, Z+1	; 0x01
+    1834:	32 81       	ldd	r19, Z+2	; 0x02
+    1836:	8a 81       	ldd	r24, Y+2	; 0x02
+    1838:	9b 81       	ldd	r25, Y+3	; 0x03
+    183a:	03 96       	adiw	r24, 0x03	; 3
+    183c:	28 17       	cp	r18, r24
+    183e:	39 07       	cpc	r19, r25
+    1840:	69 f4       	brne	.+26     	; 0x185c <vTaskSwitchContext+0xbc>
+    1842:	8a 81       	ldd	r24, Y+2	; 0x02
+    1844:	9b 81       	ldd	r25, Y+3	; 0x03
+    1846:	fc 01       	movw	r30, r24
+    1848:	81 81       	ldd	r24, Z+1	; 0x01
+    184a:	92 81       	ldd	r25, Z+2	; 0x02
+    184c:	fc 01       	movw	r30, r24
+    184e:	22 81       	ldd	r18, Z+2	; 0x02
+    1850:	33 81       	ldd	r19, Z+3	; 0x03
+    1852:	8a 81       	ldd	r24, Y+2	; 0x02
+    1854:	9b 81       	ldd	r25, Y+3	; 0x03
+    1856:	fc 01       	movw	r30, r24
+    1858:	32 83       	std	Z+2, r19	; 0x02
+    185a:	21 83       	std	Z+1, r18	; 0x01
+    185c:	8a 81       	ldd	r24, Y+2	; 0x02
+    185e:	9b 81       	ldd	r25, Y+3	; 0x03
+    1860:	fc 01       	movw	r30, r24
+    1862:	81 81       	ldd	r24, Z+1	; 0x01
+    1864:	92 81       	ldd	r25, Z+2	; 0x02
+    1866:	fc 01       	movw	r30, r24
+    1868:	86 81       	ldd	r24, Z+6	; 0x06
+    186a:	97 81       	ldd	r25, Z+7	; 0x07
+    186c:	90 93 ed 06 	sts	0x06ED, r25	; 0x8006ed <pxCurrentTCB+0x1>
+    1870:	80 93 ec 06 	sts	0x06EC, r24	; 0x8006ec <pxCurrentTCB>
+    1874:	89 81       	ldd	r24, Y+1	; 0x01
+    1876:	80 93 3e 07 	sts	0x073E, r24	; 0x80073e <uxTopReadyPriority>
+    187a:	00 00       	nop
+    187c:	0f 90       	pop	r0
+    187e:	0f 90       	pop	r0
+    1880:	0f 90       	pop	r0
+    1882:	df 91       	pop	r29
+    1884:	cf 91       	pop	r28
+    1886:	08 95       	ret
+
+00001888 <vTaskPlaceOnEventList>:
+    1888:	cf 93       	push	r28
+    188a:	df 93       	push	r29
+    188c:	00 d0       	rcall	.+0      	; 0x188e <vTaskPlaceOnEventList+0x6>
+    188e:	00 d0       	rcall	.+0      	; 0x1890 <vTaskPlaceOnEventList+0x8>
+    1890:	cd b7       	in	r28, 0x3d	; 61
+    1892:	de b7       	in	r29, 0x3e	; 62
+    1894:	9a 83       	std	Y+2, r25	; 0x02
+    1896:	89 83       	std	Y+1, r24	; 0x01
+    1898:	7c 83       	std	Y+4, r23	; 0x04
+    189a:	6b 83       	std	Y+3, r22	; 0x03
+    189c:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    18a0:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    18a4:	9c 01       	movw	r18, r24
+    18a6:	24 5f       	subi	r18, 0xF4	; 244
+    18a8:	3f 4f       	sbci	r19, 0xFF	; 255
+    18aa:	89 81       	ldd	r24, Y+1	; 0x01
+    18ac:	9a 81       	ldd	r25, Y+2	; 0x02
+    18ae:	b9 01       	movw	r22, r18
+    18b0:	0e 94 ea 00 	call	0x1d4	; 0x1d4 <vListInsert>
+    18b4:	8b 81       	ldd	r24, Y+3	; 0x03
+    18b6:	9c 81       	ldd	r25, Y+4	; 0x04
+    18b8:	61 e0       	ldi	r22, 0x01	; 1
+    18ba:	0e 94 3b 0e 	call	0x1c76	; 0x1c76 <prvAddCurrentTaskToDelayedList>
+    18be:	00 00       	nop
+    18c0:	0f 90       	pop	r0
+    18c2:	0f 90       	pop	r0
+    18c4:	0f 90       	pop	r0
+    18c6:	0f 90       	pop	r0
+    18c8:	df 91       	pop	r29
+    18ca:	cf 91       	pop	r28
+    18cc:	08 95       	ret
+
+000018ce <xTaskRemoveFromEventList>:
+    18ce:	cf 93       	push	r28
+    18d0:	df 93       	push	r29
+    18d2:	00 d0       	rcall	.+0      	; 0x18d4 <xTaskRemoveFromEventList+0x6>
+    18d4:	00 d0       	rcall	.+0      	; 0x18d6 <xTaskRemoveFromEventList+0x8>
+    18d6:	1f 92       	push	r1
+    18d8:	cd b7       	in	r28, 0x3d	; 61
+    18da:	de b7       	in	r29, 0x3e	; 62
+    18dc:	9d 83       	std	Y+5, r25	; 0x05
+    18de:	8c 83       	std	Y+4, r24	; 0x04
+    18e0:	8c 81       	ldd	r24, Y+4	; 0x04
+    18e2:	9d 81       	ldd	r25, Y+5	; 0x05
+    18e4:	fc 01       	movw	r30, r24
+    18e6:	85 81       	ldd	r24, Z+5	; 0x05
+    18e8:	96 81       	ldd	r25, Z+6	; 0x06
+    18ea:	fc 01       	movw	r30, r24
+    18ec:	86 81       	ldd	r24, Z+6	; 0x06
+    18ee:	97 81       	ldd	r25, Z+7	; 0x07
+    18f0:	9b 83       	std	Y+3, r25	; 0x03
+    18f2:	8a 83       	std	Y+2, r24	; 0x02
+    18f4:	8a 81       	ldd	r24, Y+2	; 0x02
+    18f6:	9b 81       	ldd	r25, Y+3	; 0x03
+    18f8:	0c 96       	adiw	r24, 0x0c	; 12
+    18fa:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    18fe:	80 91 48 07 	lds	r24, 0x0748	; 0x800748 <uxSchedulerSuspended>
+    1902:	88 23       	and	r24, r24
+    1904:	69 f5       	brne	.+90     	; 0x1960 <xTaskRemoveFromEventList+0x92>
+    1906:	8a 81       	ldd	r24, Y+2	; 0x02
+    1908:	9b 81       	ldd	r25, Y+3	; 0x03
+    190a:	02 96       	adiw	r24, 0x02	; 2
+    190c:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    1910:	8a 81       	ldd	r24, Y+2	; 0x02
+    1912:	9b 81       	ldd	r25, Y+3	; 0x03
+    1914:	fc 01       	movw	r30, r24
+    1916:	96 89       	ldd	r25, Z+22	; 0x16
+    1918:	80 91 3e 07 	lds	r24, 0x073E	; 0x80073e <uxTopReadyPriority>
+    191c:	89 17       	cp	r24, r25
+    191e:	30 f4       	brcc	.+12     	; 0x192c <xTaskRemoveFromEventList+0x5e>
+    1920:	8a 81       	ldd	r24, Y+2	; 0x02
+    1922:	9b 81       	ldd	r25, Y+3	; 0x03
+    1924:	fc 01       	movw	r30, r24
+    1926:	86 89       	ldd	r24, Z+22	; 0x16
+    1928:	80 93 3e 07 	sts	0x073E, r24	; 0x80073e <uxTopReadyPriority>
+    192c:	8a 81       	ldd	r24, Y+2	; 0x02
+    192e:	9b 81       	ldd	r25, Y+3	; 0x03
+    1930:	ac 01       	movw	r20, r24
+    1932:	4e 5f       	subi	r20, 0xFE	; 254
+    1934:	5f 4f       	sbci	r21, 0xFF	; 255
+    1936:	8a 81       	ldd	r24, Y+2	; 0x02
+    1938:	9b 81       	ldd	r25, Y+3	; 0x03
+    193a:	fc 01       	movw	r30, r24
+    193c:	86 89       	ldd	r24, Z+22	; 0x16
+    193e:	28 2f       	mov	r18, r24
+    1940:	30 e0       	ldi	r19, 0x00	; 0
+    1942:	c9 01       	movw	r24, r18
+    1944:	88 0f       	add	r24, r24
+    1946:	99 1f       	adc	r25, r25
+    1948:	88 0f       	add	r24, r24
+    194a:	99 1f       	adc	r25, r25
+    194c:	88 0f       	add	r24, r24
+    194e:	99 1f       	adc	r25, r25
+    1950:	82 0f       	add	r24, r18
+    1952:	93 1f       	adc	r25, r19
+    1954:	82 51       	subi	r24, 0x12	; 18
+    1956:	99 4f       	sbci	r25, 0xF9	; 249
+    1958:	ba 01       	movw	r22, r20
+    195a:	0e 94 9b 00 	call	0x136	; 0x136 <vListInsertEnd>
+    195e:	08 c0       	rjmp	.+16     	; 0x1970 <xTaskRemoveFromEventList+0xa2>
+    1960:	8a 81       	ldd	r24, Y+2	; 0x02
+    1962:	9b 81       	ldd	r25, Y+3	; 0x03
+    1964:	0c 96       	adiw	r24, 0x0c	; 12
+    1966:	bc 01       	movw	r22, r24
+    1968:	88 e2       	ldi	r24, 0x28	; 40
+    196a:	97 e0       	ldi	r25, 0x07	; 7
+    196c:	0e 94 9b 00 	call	0x136	; 0x136 <vListInsertEnd>
+    1970:	8a 81       	ldd	r24, Y+2	; 0x02
+    1972:	9b 81       	ldd	r25, Y+3	; 0x03
+    1974:	fc 01       	movw	r30, r24
+    1976:	26 89       	ldd	r18, Z+22	; 0x16
+    1978:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    197c:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1980:	fc 01       	movw	r30, r24
+    1982:	86 89       	ldd	r24, Z+22	; 0x16
+    1984:	82 17       	cp	r24, r18
+    1986:	30 f4       	brcc	.+12     	; 0x1994 <xTaskRemoveFromEventList+0xc6>
+    1988:	81 e0       	ldi	r24, 0x01	; 1
+    198a:	89 83       	std	Y+1, r24	; 0x01
+    198c:	81 e0       	ldi	r24, 0x01	; 1
+    198e:	80 93 41 07 	sts	0x0741, r24	; 0x800741 <xYieldPending>
+    1992:	01 c0       	rjmp	.+2      	; 0x1996 <xTaskRemoveFromEventList+0xc8>
+    1994:	19 82       	std	Y+1, r1	; 0x01
+    1996:	89 81       	ldd	r24, Y+1	; 0x01
+    1998:	0f 90       	pop	r0
+    199a:	0f 90       	pop	r0
+    199c:	0f 90       	pop	r0
+    199e:	0f 90       	pop	r0
+    19a0:	0f 90       	pop	r0
+    19a2:	df 91       	pop	r29
+    19a4:	cf 91       	pop	r28
+    19a6:	08 95       	ret
+
+000019a8 <vTaskSetTimeOutState>:
+    19a8:	cf 93       	push	r28
+    19aa:	df 93       	push	r29
+    19ac:	00 d0       	rcall	.+0      	; 0x19ae <vTaskSetTimeOutState+0x6>
+    19ae:	cd b7       	in	r28, 0x3d	; 61
+    19b0:	de b7       	in	r29, 0x3e	; 62
+    19b2:	9a 83       	std	Y+2, r25	; 0x02
+    19b4:	89 83       	std	Y+1, r24	; 0x01
+    19b6:	20 91 42 07 	lds	r18, 0x0742	; 0x800742 <xNumOfOverflows>
+    19ba:	89 81       	ldd	r24, Y+1	; 0x01
+    19bc:	9a 81       	ldd	r25, Y+2	; 0x02
+    19be:	fc 01       	movw	r30, r24
+    19c0:	20 83       	st	Z, r18
+    19c2:	20 91 3c 07 	lds	r18, 0x073C	; 0x80073c <xTickCount>
+    19c6:	30 91 3d 07 	lds	r19, 0x073D	; 0x80073d <xTickCount+0x1>
+    19ca:	89 81       	ldd	r24, Y+1	; 0x01
+    19cc:	9a 81       	ldd	r25, Y+2	; 0x02
+    19ce:	fc 01       	movw	r30, r24
+    19d0:	32 83       	std	Z+2, r19	; 0x02
+    19d2:	21 83       	std	Z+1, r18	; 0x01
+    19d4:	00 00       	nop
+    19d6:	0f 90       	pop	r0
+    19d8:	0f 90       	pop	r0
+    19da:	df 91       	pop	r29
+    19dc:	cf 91       	pop	r28
+    19de:	08 95       	ret
+
+000019e0 <xTaskCheckForTimeOut>:
+    19e0:	cf 93       	push	r28
+    19e2:	df 93       	push	r29
+    19e4:	cd b7       	in	r28, 0x3d	; 61
+    19e6:	de b7       	in	r29, 0x3e	; 62
+    19e8:	27 97       	sbiw	r28, 0x07	; 7
+    19ea:	0f b6       	in	r0, 0x3f	; 63
+    19ec:	f8 94       	cli
+    19ee:	de bf       	out	0x3e, r29	; 62
+    19f0:	0f be       	out	0x3f, r0	; 63
+    19f2:	cd bf       	out	0x3d, r28	; 61
+    19f4:	9d 83       	std	Y+5, r25	; 0x05
+    19f6:	8c 83       	std	Y+4, r24	; 0x04
+    19f8:	7f 83       	std	Y+7, r23	; 0x07
+    19fa:	6e 83       	std	Y+6, r22	; 0x06
+    19fc:	0f b6       	in	r0, 0x3f	; 63
+    19fe:	f8 94       	cli
+    1a00:	0f 92       	push	r0
+    1a02:	80 91 3c 07 	lds	r24, 0x073C	; 0x80073c <xTickCount>
+    1a06:	90 91 3d 07 	lds	r25, 0x073D	; 0x80073d <xTickCount+0x1>
+    1a0a:	9b 83       	std	Y+3, r25	; 0x03
+    1a0c:	8a 83       	std	Y+2, r24	; 0x02
+    1a0e:	8c 81       	ldd	r24, Y+4	; 0x04
+    1a10:	9d 81       	ldd	r25, Y+5	; 0x05
+    1a12:	fc 01       	movw	r30, r24
+    1a14:	90 81       	ld	r25, Z
+    1a16:	80 91 42 07 	lds	r24, 0x0742	; 0x800742 <xNumOfOverflows>
+    1a1a:	98 17       	cp	r25, r24
+    1a1c:	69 f0       	breq	.+26     	; 0x1a38 <xTaskCheckForTimeOut+0x58>
+    1a1e:	8c 81       	ldd	r24, Y+4	; 0x04
+    1a20:	9d 81       	ldd	r25, Y+5	; 0x05
+    1a22:	fc 01       	movw	r30, r24
+    1a24:	21 81       	ldd	r18, Z+1	; 0x01
+    1a26:	32 81       	ldd	r19, Z+2	; 0x02
+    1a28:	8a 81       	ldd	r24, Y+2	; 0x02
+    1a2a:	9b 81       	ldd	r25, Y+3	; 0x03
+    1a2c:	82 17       	cp	r24, r18
+    1a2e:	93 07       	cpc	r25, r19
+    1a30:	18 f0       	brcs	.+6      	; 0x1a38 <xTaskCheckForTimeOut+0x58>
+    1a32:	81 e0       	ldi	r24, 0x01	; 1
+    1a34:	89 83       	std	Y+1, r24	; 0x01
+    1a36:	30 c0       	rjmp	.+96     	; 0x1a98 <xTaskCheckForTimeOut+0xb8>
+    1a38:	8c 81       	ldd	r24, Y+4	; 0x04
+    1a3a:	9d 81       	ldd	r25, Y+5	; 0x05
+    1a3c:	fc 01       	movw	r30, r24
+    1a3e:	81 81       	ldd	r24, Z+1	; 0x01
+    1a40:	92 81       	ldd	r25, Z+2	; 0x02
+    1a42:	2a 81       	ldd	r18, Y+2	; 0x02
+    1a44:	3b 81       	ldd	r19, Y+3	; 0x03
+    1a46:	28 1b       	sub	r18, r24
+    1a48:	39 0b       	sbc	r19, r25
+    1a4a:	8e 81       	ldd	r24, Y+6	; 0x06
+    1a4c:	9f 81       	ldd	r25, Y+7	; 0x07
+    1a4e:	fc 01       	movw	r30, r24
+    1a50:	80 81       	ld	r24, Z
+    1a52:	91 81       	ldd	r25, Z+1	; 0x01
+    1a54:	28 17       	cp	r18, r24
+    1a56:	39 07       	cpc	r19, r25
+    1a58:	e8 f4       	brcc	.+58     	; 0x1a94 <xTaskCheckForTimeOut+0xb4>
+    1a5a:	8e 81       	ldd	r24, Y+6	; 0x06
+    1a5c:	9f 81       	ldd	r25, Y+7	; 0x07
+    1a5e:	fc 01       	movw	r30, r24
+    1a60:	20 81       	ld	r18, Z
+    1a62:	31 81       	ldd	r19, Z+1	; 0x01
+    1a64:	8c 81       	ldd	r24, Y+4	; 0x04
+    1a66:	9d 81       	ldd	r25, Y+5	; 0x05
+    1a68:	fc 01       	movw	r30, r24
+    1a6a:	41 81       	ldd	r20, Z+1	; 0x01
+    1a6c:	52 81       	ldd	r21, Z+2	; 0x02
+    1a6e:	8a 81       	ldd	r24, Y+2	; 0x02
+    1a70:	9b 81       	ldd	r25, Y+3	; 0x03
+    1a72:	ba 01       	movw	r22, r20
+    1a74:	68 1b       	sub	r22, r24
+    1a76:	79 0b       	sbc	r23, r25
+    1a78:	cb 01       	movw	r24, r22
+    1a7a:	28 0f       	add	r18, r24
+    1a7c:	39 1f       	adc	r19, r25
+    1a7e:	8e 81       	ldd	r24, Y+6	; 0x06
+    1a80:	9f 81       	ldd	r25, Y+7	; 0x07
+    1a82:	fc 01       	movw	r30, r24
+    1a84:	31 83       	std	Z+1, r19	; 0x01
+    1a86:	20 83       	st	Z, r18
+    1a88:	8c 81       	ldd	r24, Y+4	; 0x04
+    1a8a:	9d 81       	ldd	r25, Y+5	; 0x05
+    1a8c:	0e 94 d4 0c 	call	0x19a8	; 0x19a8 <vTaskSetTimeOutState>
+    1a90:	19 82       	std	Y+1, r1	; 0x01
+    1a92:	02 c0       	rjmp	.+4      	; 0x1a98 <xTaskCheckForTimeOut+0xb8>
+    1a94:	81 e0       	ldi	r24, 0x01	; 1
+    1a96:	89 83       	std	Y+1, r24	; 0x01
+    1a98:	0f 90       	pop	r0
+    1a9a:	0f be       	out	0x3f, r0	; 63
+    1a9c:	89 81       	ldd	r24, Y+1	; 0x01
+    1a9e:	27 96       	adiw	r28, 0x07	; 7
+    1aa0:	0f b6       	in	r0, 0x3f	; 63
+    1aa2:	f8 94       	cli
+    1aa4:	de bf       	out	0x3e, r29	; 62
+    1aa6:	0f be       	out	0x3f, r0	; 63
+    1aa8:	cd bf       	out	0x3d, r28	; 61
+    1aaa:	df 91       	pop	r29
+    1aac:	cf 91       	pop	r28
+    1aae:	08 95       	ret
+
+00001ab0 <vTaskMissedYield>:
+    1ab0:	cf 93       	push	r28
+    1ab2:	df 93       	push	r29
+    1ab4:	cd b7       	in	r28, 0x3d	; 61
+    1ab6:	de b7       	in	r29, 0x3e	; 62
+    1ab8:	81 e0       	ldi	r24, 0x01	; 1
+    1aba:	80 93 41 07 	sts	0x0741, r24	; 0x800741 <xYieldPending>
+    1abe:	00 00       	nop
+    1ac0:	df 91       	pop	r29
+    1ac2:	cf 91       	pop	r28
+    1ac4:	08 95       	ret
+
+00001ac6 <prvIdleTask>:
+    1ac6:	cf 93       	push	r28
+    1ac8:	df 93       	push	r29
+    1aca:	00 d0       	rcall	.+0      	; 0x1acc <prvIdleTask+0x6>
+    1acc:	cd b7       	in	r28, 0x3d	; 61
+    1ace:	de b7       	in	r29, 0x3e	; 62
+    1ad0:	9a 83       	std	Y+2, r25	; 0x02
+    1ad2:	89 83       	std	Y+1, r24	; 0x01
+    1ad4:	0e 94 b3 0d 	call	0x1b66	; 0x1b66 <prvCheckTasksWaitingTermination>
+    1ad8:	80 91 ee 06 	lds	r24, 0x06EE	; 0x8006ee <pxReadyTasksLists>
+    1adc:	82 30       	cpi	r24, 0x02	; 2
+    1ade:	10 f0       	brcs	.+4      	; 0x1ae4 <prvIdleTask+0x1e>
+    1ae0:	0e 94 f9 03 	call	0x7f2	; 0x7f2 <vPortYield>
+    1ae4:	0e 94 99 0f 	call	0x1f32	; 0x1f32 <vApplicationIdleHook>
+    1ae8:	f5 cf       	rjmp	.-22     	; 0x1ad4 <prvIdleTask+0xe>
+
+00001aea <prvInitialiseTaskLists>:
+    1aea:	cf 93       	push	r28
+    1aec:	df 93       	push	r29
+    1aee:	1f 92       	push	r1
+    1af0:	cd b7       	in	r28, 0x3d	; 61
+    1af2:	de b7       	in	r29, 0x3e	; 62
+    1af4:	19 82       	std	Y+1, r1	; 0x01
+    1af6:	13 c0       	rjmp	.+38     	; 0x1b1e <prvInitialiseTaskLists+0x34>
+    1af8:	89 81       	ldd	r24, Y+1	; 0x01
+    1afa:	28 2f       	mov	r18, r24
+    1afc:	30 e0       	ldi	r19, 0x00	; 0
+    1afe:	c9 01       	movw	r24, r18
+    1b00:	88 0f       	add	r24, r24
+    1b02:	99 1f       	adc	r25, r25
+    1b04:	88 0f       	add	r24, r24
+    1b06:	99 1f       	adc	r25, r25
+    1b08:	88 0f       	add	r24, r24
+    1b0a:	99 1f       	adc	r25, r25
+    1b0c:	82 0f       	add	r24, r18
+    1b0e:	93 1f       	adc	r25, r19
+    1b10:	82 51       	subi	r24, 0x12	; 18
+    1b12:	99 4f       	sbci	r25, 0xF9	; 249
+    1b14:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+    1b18:	89 81       	ldd	r24, Y+1	; 0x01
+    1b1a:	8f 5f       	subi	r24, 0xFF	; 255
+    1b1c:	89 83       	std	Y+1, r24	; 0x01
+    1b1e:	89 81       	ldd	r24, Y+1	; 0x01
+    1b20:	84 30       	cpi	r24, 0x04	; 4
+    1b22:	50 f3       	brcs	.-44     	; 0x1af8 <prvInitialiseTaskLists+0xe>
+    1b24:	82 e1       	ldi	r24, 0x12	; 18
+    1b26:	97 e0       	ldi	r25, 0x07	; 7
+    1b28:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+    1b2c:	8b e1       	ldi	r24, 0x1B	; 27
+    1b2e:	97 e0       	ldi	r25, 0x07	; 7
+    1b30:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+    1b34:	88 e2       	ldi	r24, 0x28	; 40
+    1b36:	97 e0       	ldi	r25, 0x07	; 7
+    1b38:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+    1b3c:	81 e3       	ldi	r24, 0x31	; 49
+    1b3e:	97 e0       	ldi	r25, 0x07	; 7
+    1b40:	0e 94 53 00 	call	0xa6	; 0xa6 <vListInitialise>
+    1b44:	82 e1       	ldi	r24, 0x12	; 18
+    1b46:	97 e0       	ldi	r25, 0x07	; 7
+    1b48:	90 93 25 07 	sts	0x0725, r25	; 0x800725 <pxDelayedTaskList+0x1>
+    1b4c:	80 93 24 07 	sts	0x0724, r24	; 0x800724 <pxDelayedTaskList>
+    1b50:	8b e1       	ldi	r24, 0x1B	; 27
+    1b52:	97 e0       	ldi	r25, 0x07	; 7
+    1b54:	90 93 27 07 	sts	0x0727, r25	; 0x800727 <pxOverflowDelayedTaskList+0x1>
+    1b58:	80 93 26 07 	sts	0x0726, r24	; 0x800726 <pxOverflowDelayedTaskList>
+    1b5c:	00 00       	nop
+    1b5e:	0f 90       	pop	r0
+    1b60:	df 91       	pop	r29
+    1b62:	cf 91       	pop	r28
+    1b64:	08 95       	ret
+
+00001b66 <prvCheckTasksWaitingTermination>:
+    1b66:	cf 93       	push	r28
+    1b68:	df 93       	push	r29
+    1b6a:	00 d0       	rcall	.+0      	; 0x1b6c <prvCheckTasksWaitingTermination+0x6>
+    1b6c:	1f 92       	push	r1
+    1b6e:	cd b7       	in	r28, 0x3d	; 61
+    1b70:	de b7       	in	r29, 0x3e	; 62
+    1b72:	2f c0       	rjmp	.+94     	; 0x1bd2 <prvCheckTasksWaitingTermination+0x6c>
+    1b74:	0e 94 3f 0a 	call	0x147e	; 0x147e <vTaskSuspendAll>
+    1b78:	90 91 31 07 	lds	r25, 0x0731	; 0x800731 <xTasksWaitingTermination>
+    1b7c:	81 e0       	ldi	r24, 0x01	; 1
+    1b7e:	99 23       	and	r25, r25
+    1b80:	09 f0       	breq	.+2      	; 0x1b84 <prvCheckTasksWaitingTermination+0x1e>
+    1b82:	80 e0       	ldi	r24, 0x00	; 0
+    1b84:	89 83       	std	Y+1, r24	; 0x01
+    1b86:	0e 94 4c 0a 	call	0x1498	; 0x1498 <xTaskResumeAll>
+    1b8a:	89 81       	ldd	r24, Y+1	; 0x01
+    1b8c:	88 23       	and	r24, r24
+    1b8e:	09 f5       	brne	.+66     	; 0x1bd2 <prvCheckTasksWaitingTermination+0x6c>
+    1b90:	0f b6       	in	r0, 0x3f	; 63
+    1b92:	f8 94       	cli
+    1b94:	0f 92       	push	r0
+    1b96:	80 91 36 07 	lds	r24, 0x0736	; 0x800736 <xTasksWaitingTermination+0x5>
+    1b9a:	90 91 37 07 	lds	r25, 0x0737	; 0x800737 <xTasksWaitingTermination+0x6>
+    1b9e:	fc 01       	movw	r30, r24
+    1ba0:	86 81       	ldd	r24, Z+6	; 0x06
+    1ba2:	97 81       	ldd	r25, Z+7	; 0x07
+    1ba4:	9b 83       	std	Y+3, r25	; 0x03
+    1ba6:	8a 83       	std	Y+2, r24	; 0x02
+    1ba8:	8a 81       	ldd	r24, Y+2	; 0x02
+    1baa:	9b 81       	ldd	r25, Y+3	; 0x03
+    1bac:	02 96       	adiw	r24, 0x02	; 2
+    1bae:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    1bb2:	80 91 3b 07 	lds	r24, 0x073B	; 0x80073b <uxCurrentNumberOfTasks>
+    1bb6:	81 50       	subi	r24, 0x01	; 1
+    1bb8:	80 93 3b 07 	sts	0x073B, r24	; 0x80073b <uxCurrentNumberOfTasks>
+    1bbc:	80 91 3a 07 	lds	r24, 0x073A	; 0x80073a <uxDeletedTasksWaitingCleanUp>
+    1bc0:	81 50       	subi	r24, 0x01	; 1
+    1bc2:	80 93 3a 07 	sts	0x073A, r24	; 0x80073a <uxDeletedTasksWaitingCleanUp>
+    1bc6:	0f 90       	pop	r0
+    1bc8:	0f be       	out	0x3f, r0	; 63
+    1bca:	8a 81       	ldd	r24, Y+2	; 0x02
+    1bcc:	9b 81       	ldd	r25, Y+3	; 0x03
+    1bce:	0e 94 f4 0d 	call	0x1be8	; 0x1be8 <prvDeleteTCB>
+    1bd2:	80 91 3a 07 	lds	r24, 0x073A	; 0x80073a <uxDeletedTasksWaitingCleanUp>
+    1bd6:	88 23       	and	r24, r24
+    1bd8:	69 f6       	brne	.-102    	; 0x1b74 <prvCheckTasksWaitingTermination+0xe>
+    1bda:	00 00       	nop
+    1bdc:	0f 90       	pop	r0
+    1bde:	0f 90       	pop	r0
+    1be0:	0f 90       	pop	r0
+    1be2:	df 91       	pop	r29
+    1be4:	cf 91       	pop	r28
+    1be6:	08 95       	ret
+
+00001be8 <prvDeleteTCB>:
+    1be8:	cf 93       	push	r28
+    1bea:	df 93       	push	r29
+    1bec:	00 d0       	rcall	.+0      	; 0x1bee <prvDeleteTCB+0x6>
+    1bee:	cd b7       	in	r28, 0x3d	; 61
+    1bf0:	de b7       	in	r29, 0x3e	; 62
+    1bf2:	9a 83       	std	Y+2, r25	; 0x02
+    1bf4:	89 83       	std	Y+1, r24	; 0x01
+    1bf6:	89 81       	ldd	r24, Y+1	; 0x01
+    1bf8:	9a 81       	ldd	r25, Y+2	; 0x02
+    1bfa:	fc 01       	movw	r30, r24
+    1bfc:	87 89       	ldd	r24, Z+23	; 0x17
+    1bfe:	90 8d       	ldd	r25, Z+24	; 0x18
+    1c00:	0e 94 0e 02 	call	0x41c	; 0x41c <vPortFree>
+    1c04:	89 81       	ldd	r24, Y+1	; 0x01
+    1c06:	9a 81       	ldd	r25, Y+2	; 0x02
+    1c08:	0e 94 0e 02 	call	0x41c	; 0x41c <vPortFree>
+    1c0c:	00 00       	nop
+    1c0e:	0f 90       	pop	r0
+    1c10:	0f 90       	pop	r0
+    1c12:	df 91       	pop	r29
+    1c14:	cf 91       	pop	r28
+    1c16:	08 95       	ret
+
+00001c18 <prvResetNextTaskUnblockTime>:
+    1c18:	cf 93       	push	r28
+    1c1a:	df 93       	push	r29
+    1c1c:	00 d0       	rcall	.+0      	; 0x1c1e <prvResetNextTaskUnblockTime+0x6>
+    1c1e:	cd b7       	in	r28, 0x3d	; 61
+    1c20:	de b7       	in	r29, 0x3e	; 62
+    1c22:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    1c26:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    1c2a:	fc 01       	movw	r30, r24
+    1c2c:	80 81       	ld	r24, Z
+    1c2e:	88 23       	and	r24, r24
+    1c30:	39 f4       	brne	.+14     	; 0x1c40 <prvResetNextTaskUnblockTime+0x28>
+    1c32:	8f ef       	ldi	r24, 0xFF	; 255
+    1c34:	9f ef       	ldi	r25, 0xFF	; 255
+    1c36:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1c3a:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    1c3e:	15 c0       	rjmp	.+42     	; 0x1c6a <prvResetNextTaskUnblockTime+0x52>
+    1c40:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    1c44:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    1c48:	fc 01       	movw	r30, r24
+    1c4a:	85 81       	ldd	r24, Z+5	; 0x05
+    1c4c:	96 81       	ldd	r25, Z+6	; 0x06
+    1c4e:	fc 01       	movw	r30, r24
+    1c50:	86 81       	ldd	r24, Z+6	; 0x06
+    1c52:	97 81       	ldd	r25, Z+7	; 0x07
+    1c54:	9a 83       	std	Y+2, r25	; 0x02
+    1c56:	89 83       	std	Y+1, r24	; 0x01
+    1c58:	89 81       	ldd	r24, Y+1	; 0x01
+    1c5a:	9a 81       	ldd	r25, Y+2	; 0x02
+    1c5c:	fc 01       	movw	r30, r24
+    1c5e:	82 81       	ldd	r24, Z+2	; 0x02
+    1c60:	93 81       	ldd	r25, Z+3	; 0x03
+    1c62:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1c66:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    1c6a:	00 00       	nop
+    1c6c:	0f 90       	pop	r0
+    1c6e:	0f 90       	pop	r0
+    1c70:	df 91       	pop	r29
+    1c72:	cf 91       	pop	r28
+    1c74:	08 95       	ret
+
+00001c76 <prvAddCurrentTaskToDelayedList>:
+    1c76:	cf 93       	push	r28
+    1c78:	df 93       	push	r29
+    1c7a:	cd b7       	in	r28, 0x3d	; 61
+    1c7c:	de b7       	in	r29, 0x3e	; 62
+    1c7e:	27 97       	sbiw	r28, 0x07	; 7
+    1c80:	0f b6       	in	r0, 0x3f	; 63
+    1c82:	f8 94       	cli
+    1c84:	de bf       	out	0x3e, r29	; 62
+    1c86:	0f be       	out	0x3f, r0	; 63
+    1c88:	cd bf       	out	0x3d, r28	; 61
+    1c8a:	9e 83       	std	Y+6, r25	; 0x06
+    1c8c:	8d 83       	std	Y+5, r24	; 0x05
+    1c8e:	6f 83       	std	Y+7, r22	; 0x07
+    1c90:	80 91 3c 07 	lds	r24, 0x073C	; 0x80073c <xTickCount>
+    1c94:	90 91 3d 07 	lds	r25, 0x073D	; 0x80073d <xTickCount+0x1>
+    1c98:	9a 83       	std	Y+2, r25	; 0x02
+    1c9a:	89 83       	std	Y+1, r24	; 0x01
+    1c9c:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1ca0:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1ca4:	02 96       	adiw	r24, 0x02	; 2
+    1ca6:	0e 94 62 01 	call	0x2c4	; 0x2c4 <uxListRemove>
+    1caa:	29 81       	ldd	r18, Y+1	; 0x01
+    1cac:	3a 81       	ldd	r19, Y+2	; 0x02
+    1cae:	8d 81       	ldd	r24, Y+5	; 0x05
+    1cb0:	9e 81       	ldd	r25, Y+6	; 0x06
+    1cb2:	82 0f       	add	r24, r18
+    1cb4:	93 1f       	adc	r25, r19
+    1cb6:	9c 83       	std	Y+4, r25	; 0x04
+    1cb8:	8b 83       	std	Y+3, r24	; 0x03
+    1cba:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1cbe:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1cc2:	2b 81       	ldd	r18, Y+3	; 0x03
+    1cc4:	3c 81       	ldd	r19, Y+4	; 0x04
+    1cc6:	fc 01       	movw	r30, r24
+    1cc8:	33 83       	std	Z+3, r19	; 0x03
+    1cca:	22 83       	std	Z+2, r18	; 0x02
+    1ccc:	2b 81       	ldd	r18, Y+3	; 0x03
+    1cce:	3c 81       	ldd	r19, Y+4	; 0x04
+    1cd0:	89 81       	ldd	r24, Y+1	; 0x01
+    1cd2:	9a 81       	ldd	r25, Y+2	; 0x02
+    1cd4:	28 17       	cp	r18, r24
+    1cd6:	39 07       	cpc	r19, r25
+    1cd8:	78 f4       	brcc	.+30     	; 0x1cf8 <prvAddCurrentTaskToDelayedList+0x82>
+    1cda:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1cde:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1ce2:	9c 01       	movw	r18, r24
+    1ce4:	2e 5f       	subi	r18, 0xFE	; 254
+    1ce6:	3f 4f       	sbci	r19, 0xFF	; 255
+    1ce8:	80 91 26 07 	lds	r24, 0x0726	; 0x800726 <pxOverflowDelayedTaskList>
+    1cec:	90 91 27 07 	lds	r25, 0x0727	; 0x800727 <pxOverflowDelayedTaskList+0x1>
+    1cf0:	b9 01       	movw	r22, r18
+    1cf2:	0e 94 ea 00 	call	0x1d4	; 0x1d4 <vListInsert>
+    1cf6:	1d c0       	rjmp	.+58     	; 0x1d32 <prvAddCurrentTaskToDelayedList+0xbc>
+    1cf8:	80 91 ec 06 	lds	r24, 0x06EC	; 0x8006ec <pxCurrentTCB>
+    1cfc:	90 91 ed 06 	lds	r25, 0x06ED	; 0x8006ed <pxCurrentTCB+0x1>
+    1d00:	9c 01       	movw	r18, r24
+    1d02:	2e 5f       	subi	r18, 0xFE	; 254
+    1d04:	3f 4f       	sbci	r19, 0xFF	; 255
+    1d06:	80 91 24 07 	lds	r24, 0x0724	; 0x800724 <pxDelayedTaskList>
+    1d0a:	90 91 25 07 	lds	r25, 0x0725	; 0x800725 <pxDelayedTaskList+0x1>
+    1d0e:	b9 01       	movw	r22, r18
+    1d10:	0e 94 ea 00 	call	0x1d4	; 0x1d4 <vListInsert>
+    1d14:	80 91 44 07 	lds	r24, 0x0744	; 0x800744 <xNextTaskUnblockTime>
+    1d18:	90 91 45 07 	lds	r25, 0x0745	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1d1c:	2b 81       	ldd	r18, Y+3	; 0x03
+    1d1e:	3c 81       	ldd	r19, Y+4	; 0x04
+    1d20:	28 17       	cp	r18, r24
+    1d22:	39 07       	cpc	r19, r25
+    1d24:	30 f4       	brcc	.+12     	; 0x1d32 <prvAddCurrentTaskToDelayedList+0xbc>
+    1d26:	8b 81       	ldd	r24, Y+3	; 0x03
+    1d28:	9c 81       	ldd	r25, Y+4	; 0x04
+    1d2a:	90 93 45 07 	sts	0x0745, r25	; 0x800745 <xNextTaskUnblockTime+0x1>
+    1d2e:	80 93 44 07 	sts	0x0744, r24	; 0x800744 <xNextTaskUnblockTime>
+    1d32:	00 00       	nop
+    1d34:	27 96       	adiw	r28, 0x07	; 7
+    1d36:	0f b6       	in	r0, 0x3f	; 63
+    1d38:	f8 94       	cli
+    1d3a:	de bf       	out	0x3e, r29	; 62
+    1d3c:	0f be       	out	0x3f, r0	; 63
+    1d3e:	cd bf       	out	0x3d, r28	; 61
+    1d40:	df 91       	pop	r29
+    1d42:	cf 91       	pop	r28
+    1d44:	08 95       	ret
+
+00001d46 <digitalWrite>:
+// GLOBAL VARS
+unsigned char contador = 0;
+SemaphoreHandle_t mi_semaforo;
+
+void digitalWrite(int n)
+{
+    1d46:	cf 93       	push	r28
+    1d48:	df 93       	push	r29
+    1d4a:	00 d0       	rcall	.+0      	; 0x1d4c <digitalWrite+0x6>
+    1d4c:	cd b7       	in	r28, 0x3d	; 61
+    1d4e:	de b7       	in	r29, 0x3e	; 62
+    1d50:	9a 83       	std	Y+2, r25	; 0x02
+    1d52:	89 83       	std	Y+1, r24	; 0x01
+	PORTB = (0b00000001 & n)<<2;
+    1d54:	85 e2       	ldi	r24, 0x25	; 37
+    1d56:	90 e0       	ldi	r25, 0x00	; 0
+    1d58:	29 81       	ldd	r18, Y+1	; 0x01
+    1d5a:	21 70       	andi	r18, 0x01	; 1
+    1d5c:	22 0f       	add	r18, r18
+    1d5e:	22 0f       	add	r18, r18
+    1d60:	fc 01       	movw	r30, r24
+    1d62:	20 83       	st	Z, r18
+	PORTB |= (0b00000010 & n);
+    1d64:	85 e2       	ldi	r24, 0x25	; 37
+    1d66:	90 e0       	ldi	r25, 0x00	; 0
+    1d68:	25 e2       	ldi	r18, 0x25	; 37
+    1d6a:	30 e0       	ldi	r19, 0x00	; 0
+    1d6c:	f9 01       	movw	r30, r18
+    1d6e:	20 81       	ld	r18, Z
+    1d70:	32 2f       	mov	r19, r18
+    1d72:	29 81       	ldd	r18, Y+1	; 0x01
+    1d74:	22 70       	andi	r18, 0x02	; 2
+    1d76:	23 2b       	or	r18, r19
+    1d78:	fc 01       	movw	r30, r24
+    1d7a:	20 83       	st	Z, r18
+	PORTB |= (0b00000100 & n)>>2;
+    1d7c:	85 e2       	ldi	r24, 0x25	; 37
+    1d7e:	90 e0       	ldi	r25, 0x00	; 0
+    1d80:	25 e2       	ldi	r18, 0x25	; 37
+    1d82:	30 e0       	ldi	r19, 0x00	; 0
+    1d84:	f9 01       	movw	r30, r18
+    1d86:	20 81       	ld	r18, Z
+    1d88:	42 2f       	mov	r20, r18
+    1d8a:	29 81       	ldd	r18, Y+1	; 0x01
+    1d8c:	3a 81       	ldd	r19, Y+2	; 0x02
+    1d8e:	24 70       	andi	r18, 0x04	; 4
+    1d90:	33 27       	eor	r19, r19
+    1d92:	35 95       	asr	r19
+    1d94:	27 95       	ror	r18
+    1d96:	35 95       	asr	r19
+    1d98:	27 95       	ror	r18
+    1d9a:	24 2b       	or	r18, r20
+    1d9c:	fc 01       	movw	r30, r24
+    1d9e:	20 83       	st	Z, r18
+	PORTD = (0b00001000 & n)<<4;
+    1da0:	8b e2       	ldi	r24, 0x2B	; 43
+    1da2:	90 e0       	ldi	r25, 0x00	; 0
+    1da4:	29 81       	ldd	r18, Y+1	; 0x01
+    1da6:	28 70       	andi	r18, 0x08	; 8
+    1da8:	22 95       	swap	r18
+    1daa:	20 7f       	andi	r18, 0xF0	; 240
+    1dac:	fc 01       	movw	r30, r24
+    1dae:	20 83       	st	Z, r18
+	PORTD |= (0b00010000 & n)<<1;
+    1db0:	8b e2       	ldi	r24, 0x2B	; 43
+    1db2:	90 e0       	ldi	r25, 0x00	; 0
+    1db4:	2b e2       	ldi	r18, 0x2B	; 43
+    1db6:	30 e0       	ldi	r19, 0x00	; 0
+    1db8:	f9 01       	movw	r30, r18
+    1dba:	20 81       	ld	r18, Z
+    1dbc:	42 2f       	mov	r20, r18
+    1dbe:	29 81       	ldd	r18, Y+1	; 0x01
+    1dc0:	3a 81       	ldd	r19, Y+2	; 0x02
+    1dc2:	20 71       	andi	r18, 0x10	; 16
+    1dc4:	33 27       	eor	r19, r19
+    1dc6:	22 0f       	add	r18, r18
+    1dc8:	33 1f       	adc	r19, r19
+    1dca:	24 2b       	or	r18, r20
+    1dcc:	fc 01       	movw	r30, r24
+    1dce:	20 83       	st	Z, r18
+	PORTD |= (0b00100000 & n)>>1;
+    1dd0:	8b e2       	ldi	r24, 0x2B	; 43
+    1dd2:	90 e0       	ldi	r25, 0x00	; 0
+    1dd4:	2b e2       	ldi	r18, 0x2B	; 43
+    1dd6:	30 e0       	ldi	r19, 0x00	; 0
+    1dd8:	f9 01       	movw	r30, r18
+    1dda:	20 81       	ld	r18, Z
+    1ddc:	42 2f       	mov	r20, r18
+    1dde:	29 81       	ldd	r18, Y+1	; 0x01
+    1de0:	3a 81       	ldd	r19, Y+2	; 0x02
+    1de2:	20 72       	andi	r18, 0x20	; 32
+    1de4:	33 27       	eor	r19, r19
+    1de6:	35 95       	asr	r19
+    1de8:	27 95       	ror	r18
+    1dea:	24 2b       	or	r18, r20
+    1dec:	fc 01       	movw	r30, r24
+    1dee:	20 83       	st	Z, r18
+	PORTC = (0b01000000 & n)>>2;
+    1df0:	88 e2       	ldi	r24, 0x28	; 40
+    1df2:	90 e0       	ldi	r25, 0x00	; 0
+    1df4:	29 81       	ldd	r18, Y+1	; 0x01
+    1df6:	3a 81       	ldd	r19, Y+2	; 0x02
+    1df8:	20 74       	andi	r18, 0x40	; 64
+    1dfa:	33 27       	eor	r19, r19
+    1dfc:	35 95       	asr	r19
+    1dfe:	27 95       	ror	r18
+    1e00:	35 95       	asr	r19
+    1e02:	27 95       	ror	r18
+    1e04:	fc 01       	movw	r30, r24
+    1e06:	20 83       	st	Z, r18
+	PORTC |= (0b10000000 & n)>>4;
+    1e08:	88 e2       	ldi	r24, 0x28	; 40
+    1e0a:	90 e0       	ldi	r25, 0x00	; 0
+    1e0c:	28 e2       	ldi	r18, 0x28	; 40
+    1e0e:	30 e0       	ldi	r19, 0x00	; 0
+    1e10:	f9 01       	movw	r30, r18
+    1e12:	20 81       	ld	r18, Z
+    1e14:	42 2f       	mov	r20, r18
+    1e16:	29 81       	ldd	r18, Y+1	; 0x01
+    1e18:	3a 81       	ldd	r19, Y+2	; 0x02
+    1e1a:	20 78       	andi	r18, 0x80	; 128
+    1e1c:	33 27       	eor	r19, r19
+    1e1e:	35 95       	asr	r19
+    1e20:	27 95       	ror	r18
+    1e22:	35 95       	asr	r19
+    1e24:	27 95       	ror	r18
+    1e26:	35 95       	asr	r19
+    1e28:	27 95       	ror	r18
+    1e2a:	35 95       	asr	r19
+    1e2c:	27 95       	ror	r18
+    1e2e:	24 2b       	or	r18, r20
+    1e30:	fc 01       	movw	r30, r24
+    1e32:	20 83       	st	Z, r18
+	vTaskDelay(600);
+    1e34:	88 e5       	ldi	r24, 0x58	; 88
+    1e36:	92 e0       	ldi	r25, 0x02	; 2
+    1e38:	0e 94 e7 09 	call	0x13ce	; 0x13ce <vTaskDelay>
+}
+    1e3c:	00 00       	nop
+    1e3e:	0f 90       	pop	r0
+    1e40:	0f 90       	pop	r0
+    1e42:	df 91       	pop	r29
+    1e44:	cf 91       	pop	r28
+    1e46:	08 95       	ret
+
+00001e48 <incrementarContador>:
+
+void incrementarContador(void* parameter)
+{
+    1e48:	cf 93       	push	r28
+    1e4a:	df 93       	push	r29
+    1e4c:	00 d0       	rcall	.+0      	; 0x1e4e <incrementarContador+0x6>
+    1e4e:	cd b7       	in	r28, 0x3d	; 61
+    1e50:	de b7       	in	r29, 0x3e	; 62
+    1e52:	9a 83       	std	Y+2, r25	; 0x02
+    1e54:	89 83       	std	Y+1, r24	; 0x01
+	while(mi_semaforo == NULL); // Wait for semaphore to be ready
+    1e56:	00 00       	nop
+    1e58:	80 91 4a 07 	lds	r24, 0x074A	; 0x80074a <mi_semaforo>
+    1e5c:	90 91 4b 07 	lds	r25, 0x074B	; 0x80074b <mi_semaforo+0x1>
+    1e60:	89 2b       	or	r24, r25
+    1e62:	d1 f3       	breq	.-12     	; 0x1e58 <incrementarContador+0x10>
+	for (;;)
+	{
+		// See if we can obtain the semaphore. If the semaphore is not
+		// available wait 10 ticks to see if it becomes free.
+		if(xSemaphoreTake(mi_semaforo, ( TickType_t ) 10 ) == pdTRUE )
+    1e64:	80 91 4a 07 	lds	r24, 0x074A	; 0x80074a <mi_semaforo>
+    1e68:	90 91 4b 07 	lds	r25, 0x074B	; 0x80074b <mi_semaforo+0x1>
+    1e6c:	20 e0       	ldi	r18, 0x00	; 0
+    1e6e:	4a e0       	ldi	r20, 0x0A	; 10
+    1e70:	50 e0       	ldi	r21, 0x00	; 0
+    1e72:	60 e0       	ldi	r22, 0x00	; 0
+    1e74:	70 e0       	ldi	r23, 0x00	; 0
+    1e76:	0e 94 84 06 	call	0xd08	; 0xd08 <xQueueGenericReceive>
+    1e7a:	81 30       	cpi	r24, 0x01	; 1
+    1e7c:	99 f7       	brne	.-26     	; 0x1e64 <incrementarContador+0x1c>
+		{
+			// WE GOT THE SEMAPHORE
+			contador++;
+    1e7e:	80 91 49 07 	lds	r24, 0x0749	; 0x800749 <contador>
+    1e82:	8f 5f       	subi	r24, 0xFF	; 255
+    1e84:	80 93 49 07 	sts	0x0749, r24	; 0x800749 <contador>
+			digitalWrite(contador);
+    1e88:	80 91 49 07 	lds	r24, 0x0749	; 0x800749 <contador>
+    1e8c:	88 2f       	mov	r24, r24
+    1e8e:	90 e0       	ldi	r25, 0x00	; 0
+    1e90:	0e 94 a3 0e 	call	0x1d46	; 0x1d46 <digitalWrite>
+		}
+		else
+		{
+			// WE COULD NOT GET THE SEMAPHORE, WAIT AGAIN
+		}
+	}
+    1e94:	e7 cf       	rjmp	.-50     	; 0x1e64 <incrementarContador+0x1c>
+
+00001e96 <main>:
+}
+
+// MAIN PROGRAM
+int main(void)
+{
+    1e96:	ef 92       	push	r14
+    1e98:	ff 92       	push	r15
+    1e9a:	0f 93       	push	r16
+    1e9c:	cf 93       	push	r28
+    1e9e:	df 93       	push	r29
+    1ea0:	cd b7       	in	r28, 0x3d	; 61
+    1ea2:	de b7       	in	r29, 0x3e	; 62
+	cli();
+    1ea4:	f8 94       	cli
+	
+	// CONFIGURE IRQ
+	DDRB |= (1<<PB0)+(1<<PB1)+(1<<PB2);
+    1ea6:	84 e2       	ldi	r24, 0x24	; 36
+    1ea8:	90 e0       	ldi	r25, 0x00	; 0
+    1eaa:	24 e2       	ldi	r18, 0x24	; 36
+    1eac:	30 e0       	ldi	r19, 0x00	; 0
+    1eae:	f9 01       	movw	r30, r18
+    1eb0:	20 81       	ld	r18, Z
+    1eb2:	27 60       	ori	r18, 0x07	; 7
+    1eb4:	fc 01       	movw	r30, r24
+    1eb6:	20 83       	st	Z, r18
+	DDRC |= (1<<PC3)+(1<<PC4);
+    1eb8:	87 e2       	ldi	r24, 0x27	; 39
+    1eba:	90 e0       	ldi	r25, 0x00	; 0
+    1ebc:	27 e2       	ldi	r18, 0x27	; 39
+    1ebe:	30 e0       	ldi	r19, 0x00	; 0
+    1ec0:	f9 01       	movw	r30, r18
+    1ec2:	20 81       	ld	r18, Z
+    1ec4:	28 61       	ori	r18, 0x18	; 24
+    1ec6:	fc 01       	movw	r30, r24
+    1ec8:	20 83       	st	Z, r18
+	DDRD |= (1 <<PD4)+(1<<PD5)+(1<<PD7);
+    1eca:	8a e2       	ldi	r24, 0x2A	; 42
+    1ecc:	90 e0       	ldi	r25, 0x00	; 0
+    1ece:	2a e2       	ldi	r18, 0x2A	; 42
+    1ed0:	30 e0       	ldi	r19, 0x00	; 0
+    1ed2:	f9 01       	movw	r30, r18
+    1ed4:	20 81       	ld	r18, Z
+    1ed6:	20 6b       	ori	r18, 0xB0	; 176
+    1ed8:	fc 01       	movw	r30, r24
+    1eda:	20 83       	st	Z, r18
+	PCICR = (1<<PCIE2);
+    1edc:	88 e6       	ldi	r24, 0x68	; 104
+    1ede:	90 e0       	ldi	r25, 0x00	; 0
+    1ee0:	24 e0       	ldi	r18, 0x04	; 4
+    1ee2:	fc 01       	movw	r30, r24
+    1ee4:	20 83       	st	Z, r18
+	PCMSK2=(1<<PCINT18);
+    1ee6:	8d e6       	ldi	r24, 0x6D	; 109
+    1ee8:	90 e0       	ldi	r25, 0x00	; 0
+    1eea:	24 e0       	ldi	r18, 0x04	; 4
+    1eec:	fc 01       	movw	r30, r24
+    1eee:	20 83       	st	Z, r18
+	sei();
+    1ef0:	78 94       	sei
+	// CREATE BLINKER TASK AND ITS SEMPAHORE
+	mi_semaforo = xSemaphoreCreateBinary();
+    1ef2:	43 e0       	ldi	r20, 0x03	; 3
+    1ef4:	60 e0       	ldi	r22, 0x00	; 0
+    1ef6:	81 e0       	ldi	r24, 0x01	; 1
+    1ef8:	0e 94 9e 05 	call	0xb3c	; 0xb3c <xQueueGenericCreate>
+    1efc:	90 93 4b 07 	sts	0x074B, r25	; 0x80074b <mi_semaforo+0x1>
+    1f00:	80 93 4a 07 	sts	0x074A, r24	; 0x80074a <mi_semaforo>
+	xTaskCreate(incrementarContador, "mitask", configMINIMAL_STACK_SIZE, NULL,tskIDLE_PRIORITY+1, NULL);
+    1f04:	e1 2c       	mov	r14, r1
+    1f06:	f1 2c       	mov	r15, r1
+    1f08:	01 e0       	ldi	r16, 0x01	; 1
+    1f0a:	20 e0       	ldi	r18, 0x00	; 0
+    1f0c:	30 e0       	ldi	r19, 0x00	; 0
+    1f0e:	45 e5       	ldi	r20, 0x55	; 85
+    1f10:	50 e0       	ldi	r21, 0x00	; 0
+    1f12:	65 e0       	ldi	r22, 0x05	; 5
+    1f14:	71 e0       	ldi	r23, 0x01	; 1
+    1f16:	84 e2       	ldi	r24, 0x24	; 36
+    1f18:	9f e0       	ldi	r25, 0x0F	; 15
+    1f1a:	0e 94 25 08 	call	0x104a	; 0x104a <xTaskCreate>
+	// START SCHELUDER
+	vTaskStartScheduler();
+    1f1e:	0e 94 0a 0a 	call	0x1414	; 0x1414 <vTaskStartScheduler>
+	return 0;
+    1f22:	80 e0       	ldi	r24, 0x00	; 0
+    1f24:	90 e0       	ldi	r25, 0x00	; 0
+}
+    1f26:	df 91       	pop	r29
+    1f28:	cf 91       	pop	r28
+    1f2a:	0f 91       	pop	r16
+    1f2c:	ff 90       	pop	r15
+    1f2e:	ef 90       	pop	r14
+    1f30:	08 95       	ret
+
+00001f32 <vApplicationIdleHook>:
+
+// IDLE TASK
+void vApplicationIdleHook(void)
+{
+    1f32:	cf 93       	push	r28
+    1f34:	df 93       	push	r29
+    1f36:	cd b7       	in	r28, 0x3d	; 61
+    1f38:	de b7       	in	r29, 0x3e	; 62
+	// THIS RUNS WHILE NO OTHER TASK RUNS
+}
+    1f3a:	00 00       	nop
+    1f3c:	df 91       	pop	r29
+    1f3e:	cf 91       	pop	r28
+    1f40:	08 95       	ret
+
+00001f42 <__vector_5>:
+//{
+//	BaseType_t xHigherPriorityTaskWoken = pdFALSE;
+//	xSemaphoreGiveFromISR(mi_semaforo, &xHigherPriorityTaskWoken);
+//}
+
+ISR(PCINT2_vect){
+    1f42:	1f 92       	push	r1
+    1f44:	0f 92       	push	r0
+    1f46:	00 90 5f 00 	lds	r0, 0x005F	; 0x80005f <__TEXT_REGION_LENGTH__+0x7e005f>
+    1f4a:	0f 92       	push	r0
+    1f4c:	11 24       	eor	r1, r1
+    1f4e:	2f 93       	push	r18
+    1f50:	3f 93       	push	r19
+    1f52:	4f 93       	push	r20
+    1f54:	5f 93       	push	r21
+    1f56:	6f 93       	push	r22
+    1f58:	7f 93       	push	r23
+    1f5a:	8f 93       	push	r24
+    1f5c:	9f 93       	push	r25
+    1f5e:	af 93       	push	r26
+    1f60:	bf 93       	push	r27
+    1f62:	ef 93       	push	r30
+    1f64:	ff 93       	push	r31
+    1f66:	cf 93       	push	r28
+    1f68:	df 93       	push	r29
+    1f6a:	1f 92       	push	r1
+    1f6c:	cd b7       	in	r28, 0x3d	; 61
+    1f6e:	de b7       	in	r29, 0x3e	; 62
+	if((PIND & (1<<PIND2))>>2){
+    1f70:	89 e2       	ldi	r24, 0x29	; 41
+    1f72:	90 e0       	ldi	r25, 0x00	; 0
+    1f74:	fc 01       	movw	r30, r24
+    1f76:	80 81       	ld	r24, Z
+    1f78:	88 2f       	mov	r24, r24
+    1f7a:	90 e0       	ldi	r25, 0x00	; 0
+    1f7c:	84 70       	andi	r24, 0x04	; 4
+    1f7e:	99 27       	eor	r25, r25
+    1f80:	95 95       	asr	r25
+    1f82:	87 95       	ror	r24
+    1f84:	95 95       	asr	r25
+    1f86:	87 95       	ror	r24
+    1f88:	89 2b       	or	r24, r25
+    1f8a:	59 f0       	breq	.+22     	; 0x1fa2 <__vector_5+0x60>
+		//lo que haga el PD2(Boton C)
+		BaseType_t xHigherPriorityTaskWoken = pdFALSE;
+    1f8c:	19 82       	std	Y+1, r1	; 0x01
+		xSemaphoreGiveFromISR(mi_semaforo, &xHigherPriorityTaskWoken);
+    1f8e:	80 91 4a 07 	lds	r24, 0x074A	; 0x80074a <mi_semaforo>
+    1f92:	90 91 4b 07 	lds	r25, 0x074B	; 0x80074b <mi_semaforo+0x1>
+    1f96:	9e 01       	movw	r18, r28
+    1f98:	2f 5f       	subi	r18, 0xFF	; 255
+    1f9a:	3f 4f       	sbci	r19, 0xFF	; 255
+    1f9c:	b9 01       	movw	r22, r18
+    1f9e:	0e 94 2a 06 	call	0xc54	; 0xc54 <xQueueGiveFromISR>
+	}
+    1fa2:	00 00       	nop
+    1fa4:	0f 90       	pop	r0
+    1fa6:	df 91       	pop	r29
+    1fa8:	cf 91       	pop	r28
+    1faa:	ff 91       	pop	r31
+    1fac:	ef 91       	pop	r30
+    1fae:	bf 91       	pop	r27
+    1fb0:	af 91       	pop	r26
+    1fb2:	9f 91       	pop	r25
+    1fb4:	8f 91       	pop	r24
+    1fb6:	7f 91       	pop	r23
+    1fb8:	6f 91       	pop	r22
+    1fba:	5f 91       	pop	r21
+    1fbc:	4f 91       	pop	r20
+    1fbe:	3f 91       	pop	r19
+    1fc0:	2f 91       	pop	r18
+    1fc2:	0f 90       	pop	r0
+    1fc4:	00 92 5f 00 	sts	0x005F, r0	; 0x80005f <__TEXT_REGION_LENGTH__+0x7e005f>
+    1fc8:	0f 90       	pop	r0
+    1fca:	1f 90       	pop	r1
+    1fcc:	18 95       	reti
+
+00001fce <memcpy>:
+    1fce:	fb 01       	movw	r30, r22
+    1fd0:	dc 01       	movw	r26, r24
+    1fd2:	02 c0       	rjmp	.+4      	; 0x1fd8 <memcpy+0xa>
+    1fd4:	01 90       	ld	r0, Z+
+    1fd6:	0d 92       	st	X+, r0
+    1fd8:	41 50       	subi	r20, 0x01	; 1
+    1fda:	50 40       	sbci	r21, 0x00	; 0
+    1fdc:	d8 f7       	brcc	.-10     	; 0x1fd4 <memcpy+0x6>
+    1fde:	08 95       	ret
+
+00001fe0 <_exit>:
+    1fe0:	f8 94       	cli
+
+00001fe2 <__stop_program>:
+    1fe2:	ff cf       	rjmp	.-2      	; 0x1fe2 <__stop_program>

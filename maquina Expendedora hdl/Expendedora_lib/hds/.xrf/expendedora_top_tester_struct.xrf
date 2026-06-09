@@ -1,0 +1,63 @@
+DESIGN @expendedora_@top_tester
+VIEW interface
+NO_GRAPHIC 0
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 50,0 8 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 721,0 18 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 726,0 19 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 716,0 20 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 731,0 21 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 736,0 22 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 741,0 23 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 1,0 26 0 
+DESIGN @expendedora_@top_tester
+VIEW interface
+GRAPHIC 1,0 27 0 
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 30
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+GRAPHIC 137,0 39 0 
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 42
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+GRAPHIC 0,0 44 2 
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 49
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 50
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 51
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+GRAPHIC 205,0 54 0 
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 93
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 94
+DESIGN @expendedora_@top_tester
+VIEW struct.bd
+NO_GRAPHIC 97

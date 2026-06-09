@@ -1,0 +1,8507 @@
+DocumentHdrVersion "1.1"
+Header (DocumentHdr
+version 2
+dmPackageRefs [
+(DmPackageRef
+library "ieee"
+unitName "std_logic_1164"
+)
+(DmPackageRef
+library "ieee"
+unitName "std_logic_arith"
+)
+]
+embeddedInstances [
+(EmbeddedInstance
+name "eb1"
+number "1"
+view 1
+machine (Machine
+name "csm1"
+children [
+(Machine
+name "csm1"
+children [
+]
+stateSignalName "csm1_current_state"
+)
+]
+)
+)
+]
+libraryRefs [
+"ieee"
+]
+)
+version "30.1"
+appVersion "2012.1 (Build 6)"
+model (BlockDiag
+VExpander (VariableExpander
+vvMap [
+(vvPair
+variable "HDLDir"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hdl"
+)
+(vvPair
+variable "HDSDir"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds"
+)
+(vvPair
+variable "SideDataDesignDir"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\@expendedora_@top\\struct.bd.info"
+)
+(vvPair
+variable "SideDataUserDir"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\@expendedora_@top\\struct.bd.user"
+)
+(vvPair
+variable "SourceDir"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds"
+)
+(vvPair
+variable "appl"
+value "HDL Designer"
+)
+(vvPair
+variable "arch_name"
+value "struct"
+)
+(vvPair
+variable "config"
+value "%(unit)_%(view)_config"
+)
+(vvPair
+variable "d"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\@expendedora_@top"
+)
+(vvPair
+variable "d_logical"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\Expendedora_Top"
+)
+(vvPair
+variable "date"
+value "18/10/2018"
+)
+(vvPair
+variable "day"
+value "jue"
+)
+(vvPair
+variable "day_long"
+value "jueves"
+)
+(vvPair
+variable "dd"
+value "18"
+)
+(vvPair
+variable "entity_name"
+value "Expendedora_Top"
+)
+(vvPair
+variable "ext"
+value "<TBD>"
+)
+(vvPair
+variable "f"
+value "struct.bd"
+)
+(vvPair
+variable "f_logical"
+value "struct.bd"
+)
+(vvPair
+variable "f_noext"
+value "struct"
+)
+(vvPair
+variable "group"
+value "UNKNOWN"
+)
+(vvPair
+variable "host"
+value "PUESTO5"
+)
+(vvPair
+variable "language"
+value "VHDL"
+)
+(vvPair
+variable "library"
+value "Expendedora_lib"
+)
+(vvPair
+variable "library_downstream_ModelSimCompiler"
+value "$HDS_PROJECT_DIR\\Expendedora_lib\\work"
+)
+(vvPair
+variable "mm"
+value "10"
+)
+(vvPair
+variable "module_name"
+value "Expendedora_Top"
+)
+(vvPair
+variable "month"
+value "oct"
+)
+(vvPair
+variable "month_long"
+value "octubre"
+)
+(vvPair
+variable "p"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\@expendedora_@top\\struct.bd"
+)
+(vvPair
+variable "p_logical"
+value "C:\\Sistemas Empotrados\\Expendedora\\Expendedora_lib\\hds\\Expendedora_Top\\struct.bd"
+)
+(vvPair
+variable "package_name"
+value "<Undefined Variable>"
+)
+(vvPair
+variable "project_name"
+value "Expendedora"
+)
+(vvPair
+variable "series"
+value "HDL Designer Series"
+)
+(vvPair
+variable "task_DesignCompilerPath"
+value "<TBD>"
+)
+(vvPair
+variable "task_LeonardoPath"
+value "<TBD>"
+)
+(vvPair
+variable "task_ModelSimPath"
+value "C:\\MentorGraphics\\modeltech64_10.1c\\win64"
+)
+(vvPair
+variable "task_NC-SimPath"
+value "<TBD>"
+)
+(vvPair
+variable "task_PrecisionRTLPath"
+value "<TBD>"
+)
+(vvPair
+variable "task_QuestaSimPath"
+value "<TBD>"
+)
+(vvPair
+variable "task_VCSPath"
+value "<TBD>"
+)
+(vvPair
+variable "this_ext"
+value "bd"
+)
+(vvPair
+variable "this_file"
+value "struct"
+)
+(vvPair
+variable "this_file_logical"
+value "struct"
+)
+(vvPair
+variable "time"
+value "09:50:08"
+)
+(vvPair
+variable "unit"
+value "Expendedora_Top"
+)
+(vvPair
+variable "user"
+value "puesto3"
+)
+(vvPair
+variable "version"
+value "2012.1 (Build 6)"
+)
+(vvPair
+variable "view"
+value "struct"
+)
+(vvPair
+variable "year"
+value "2018"
+)
+(vvPair
+variable "yy"
+value "18"
+)
+]
+)
+LanguageMgr "VhdlLangMgr"
+uid 52,0
+optionalChildren [
+*1 (Grouping
+uid 9,0
+optionalChildren [
+*2 (CommentText
+uid 11,0
+shape (Rectangle
+uid 12,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "36000,48000,53000,49000"
+)
+oxt "18000,70000,35000,71000"
+text (MLText
+uid 13,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "36200,48000,45900,49000"
+st "
+by %user on %dd %month %year
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*3 (CommentText
+uid 14,0
+shape (Rectangle
+uid 15,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "53000,44000,57000,45000"
+)
+oxt "35000,66000,39000,67000"
+text (MLText
+uid 16,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "53200,44000,56200,45000"
+st "
+Project:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*4 (CommentText
+uid 17,0
+shape (Rectangle
+uid 18,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "36000,46000,53000,47000"
+)
+oxt "18000,68000,35000,69000"
+text (MLText
+uid 19,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "36200,46000,46200,47000"
+st "
+<enter diagram title here>
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*5 (CommentText
+uid 20,0
+shape (Rectangle
+uid 21,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "32000,46000,36000,47000"
+)
+oxt "14000,68000,18000,69000"
+text (MLText
+uid 22,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "32200,46000,34300,47000"
+st "
+Title:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*6 (CommentText
+uid 23,0
+shape (Rectangle
+uid 24,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "53000,45000,73000,49000"
+)
+oxt "35000,67000,55000,71000"
+text (MLText
+uid 25,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "53200,45200,62400,46200"
+st "
+<enter comments here>
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 4000
+visibleWidth 20000
+)
+ignorePrefs 1
+titleBlock 1
+)
+*7 (CommentText
+uid 26,0
+shape (Rectangle
+uid 27,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "57000,44000,73000,45000"
+)
+oxt "39000,66000,55000,67000"
+text (MLText
+uid 28,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "57200,44000,62300,45000"
+st "
+%project_name
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 16000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*8 (CommentText
+uid 29,0
+shape (Rectangle
+uid 30,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "32000,44000,53000,46000"
+)
+oxt "14000,66000,35000,68000"
+text (MLText
+uid 31,0
+va (VaSet
+fg "32768,0,0"
+)
+xt "39150,44500,45850,45500"
+st "
+<company name>
+"
+ju 0
+tm "CommentText"
+wrapOption 3
+visibleHeight 2000
+visibleWidth 21000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*9 (CommentText
+uid 32,0
+shape (Rectangle
+uid 33,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "32000,47000,36000,48000"
+)
+oxt "14000,69000,18000,70000"
+text (MLText
+uid 34,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "32200,47000,34300,48000"
+st "
+Path:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*10 (CommentText
+uid 35,0
+shape (Rectangle
+uid 36,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "32000,48000,36000,49000"
+)
+oxt "14000,70000,18000,71000"
+text (MLText
+uid 37,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "32200,48000,34900,49000"
+st "
+Edited:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*11 (CommentText
+uid 38,0
+shape (Rectangle
+uid 39,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "36000,47000,53000,48000"
+)
+oxt "18000,69000,35000,70000"
+text (MLText
+uid 40,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "36200,47000,51200,48000"
+st "
+%library/%unit/%view
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+]
+shape (GroupingShape
+uid 10,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineStyle 2
+lineWidth 2
+)
+xt "32000,44000,73000,49000"
+)
+oxt "14000,66000,55000,71000"
+)
+*12 (HdlText
+uid 109,0
+optionalChildren [
+*13 (SmEmbeddedModel
+version "25.1"
+model (StateMachine
+uid 210,0
+optionalChildren [
+*14 (ConcurrentSM
+uid 291,0
+topDiagram (StateDiagram
+LanguageMgr "None"
+uid 292,0
+optionalChildren [
+*15 (State
+uid 334,0
+shape (Circle
+uid 335,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "37094,21082,43094,27082"
+radius 3000
+)
+name (Text
+uid 336,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "39194,23482,40994,24682"
+st "s1"
+ju 0
+blo "40094,24482"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 337,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 338,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "40194,24382,43794,25582"
+st "wait 2"
+blo "40194,25382"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 339,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "40094,25082,40094,25082"
+blo "40094,25082"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 342,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 343,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "41994,26182,46194,28382"
+)
+autoResize 1
+tline (Line
+uid 344,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "42094,26082,46094,26082"
+pts [
+"42094,26082"
+"46094,26082"
+]
+)
+bline (Line
+uid 345,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "42094,26182,46094,26182"
+pts [
+"42094,26182"
+"46094,26182"
+]
+)
+ttri (Triangle
+uid 346,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "41644,25707,41994,26057"
+)
+btri (Triangle
+uid 347,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "41644,23907,41994,24257"
+)
+entryActions (MLText
+uid 348,0
+va (VaSet
+)
+xt "42094,25882,42094,25882"
+tm "Actions"
+)
+inActions (MLText
+uid 349,0
+va (VaSet
+)
+xt "42094,26282,46094,28282"
+st "ep <= '0';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 350,0
+va (VaSet
+)
+xt "40094,24082,40094,24082"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 340,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 341,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "38494,25082,43494,26082"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*16 (SmClockPoint
+uid 351,0
+shape (CompositeShape
+uid 352,0
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+optionalChildren [
+(Pentagon
+uid 353,0
+sl 0
+ro 270
+xt "3250,10500,5500,11500"
+)
+(OrthoPolyLine
+uid 354,0
+sl 0
+ro 270
+va (VaSet
+vasetType 3
+)
+xt "4150,10700,4749,11300"
+pts [
+"4150,11300"
+"4449,11300"
+"4449,10700"
+"4749,10700"
+]
+)
+(Arc2D
+pts [
+"3759,11153"
+"3504,10847"
+"3759,10847"
+]
+uid 355,0
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+transparent 1
+)
+xt "3431,10800,3759,11199"
+)
+]
+)
+name (TextAssociate
+uid 356,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 357,0
+va (VaSet
+font "arial,8,0"
+)
+xt "1450,10500,2750,11500"
+st "clk"
+ju 2
+blo "2750,11300"
+tm "SmControlSignalNameMgr"
+)
+)
+cond (SmControlCondition
+uid 358,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 359,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,32768,49152"
+)
+xt "5500,10400,15300,11600"
+)
+autoResize 1
+cond (MLText
+uid 360,0
+va (VaSet
+font "arial,8,0"
+)
+xt "5600,10500,15200,11500"
+st "clk'EVENT AND clk = '1'"
+tm "SmControlConditionMgr"
+)
+)
+)
+*17 (SmRecoveryStatePoint
+uid 384,0
+shape (CompositeShape
+uid 385,0
+va (VaSet
+vasetType 1
+fg "65535,0,0"
+)
+optionalChildren [
+(Circle
+uid 386,0
+sl 0
+xt "2238,13548,4038,15348"
+radius 900
+)
+(Line
+uid 387,0
+sl 0
+va (VaSet
+vasetType 3
+lineColor "65535,65535,0"
+lineWidth 1
+)
+xt "2712,14022,3564,14874"
+pts [
+"2712,14874"
+"3564,14022"
+]
+)
+(Line
+uid 388,0
+sl 0
+va (VaSet
+vasetType 3
+lineColor "65535,65535,0"
+lineWidth 1
+)
+xt "2712,14022,3564,14874"
+pts [
+"3564,14874"
+"2712,14022"
+]
+)
+]
+)
+)
+*18 (Link
+uid 389,0
+shape (CompositeShape
+uid 390,0
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+bg "0,0,0"
+)
+optionalChildren [
+(Pentagon
+uid 391,0
+sl 0
+ro 270
+xt "15988,13948,18238,14948"
+)
+(Line
+uid 392,0
+sl 0
+ro 270
+xt "15488,14448,15988,14448"
+pts [
+"15488,14448"
+"15988,14448"
+]
+)
+]
+)
+name (TextAssociate
+uid 393,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 394,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "18738,13948,19938,14948"
+st "s1"
+blo "18738,14748"
+tm "LinkName"
+)
+)
+)
+*19 (Grouping
+uid 415,0
+optionalChildren [
+*20 (CommentText
+uid 417,0
+shape (Rectangle
+uid 418,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "55080,64900,72080,65900"
+)
+oxt "18000,70000,35000,71000"
+text (MLText
+uid 419,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "55280,64900,64980,65900"
+st "
+by %user on %dd %month %year
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*21 (CommentText
+uid 420,0
+shape (Rectangle
+uid 421,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "72080,60900,76080,61900"
+)
+oxt "35000,66000,39000,67000"
+text (MLText
+uid 422,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "72280,60900,75280,61900"
+st "
+Project:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*22 (CommentText
+uid 423,0
+shape (Rectangle
+uid 424,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "55080,62900,72080,63900"
+)
+oxt "18000,68000,35000,69000"
+text (MLText
+uid 425,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "55280,62900,65280,63900"
+st "
+<enter diagram title here>
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*23 (CommentText
+uid 426,0
+shape (Rectangle
+uid 427,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "51080,62900,55080,63900"
+)
+oxt "14000,68000,18000,69000"
+text (MLText
+uid 428,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "51280,62900,53380,63900"
+st "
+Title:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*24 (CommentText
+uid 429,0
+shape (Rectangle
+uid 430,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "72080,61900,92080,65900"
+)
+oxt "35000,67000,55000,71000"
+text (MLText
+uid 431,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "72280,62100,81480,63100"
+st "
+<enter comments here>
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 4000
+visibleWidth 20000
+)
+ignorePrefs 1
+titleBlock 1
+)
+*25 (CommentText
+uid 432,0
+shape (Rectangle
+uid 433,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "76080,60900,92080,61900"
+)
+oxt "39000,66000,55000,67000"
+text (MLText
+uid 434,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "76280,60900,81380,61900"
+st "
+%project_name
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 16000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*26 (CommentText
+uid 435,0
+shape (Rectangle
+uid 436,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "51080,60900,72080,62900"
+)
+oxt "14000,66000,35000,68000"
+text (MLText
+uid 437,0
+va (VaSet
+fg "32768,0,0"
+)
+xt "58230,61400,64930,62400"
+st "
+<company name>
+"
+ju 0
+tm "CommentText"
+wrapOption 3
+visibleHeight 2000
+visibleWidth 21000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*27 (CommentText
+uid 438,0
+shape (Rectangle
+uid 439,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "51080,63900,55080,64900"
+)
+oxt "14000,69000,18000,70000"
+text (MLText
+uid 440,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "51280,63900,53380,64900"
+st "
+Path:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*28 (CommentText
+uid 441,0
+shape (Rectangle
+uid 442,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "51080,64900,55080,65900"
+)
+oxt "14000,70000,18000,71000"
+text (MLText
+uid 443,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "51280,64900,53980,65900"
+st "
+Edited:
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 4000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+*29 (CommentText
+uid 444,0
+shape (Rectangle
+uid 445,0
+sl 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+)
+xt "55080,63900,72080,64900"
+)
+oxt "18000,69000,35000,70000"
+text (MLText
+uid 446,0
+va (VaSet
+fg "0,0,32768"
+bg "0,0,32768"
+)
+xt "55280,63900,70280,64900"
+st "
+%library/%unit/%view
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 1000
+visibleWidth 17000
+)
+position 1
+ignorePrefs 1
+titleBlock 1
+)
+]
+shape (GroupingShape
+uid 416,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineStyle 2
+lineWidth 2
+)
+xt "51080,60900,92080,65900"
+)
+oxt "14000,66000,55000,71000"
+)
+*30 (State
+uid 460,0
+shape (Circle
+uid 461,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "52930,9082,58930,15082"
+radius 3000
+)
+name (Text
+uid 462,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "55030,11482,56830,12682"
+st "s0"
+ju 0
+blo "55930,12482"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 463,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 464,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "56030,12382,59630,13582"
+st "wait 2"
+blo "56030,13382"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 465,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "55930,13082,55930,13082"
+blo "55930,13082"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 468,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 469,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "57830,14182,62030,16382"
+)
+autoResize 1
+tline (Line
+uid 470,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "57930,14082,61930,14082"
+pts [
+"57930,14082"
+"61930,14082"
+]
+)
+bline (Line
+uid 471,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "57930,14182,61930,14182"
+pts [
+"57930,14182"
+"61930,14182"
+]
+)
+ttri (Triangle
+uid 472,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "57480,13707,57830,14057"
+)
+btri (Triangle
+uid 473,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "57480,11907,57830,12257"
+)
+entryActions (MLText
+uid 474,0
+va (VaSet
+)
+xt "57930,13882,57930,13882"
+tm "Actions"
+)
+inActions (MLText
+uid 475,0
+va (VaSet
+)
+xt "57930,14282,61930,16282"
+st "ep <= '0';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 476,0
+va (VaSet
+)
+xt "55930,12082,55930,12082"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 466,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 467,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "54330,13082,59330,14082"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*31 (State
+uid 477,0
+shape (Circle
+uid 478,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "69688,20998,75688,26998"
+radius 3000
+)
+name (Text
+uid 479,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "71788,23398,73588,24598"
+st "s2"
+ju 0
+blo "72688,24398"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 480,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 481,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "72788,24298,76388,25498"
+st "wait 2"
+blo "72788,25298"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 482,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "72688,24998,72688,24998"
+blo "72688,24998"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 485,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 486,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "74588,26098,78788,28298"
+)
+autoResize 1
+tline (Line
+uid 487,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74688,25998,78688,25998"
+pts [
+"74688,25998"
+"78688,25998"
+]
+)
+bline (Line
+uid 488,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74688,26098,78688,26098"
+pts [
+"74688,26098"
+"78688,26098"
+]
+)
+ttri (Triangle
+uid 489,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74238,25623,74588,25973"
+)
+btri (Triangle
+uid 490,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74238,23823,74588,24173"
+)
+entryActions (MLText
+uid 491,0
+va (VaSet
+)
+xt "74688,25798,74688,25798"
+tm "Actions"
+)
+inActions (MLText
+uid 492,0
+va (VaSet
+)
+xt "74688,26198,78688,28198"
+st "ep <= '0';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 493,0
+va (VaSet
+)
+xt "72688,23998,72688,23998"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 483,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 484,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "71088,24998,76088,25998"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*32 (State
+uid 494,0
+shape (Circle
+uid 495,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "37180,34876,43180,40876"
+radius 3000
+)
+name (Text
+uid 496,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "39280,37276,41080,38476"
+st "s3"
+ju 0
+blo "40180,38276"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 497,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 498,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "40280,38176,43880,39376"
+st "wait 2"
+blo "40280,39176"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 499,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "40180,38876,40180,38876"
+blo "40180,38876"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 502,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 503,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "42080,39976,46280,42176"
+)
+autoResize 1
+tline (Line
+uid 504,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "42180,39876,46180,39876"
+pts [
+"42180,39876"
+"46180,39876"
+]
+)
+bline (Line
+uid 505,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "42180,39976,46180,39976"
+pts [
+"42180,39976"
+"46180,39976"
+]
+)
+ttri (Triangle
+uid 506,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "41730,39501,42080,39851"
+)
+btri (Triangle
+uid 507,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "41730,37701,42080,38051"
+)
+entryActions (MLText
+uid 508,0
+va (VaSet
+)
+xt "42180,39676,42180,39676"
+tm "Actions"
+)
+inActions (MLText
+uid 509,0
+va (VaSet
+)
+xt "42180,40076,46180,42076"
+st "ep <= '0';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 510,0
+va (VaSet
+)
+xt "40180,37876,40180,37876"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 500,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 501,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "38580,38876,43580,39876"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*33 (State
+uid 511,0
+shape (Circle
+uid 512,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "70120,35128,76120,41128"
+radius 3000
+)
+name (Text
+uid 513,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "72220,37528,74020,38728"
+st "s4"
+ju 0
+blo "73120,38528"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 514,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 515,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "73220,38428,76820,39628"
+st "wait 2"
+blo "73220,39428"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 516,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "73120,39128,73120,39128"
+blo "73120,39128"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 519,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 520,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "75020,40228,79220,42428"
+)
+autoResize 1
+tline (Line
+uid 521,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "75120,40128,79120,40128"
+pts [
+"75120,40128"
+"79120,40128"
+]
+)
+bline (Line
+uid 522,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "75120,40228,79120,40228"
+pts [
+"75120,40228"
+"79120,40228"
+]
+)
+ttri (Triangle
+uid 523,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74670,39753,75020,40103"
+)
+btri (Triangle
+uid 524,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "74670,37953,75020,38303"
+)
+entryActions (MLText
+uid 525,0
+va (VaSet
+)
+xt "75120,39928,75120,39928"
+tm "Actions"
+)
+inActions (MLText
+uid 526,0
+va (VaSet
+)
+xt "75120,40328,79120,42328"
+st "ep <= '0';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 527,0
+va (VaSet
+)
+xt "73120,38128,73120,38128"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 517,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 518,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "71520,39128,76520,40128"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*34 (State
+uid 528,0
+shape (Circle
+uid 529,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "61498,49006,67498,55006"
+radius 3000
+)
+name (Text
+uid 530,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "63598,51406,65398,52606"
+st "s5"
+ju 0
+blo "64498,52406"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 531,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 532,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "64598,52306,68198,53506"
+st "wait 2"
+blo "64598,53306"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 533,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "64498,53006,64498,53006"
+blo "64498,53006"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 536,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 537,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "66398,54106,70598,56306"
+)
+autoResize 1
+tline (Line
+uid 538,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "66498,54006,70498,54006"
+pts [
+"66498,54006"
+"70498,54006"
+]
+)
+bline (Line
+uid 539,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "66498,54106,70498,54106"
+pts [
+"66498,54106"
+"70498,54106"
+]
+)
+ttri (Triangle
+uid 540,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "66048,53631,66398,53981"
+)
+btri (Triangle
+uid 541,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "66048,51831,66398,52181"
+)
+entryActions (MLText
+uid 542,0
+va (VaSet
+)
+xt "66498,53806,66498,53806"
+tm "Actions"
+)
+inActions (MLText
+uid 543,0
+va (VaSet
+)
+xt "66498,54206,70498,56206"
+st "ep <= '1';
+d <= '0';"
+tm "Actions"
+)
+exitActions (MLText
+uid 544,0
+va (VaSet
+)
+xt "64498,52006,64498,52006"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 534,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 535,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "62898,53006,67898,54006"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*35 (State
+uid 545,0
+shape (Circle
+uid 546,0
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "44542,48754,50542,54754"
+radius 3000
+)
+name (Text
+uid 547,0
+va (VaSet
+font "Arial,10,1"
+)
+xt "46642,51154,48442,52354"
+st "s6"
+ju 0
+blo "47542,52154"
+tm "ONodeName"
+)
+wait (TextAssociate
+uid 548,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 549,0
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "47642,52054,51242,53254"
+st "wait 2"
+blo "47642,53054"
+tm "SmWaitText"
+)
+)
+encoding (Text
+uid 550,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "47542,52754,47542,52754"
+blo "47542,52754"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+uid 553,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 554,0
+va (VaSet
+vasetType 1
+transparent 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+fillStyle 1
+)
+xt "49442,53854,53642,56054"
+)
+autoResize 1
+tline (Line
+uid 555,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "49542,53754,53542,53754"
+pts [
+"49542,53754"
+"53542,53754"
+]
+)
+bline (Line
+uid 556,0
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "49542,53854,53542,53854"
+pts [
+"49542,53854"
+"53542,53854"
+]
+)
+ttri (Triangle
+uid 557,0
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "49092,53379,49442,53729"
+)
+btri (Triangle
+uid 558,0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "49092,51579,49442,51929"
+)
+entryActions (MLText
+uid 559,0
+va (VaSet
+)
+xt "49542,53554,49542,53554"
+tm "Actions"
+)
+inActions (MLText
+uid 560,0
+va (VaSet
+)
+xt "49542,53954,53542,55954"
+st "ep <= '1';
+d <= '1';"
+tm "Actions"
+)
+exitActions (MLText
+uid 561,0
+va (VaSet
+)
+xt "47542,51754,47542,51754"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+uid 551,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 552,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "45942,52754,50942,53754"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+*36 (SmResetPoint
+uid 1194,0
+shape (CompositeShape
+uid 1195,0
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+optionalChildren [
+(Pentagon
+uid 1196,0
+sl 0
+ro 270
+xt "2870,19080,5120,20080"
+)
+(OrthoPolyLine
+uid 1197,0
+sl 0
+ro 270
+va (VaSet
+vasetType 3
+)
+xt "3770,19280,4369,19880"
+pts [
+"4369,19280"
+"4069,19280"
+"4069,19880"
+"3770,19880"
+]
+)
+(Line
+uid 1198,0
+sl 0
+ro 270
+xt "3119,19405,3219,19455"
+pts [
+"3119,19455"
+"3219,19405"
+]
+)
+(Line
+uid 1199,0
+sl 0
+ro 270
+xt "3119,19405,3119,19755"
+pts [
+"3119,19755"
+"3119,19405"
+]
+)
+(Circle
+uid 1200,0
+layer 10
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,0"
+)
+xt "3919,19430,4219,19730"
+radius 150
+)
+]
+)
+cond (SmControlCondition
+uid 1206,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 1207,0
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+lineColor "0,32768,49152"
+)
+xt "2870,17480,6070,18680"
+)
+autoResize 1
+cond (MLText
+uid 1208,0
+va (VaSet
+isHidden 1
+font "arial,8,0"
+)
+xt "2970,17580,5970,18580"
+st "rst = '1'"
+tm "SmControlConditionMgr"
+)
+)
+prio (TransitionPriority
+uid 1203,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 1204,0
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "5120,18799,6682,20361"
+radius 781
+)
+pr (Text
+uid 1205,0
+va (VaSet
+isHidden 1
+)
+xt "5501,19080,6301,20080"
+st "1"
+ju 0
+blo "5901,19880"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+name (TextAssociate
+uid 1201,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 1202,0
+va (VaSet
+font "arial,8,0"
+)
+xt "1570,19080,2870,20080"
+st "rst"
+ju 2
+blo "2870,19880"
+tm "SmControlSignalNameMgr"
+)
+)
+actions (TextAssociate
+uid 1209,0
+ps "CenterOffsetStrategy"
+text (MLText
+uid 1210,0
+va (VaSet
+isHidden 1
+font "arial,8,0"
+)
+xt "10745,23705,16245,24705"
+st "< Automatic >"
+tm "Actions"
+)
+)
+level 1
+)
+*37 (Link
+uid 1211,0
+shape (CompositeShape
+uid 1212,0
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+bg "0,0,0"
+)
+optionalChildren [
+(Pentagon
+uid 1213,0
+sl 0
+ro 270
+xt "14806,19080,17056,20080"
+)
+(Line
+uid 1214,0
+sl 0
+ro 270
+xt "14306,19580,14806,19580"
+pts [
+"14306,19580"
+"14806,19580"
+]
+)
+]
+)
+name (TextAssociate
+uid 1215,0
+ps "CenterOffsetStrategy"
+text (Text
+uid 1216,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "17556,19080,18756,20080"
+st "s0"
+blo "17556,19880"
+tm "LinkName"
+)
+)
+)
+*38 (Transition
+uid 405,0
+shape (Spline
+uid 406,0
+va (VaSet
+vasetType 3
+)
+xt "4038,14448,15488,14448"
+pts [
+"4038,14448"
+"15488,14448"
+]
+)
+start &17
+end &18
+ss 0
+es 0
+tb (TransitionBlock
+uid 407,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 408,0
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "7563,13943,11963,14953"
+)
+autoResize 1
+lineShape (Line
+uid 409,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "9763,15348,9763,15348"
+pts [
+"9763,15348"
+"9763,15348"
+]
+)
+condition (MLText
+uid 410,0
+va (VaSet
+)
+xt "8063,13948,11463,14948"
+tm "Condition"
+)
+actions (MLText
+uid 411,0
+va (VaSet
+)
+xt "9763,15348,9763,15348"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 412,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 413,0
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "4402,13667,5964,15229"
+radius 781
+)
+pr (Text
+uid 414,0
+va (VaSet
+isHidden 1
+)
+xt "4783,13948,5583,14948"
+st "1"
+ju 0
+blo "5183,14748"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*39 (Transition
+uid 612,0
+shape (Spline
+uid 613,0
+va (VaSet
+vasetType 3
+)
+xt "57337,8014,60622,12013"
+pts [
+"57337,9432"
+"58090,8014"
+"59620,9274"
+"60610,11794"
+"58924,11898"
+]
+arrow 1
+)
+start &30
+end &30
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 614,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 615,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "59120,8774,69220,10774"
+)
+autoResize 1
+lineShape (Line
+uid 616,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "61320,10674,61320,10674"
+pts [
+"61320,10674"
+"61320,10674"
+]
+)
+condition (MLText
+uid 617,0
+va (VaSet
+)
+xt "59620,9274,68720,10274"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 618,0
+va (VaSet
+)
+xt "64170,10674,64170,10674"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 619,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 620,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "56830,7877,58392,9439"
+radius 781
+)
+pr (Text
+uid 621,0
+va (VaSet
+)
+xt "57211,8158,58011,9158"
+st "1"
+ju 0
+blo "57611,8958"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*40 (Transition
+uid 622,0
+shape (Spline
+uid 623,0
+va (VaSet
+vasetType 3
+)
+xt "35386,20927,37953,26040"
+pts [
+"37322,25229"
+"35860,25834"
+"35500,21154"
+"37660,21694"
+"37953,21981"
+]
+arrow 1
+)
+start &15
+end &15
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 624,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 625,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "25910,22544,36010,24544"
+)
+autoResize 1
+lineShape (Line
+uid 626,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "28110,24444,28110,24444"
+pts [
+"28110,24444"
+"28110,24444"
+]
+)
+condition (MLText
+uid 627,0
+va (VaSet
+)
+xt "26410,23044,35510,24044"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 628,0
+va (VaSet
+)
+xt "30960,24444,30960,24444"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 629,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 630,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "35816,25052,37378,26614"
+radius 781
+)
+pr (Text
+uid 631,0
+va (VaSet
+)
+xt "36197,25333,36997,26333"
+st "1"
+ju 0
+blo "36597,26133"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*41 (Transition
+uid 632,0
+shape (Spline
+uid 633,0
+va (VaSet
+vasetType 3
+)
+xt "34959,36565,37773,40966"
+pts [
+"37773,39666"
+"36040,40954"
+"34960,38704"
+"35770,36634"
+"37292,37063"
+]
+arrow 1
+)
+start &32
+end &32
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 634,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 635,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "25820,37934,35920,39934"
+)
+autoResize 1
+lineShape (Line
+uid 636,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "28020,39834,28020,39834"
+pts [
+"28020,39834"
+"28020,39834"
+]
+)
+condition (MLText
+uid 637,0
+va (VaSet
+)
+xt "26320,38434,35420,39434"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 638,0
+va (VaSet
+)
+xt "30870,39834,30870,39834"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 639,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 640,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "36371,39496,37933,41058"
+radius 781
+)
+pr (Text
+uid 641,0
+va (VaSet
+)
+xt "36752,39777,37552,40777"
+st "1"
+ju 0
+blo "37152,40577"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*42 (Transition
+uid 642,0
+shape (Spline
+uid 643,0
+va (VaSet
+vasetType 3
+)
+xt "75047,20974,77549,24177"
+pts [
+"75688,24022"
+"77080,24034"
+"77530,22054"
+"76540,20974"
+"75047,22146"
+]
+arrow 1
+)
+start &31
+end &31
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 644,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 645,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "77030,21554,87130,23554"
+)
+autoResize 1
+lineShape (Line
+uid 646,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "79230,23454,79230,23454"
+pts [
+"79230,23454"
+"79230,23454"
+]
+)
+condition (MLText
+uid 647,0
+va (VaSet
+)
+xt "77530,22054,86630,23054"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 648,0
+va (VaSet
+)
+xt "82080,23454,82080,23454"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 649,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 650,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "75592,23372,77154,24934"
+radius 781
+)
+pr (Text
+uid 651,0
+va (VaSet
+)
+xt "75973,23653,76773,24653"
+st "1"
+ju 0
+blo "76373,24453"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*43 (Transition
+uid 652,0
+shape (Spline
+uid 653,0
+va (VaSet
+vasetType 3
+)
+xt "74581,33881,78281,36822"
+pts [
+"75820,36822"
+"78070,35734"
+"77890,34384"
+"75460,33934"
+"74581,35508"
+]
+arrow 1
+)
+start &33
+end &33
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 654,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 655,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "77390,33884,87490,35884"
+)
+autoResize 1
+lineShape (Line
+uid 656,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "79590,35784,79590,35784"
+pts [
+"79590,35784"
+"79590,35784"
+]
+)
+condition (MLText
+uid 657,0
+va (VaSet
+)
+xt "77890,34384,86990,35384"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 658,0
+va (VaSet
+)
+xt "82440,35784,82440,35784"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 659,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 660,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "75818,35726,77380,37288"
+radius 781
+)
+pr (Text
+uid 661,0
+va (VaSet
+)
+xt "76199,36007,76999,37007"
+st "1"
+ju 0
+blo "76599,36807"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*44 (Transition
+uid 662,0
+shape (Spline
+uid 663,0
+va (VaSet
+vasetType 3
+)
+xt "58474,13671,71014,21509"
+pts [
+"58474,13671"
+"71014,21509"
+]
+arrow 1
+)
+start &30
+end &31
+ss 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 664,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 665,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "64244,17090,74344,19090"
+)
+autoResize 1
+lineShape (Line
+uid 666,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "66444,18990,66444,18990"
+pts [
+"66444,18990"
+"66444,18990"
+]
+)
+condition (MLText
+uid 667,0
+va (VaSet
+)
+xt "64744,17590,73844,18590"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 668,0
+va (VaSet
+)
+xt "69294,18990,69294,18990"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 669,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 670,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "58946,13673,60508,15235"
+radius 781
+)
+pr (Text
+uid 671,0
+va (VaSet
+)
+xt "59327,13954,60127,14954"
+st "2"
+ju 0
+blo "59727,14754"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*45 (Transition
+uid 672,0
+shape (Spline
+uid 673,0
+va (VaSet
+vasetType 3
+)
+xt "72779,26996,73029,35130"
+pts [
+"72779,26996"
+"73029,35130"
+]
+arrow 1
+)
+start &31
+end &33
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 674,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 675,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "72404,29483,82504,31483"
+)
+autoResize 1
+lineShape (Line
+uid 676,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "74604,31383,74604,31383"
+pts [
+"74604,31383"
+"74604,31383"
+]
+)
+condition (MLText
+uid 677,0
+va (VaSet
+)
+xt "72904,29983,82004,30983"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 678,0
+va (VaSet
+)
+xt "77454,31383,77454,31383"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 679,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 680,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "72022,27027,73584,28589"
+radius 781
+)
+pr (Text
+uid 681,0
+va (VaSet
+)
+xt "72403,27308,73203,28308"
+st "2"
+ju 0
+blo "72803,28108"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*46 (Transition
+uid 682,0
+shape (Spline
+uid 683,0
+va (VaSet
+vasetType 3
+)
+xt "42431,13481,53276,22202"
+pts [
+"53276,13481"
+"42431,22202"
+]
+arrow 1
+)
+start &30
+end &15
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 684,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 685,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "40081,15326,50181,17326"
+)
+autoResize 1
+lineShape (Line
+uid 686,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "42281,17226,42281,17226"
+pts [
+"42281,17226"
+"42281,17226"
+]
+)
+condition (MLText
+uid 687,0
+va (VaSet
+)
+xt "40581,15826,49681,16826"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 688,0
+va (VaSet
+)
+xt "45131,17226,45131,17226"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 689,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 690,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "51410,13571,52972,15133"
+radius 781
+)
+pr (Text
+uid 691,0
+va (VaSet
+)
+xt "51791,13852,52591,14852"
+st "3"
+ju 0
+blo "52191,14652"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*47 (Transition
+uid 692,0
+shape (Spline
+uid 693,0
+va (VaSet
+vasetType 3
+)
+xt "40281,27047,40546,34878"
+pts [
+"40546,27047"
+"40281,34878"
+]
+arrow 1
+)
+start &15
+end &32
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 694,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 695,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "39913,30463,50013,32463"
+)
+autoResize 1
+lineShape (Line
+uid 696,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "42113,32363,42113,32363"
+pts [
+"42113,32363"
+"42113,32363"
+]
+)
+condition (MLText
+uid 697,0
+va (VaSet
+)
+xt "40413,30963,49513,31963"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 698,0
+va (VaSet
+)
+xt "44963,32363,44963,32363"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 699,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 700,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "39738,27048,41300,28610"
+radius 781
+)
+pr (Text
+uid 701,0
+va (VaSet
+)
+xt "40119,27329,40919,28329"
+st "2"
+ju 0
+blo "40519,28129"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*48 (Transition
+uid 702,0
+shape (Spline
+uid 703,0
+va (VaSet
+vasetType 3
+)
+xt "41047,40748,46018,49171"
+pts [
+"41047,40748"
+"46018,49171"
+]
+arrow 1
+)
+start &32
+end &35
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 704,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 705,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "33817,45828,43917,47828"
+)
+autoResize 1
+lineShape (Line
+uid 706,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "36017,47728,36017,47728"
+pts [
+"36017,47728"
+"36017,47728"
+]
+)
+condition (MLText
+uid 707,0
+va (VaSet
+)
+xt "34317,46328,43417,47328"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 708,0
+va (VaSet
+)
+xt "38867,47728,38867,47728"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 709,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 710,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "40763,40809,42325,42371"
+radius 781
+)
+pr (Text
+uid 711,0
+va (VaSet
+)
+xt "41144,41090,41944,42090"
+st "2"
+ju 0
+blo "41544,41890"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*49 (Transition
+uid 712,0
+shape (Spline
+uid 713,0
+va (VaSet
+vasetType 3
+)
+xt "48163,15017,55310,48819"
+pts [
+"48163,48819"
+"55310,15017"
+]
+arrow 1
+)
+start &35
+end &30
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 714,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 715,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "46197,33218,56297,35218"
+)
+autoResize 1
+lineShape (Line
+uid 716,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "48397,35118,48397,35118"
+pts [
+"48397,35118"
+"48397,35118"
+]
+)
+condition (MLText
+uid 717,0
+va (VaSet
+)
+xt "46697,33718,55797,34718"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 718,0
+va (VaSet
+)
+xt "51247,35118,51247,35118"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 719,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 720,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "48096,44658,49658,46220"
+radius 781
+)
+pr (Text
+uid 721,0
+va (VaSet
+)
+xt "48477,44939,49277,45939"
+st "1"
+ju 0
+blo "48877,45739"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*50 (Transition
+uid 722,0
+shape (Spline
+uid 723,0
+va (VaSet
+vasetType 3
+)
+xt "42854,25256,70360,36954"
+pts [
+"42854,25256"
+"70360,36954"
+]
+arrow 1
+)
+start &15
+end &33
+ss 0
+es 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 724,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 725,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "56107,30605,66207,32605"
+)
+autoResize 1
+lineShape (Line
+uid 726,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "58307,32505,58307,32505"
+pts [
+"58307,32505"
+"58307,32505"
+]
+)
+condition (MLText
+uid 727,0
+va (VaSet
+)
+xt "56607,31105,65707,32105"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 728,0
+va (VaSet
+)
+xt "61157,32505,61157,32505"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 729,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 730,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "44823,25644,46385,27206"
+radius 781
+)
+pr (Text
+uid 731,0
+va (VaSet
+)
+xt "45204,25925,46004,26925"
+st "3"
+ju 0
+blo "45604,26725"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*51 (Transition
+uid 732,0
+shape (Spline
+uid 733,0
+va (VaSet
+vasetType 3
+)
+xt "43094,24005,69688,24075"
+pts [
+"69688,24005"
+"43094,24075"
+]
+arrow 1
+)
+start &31
+end &15
+ss 0
+es 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 734,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 735,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "55891,23540,65991,25540"
+)
+autoResize 1
+lineShape (Line
+uid 736,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "58091,25440,58091,25440"
+pts [
+"58091,25440"
+"58091,25440"
+]
+)
+condition (MLText
+uid 737,0
+va (VaSet
+)
+xt "56391,24040,65491,25040"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 738,0
+va (VaSet
+)
+xt "60941,25440,60941,25440"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 739,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 740,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "66248,23230,67810,24792"
+radius 781
+)
+pr (Text
+uid 741,0
+va (VaSet
+)
+xt "66629,23511,67429,24511"
+st "3"
+ju 0
+blo "67029,24311"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*52 (Transition
+uid 742,0
+shape (Spline
+uid 743,0
+va (VaSet
+vasetType 3
+)
+xt "43180,37898,70120,38105"
+pts [
+"70120,38105"
+"43180,37898"
+]
+arrow 1
+)
+start &33
+end &32
+ss 0
+es 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 744,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 745,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "56150,37501,66250,39501"
+)
+autoResize 1
+lineShape (Line
+uid 746,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "58350,39401,58350,39401"
+pts [
+"58350,39401"
+"58350,39401"
+]
+)
+condition (MLText
+uid 747,0
+va (VaSet
+)
+xt "56650,38001,65750,39001"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 748,0
+va (VaSet
+)
+xt "61200,39401,61200,39401"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 749,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 750,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "66645,37303,68207,38865"
+radius 781
+)
+pr (Text
+uid 751,0
+va (VaSet
+)
+xt "67026,37584,67826,38584"
+st "2"
+ju 0
+blo "67426,38384"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*53 (Transition
+uid 762,0
+shape (Spline
+uid 763,0
+va (VaSet
+vasetType 3
+)
+xt "42068,26340,62524,49748"
+pts [
+"62524,49748"
+"42068,26340"
+]
+arrow 1
+)
+start &34
+end &15
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 764,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 765,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "55324,42584,65424,44584"
+)
+autoResize 1
+lineShape (Line
+uid 766,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "57524,44484,57524,44484"
+pts [
+"57524,44484"
+"57524,44484"
+]
+)
+condition (MLText
+uid 767,0
+va (VaSet
+)
+xt "55824,43084,64924,44084"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 768,0
+va (VaSet
+)
+xt "60374,44484,60374,44484"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 769,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 770,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "59697,46626,61259,48188"
+radius 781
+)
+pr (Text
+uid 771,0
+va (VaSet
+)
+xt "60078,46907,60878,47907"
+st "1"
+ju 0
+blo "60478,47707"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*54 (Transition
+uid 772,0
+shape (Spline
+uid 773,0
+va (VaSet
+vasetType 3
+)
+xt "15394,19799,45216,55713"
+pts [
+"45216,53649"
+"16546,53687"
+"21298,26183"
+"25618,19847"
+"37215,23240"
+]
+arrow 1
+)
+start &35
+end &15
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 774,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 775,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "14102,25899,24202,27899"
+)
+autoResize 1
+lineShape (Line
+uid 776,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "16302,27799,16302,27799"
+pts [
+"16302,27799"
+"16302,27799"
+]
+)
+condition (MLText
+uid 777,0
+va (VaSet
+)
+xt "14602,26399,23702,27399"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 778,0
+va (VaSet
+)
+xt "19152,27799,19152,27799"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 779,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 780,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "36658,53773,38220,55335"
+radius 781
+)
+pr (Text
+uid 781,0
+va (VaSet
+)
+xt "37039,54054,37839,55054"
+st "2"
+ju 0
+blo "37439,54854"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*55 (Transition
+uid 782,0
+shape (Spline
+uid 783,0
+va (VaSet
+vasetType 3
+)
+xt "66175,40904,71982,49519"
+pts [
+"71982,40904"
+"66175,49519"
+]
+arrow 1
+)
+start &33
+end &34
+es 0
+cond "m5 = '0' AND m10 = '1'"
+tb (TransitionBlock
+uid 784,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 785,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "68578,44712,78678,46712"
+)
+autoResize 1
+lineShape (Line
+uid 786,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "70778,46612,70778,46612"
+pts [
+"70778,46612"
+"70778,46612"
+]
+)
+condition (MLText
+uid 787,0
+va (VaSet
+)
+xt "69078,45212,78178,46212"
+st "m5 = '0' AND m10 = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 788,0
+va (VaSet
+)
+xt "73628,46612,73628,46612"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 789,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 790,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "70620,40983,72182,42545"
+radius 781
+)
+pr (Text
+uid 791,0
+va (VaSet
+)
+xt "71001,41264,71801,42264"
+st "3"
+ju 0
+blo "71401,42064"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*56 (Transition
+uid 792,0
+shape (Spline
+uid 793,0
+va (VaSet
+vasetType 3
+)
+xt "42774,39383,61905,50499"
+pts [
+"42774,39383"
+"61905,50499"
+]
+arrow 1
+)
+start &32
+end &34
+ss 0
+es 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 794,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 795,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "51840,44441,61940,46441"
+)
+autoResize 1
+lineShape (Line
+uid 796,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "54040,46341,54040,46341"
+pts [
+"54040,46341"
+"54040,46341"
+]
+)
+condition (MLText
+uid 797,0
+va (VaSet
+)
+xt "52340,44941,61440,45941"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 798,0
+va (VaSet
+)
+xt "56890,46341,56890,46341"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 799,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 800,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "43905,39713,45467,41275"
+radius 781
+)
+pr (Text
+uid 801,0
+va (VaSet
+)
+xt "44286,39994,45086,40994"
+st "3"
+ju 0
+blo "44686,40794"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*57 (Transition
+uid 802,0
+shape (Spline
+uid 803,0
+va (VaSet
+vasetType 3
+)
+xt "50507,15081,96202,60191"
+pts [
+"50507,52206"
+"91786,58511"
+"93082,17111"
+"74269,21449"
+]
+arrow 1
+)
+start &35
+end &31
+ss 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 804,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 805,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "95689,37434,105789,39434"
+)
+autoResize 1
+lineShape (Line
+uid 806,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "97889,39334,97889,39334"
+pts [
+"97889,39334"
+"97889,39334"
+]
+)
+condition (MLText
+uid 807,0
+va (VaSet
+)
+xt "96189,37934,105289,38934"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 808,0
+va (VaSet
+)
+xt "100739,39334,100739,39334"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 809,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 810,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "59968,54243,61530,55805"
+radius 781
+)
+pr (Text
+uid 811,0
+va (VaSet
+)
+xt "60349,54524,61149,55524"
+st "3"
+ju 0
+blo "60749,55324"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*58 (Transition
+uid 812,0
+shape (Spline
+uid 813,0
+va (VaSet
+vasetType 3
+)
+xt "67477,15795,91248,52435"
+pts [
+"67477,51656"
+"88762,49151"
+"89338,16967"
+"75451,22831"
+]
+arrow 1
+)
+start &34
+end &31
+ss 0
+es 0
+cond "m5 = '1' AND m10 = '0'"
+tb (TransitionBlock
+uid 814,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 815,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "90748,32036,100848,34036"
+)
+autoResize 1
+lineShape (Line
+uid 816,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "92948,33936,92948,33936"
+pts [
+"92948,33936"
+"92948,33936"
+]
+)
+condition (MLText
+uid 817,0
+va (VaSet
+)
+xt "91248,32536,100348,33536"
+st "m5 = '1' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 818,0
+va (VaSet
+)
+xt "95798,33936,95798,33936"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 819,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 820,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "73808,51401,75370,52963"
+radius 781
+)
+pr (Text
+uid 821,0
+va (VaSet
+)
+xt "74189,51682,74989,52682"
+st "2"
+ju 0
+blo "74589,52482"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*59 (Transition
+uid 822,0
+shape (Spline
+uid 823,0
+va (VaSet
+vasetType 3
+)
+xt "56559,15015,63869,49073"
+pts [
+"63869,49073"
+"56559,15015"
+]
+arrow 1
+)
+start &34
+end &30
+ss 0
+es 0
+cond "m5 = '0' AND m10 = '0'"
+tb (TransitionBlock
+uid 824,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 825,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "59714,33344,69814,35344"
+)
+autoResize 1
+lineShape (Line
+uid 826,0
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "61914,35244,61914,35244"
+pts [
+"61914,35244"
+"61914,35244"
+]
+)
+condition (MLText
+uid 827,0
+va (VaSet
+)
+xt "60214,33844,69314,34844"
+st "m5 = '0' AND m10 = '0'"
+tm "Condition"
+)
+actions (MLText
+uid 828,0
+va (VaSet
+)
+xt "64764,35244,64764,35244"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 829,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 830,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "62357,44886,63919,46448"
+radius 781
+)
+pr (Text
+uid 831,0
+va (VaSet
+)
+xt "62738,45167,63538,46167"
+st "3"
+ju 0
+blo "63138,45967"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+*60 (Transition
+uid 1217,0
+shape (Spline
+uid 1218,0
+va (VaSet
+vasetType 3
+)
+xt "5120,19580,14306,19580"
+pts [
+"5120,19580"
+"14306,19580"
+]
+)
+start &36
+end &37
+ss 0
+es 0
+cond "rst = '1'"
+tb (TransitionBlock
+uid 1219,0
+ps "CenterOffsetStrategy"
+shape (Rectangle
+uid 1220,0
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "7713,18580,11713,20580"
+)
+autoResize 1
+lineShape (Line
+uid 1221,0
+va (VaSet
+vasetType 3
+)
+xt "8213,19980,11213,19980"
+pts [
+"8213,19980"
+"11213,19980"
+]
+)
+condition (MLText
+uid 1222,0
+va (VaSet
+)
+xt "8213,18580,11213,19580"
+st "rst = '1'"
+tm "Condition"
+)
+actions (MLText
+uid 1223,0
+va (VaSet
+isHidden 1
+)
+xt "6963,20380,12463,21380"
+st "< Automatic >"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+uid 1224,0
+ps "PercentageFromStartStrategy"
+shape (Circle
+uid 1225,0
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "5257,18799,6819,20361"
+radius 781
+)
+pr (Text
+uid 1226,0
+va (VaSet
+isHidden 1
+)
+xt "5638,19080,6438,20080"
+st "1"
+ju 0
+blo "6038,19880"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+]
+bg "65535,65535,65535"
+grid (Grid
+origin "0,0"
+isVisible 0
+isActive 0
+xSpacing 1000
+xySpacing 1000
+xShown 1
+yShown 1
+color "26368,26368,26368"
+)
+packageList *61 (PackageList
+uid 323,0
+stg "VerticalLayoutStrategy"
+textVec [
+*62 (Text
+uid 324,0
+va (VaSet
+isHidden 1
+font "arial,8,1"
+)
+xt "0,3000,5400,4000"
+st "Package List"
+blo "0,3800"
+)
+*63 (MLText
+uid 325,0
+va (VaSet
+isHidden 1
+)
+xt "0,4000,10900,7000"
+st "LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.std_logic_arith.all;"
+tm "SmPackageListTextMgr"
+)
+]
+)
+compDirBlock (MlTextGroup
+uid 326,0
+stg "VerticalLayoutStrategy"
+textVec [
+*64 (Text
+uid 327,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,0,28100,1000"
+st "Compiler Directives"
+blo "20000,800"
+)
+*65 (Text
+uid 328,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,1000,29600,2000"
+st "Pre-module directives:"
+blo "20000,1800"
+)
+*66 (MLText
+uid 329,0
+va (VaSet
+isHidden 1
+)
+xt "20000,2000,27500,4000"
+st "`resetall
+`timescale 1ns/10ps"
+tm "SmCompilerDirectivesTextMgr"
+)
+*67 (Text
+uid 330,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,4000,30100,5000"
+st "Post-module directives:"
+blo "20000,4800"
+)
+*68 (MLText
+uid 331,0
+va (VaSet
+isHidden 1
+)
+xt "20000,0,20000,0"
+tm "SmCompilerDirectivesTextMgr"
+)
+*69 (Text
+uid 332,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,5000,29900,6000"
+st "End-module directives:"
+blo "20000,5800"
+)
+*70 (MLText
+uid 333,0
+va (VaSet
+isHidden 1
+)
+xt "20000,6000,20000,6000"
+tm "SmCompilerDirectivesTextMgr"
+)
+]
+associable 1
+)
+windowSize "0,0,1441,876"
+viewArea "-9600,-200,124842,72453"
+cachedDiagramExtent "0,-1000,105789,65900"
+pageSetupInfo (PageSetupInfo
+ptrCmd ""
+toPrinter 1
+xMargin 49
+yMargin 49
+paperWidth 1077
+paperHeight 1523
+windowsPaperWidth 1077
+windowsPaperHeight 1523
+paperType "A3"
+windowsPaperName "A3"
+windowsPaperType 8
+exportedDirectories [
+"$HDS_PROJECT_DIR/HTMLExport"
+]
+boundaryWidth 0
+exportStdIncludeRefs 1
+exportStdPackageRefs 1
+)
+hasePageBreakOrigin 1
+pageBreakOrigin "0,-2000"
+isTopLevel 1
+defaultCommentText (CommentText
+shape (Rectangle
+layer 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+lineColor "0,0,32768"
+)
+xt "0,0,15000,5000"
+)
+text (MLText
+va (VaSet
+fg "0,0,32768"
+)
+xt "200,200,2000,1200"
+st "
+Text
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 4600
+visibleWidth 14600
+)
+)
+defaultRequirementText (RequirementText
+shape (ZoomableIcon
+layer 0
+va (VaSet
+vasetType 1
+fg "59904,39936,65280"
+lineColor "0,0,32768"
+)
+xt "0,0,1500,1750"
+iconName "reqTracerRequirement.bmp"
+iconMaskName "reqTracerRequirement.msk"
+)
+autoResize 1
+text (MLText
+va (VaSet
+fg "0,0,32768"
+font "arial,8,0"
+)
+xt "500,2150,1400,3150"
+st "
+Text
+"
+tm "RequirementText"
+wrapOption 3
+visibleHeight 1350
+visibleWidth 1100
+)
+)
+defaultPanel (Panel
+shape (RectFrame
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "32768,0,0"
+lineWidth 3
+)
+xt "0,0,20000,20000"
+)
+title (TextAssociate
+ps "TopLeftStrategy"
+text (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "1000,1000,3800,2000"
+st "Panel0"
+blo "1000,1800"
+tm "PanelText"
+)
+)
+)
+localPreDecl *71 (SmLocalDecl
+uid 293,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 294,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "0,0,10500,1000"
+st "Architecture Declarations"
+blo "0,800"
+)
+second (MLText
+uid 295,0
+va (VaSet
+isHidden 1
+font "Courier New,8,0"
+)
+xt "0,1000,0,1000"
+tm "LocalDeclTextMgr"
+)
+declType 1
+)
+localDecl *72 (SmLocalDecl
+uid 296,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 297,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "22100,-1000,32600,0"
+st "Architecture Declarations"
+blo "22100,-200"
+)
+second (MLText
+uid 298,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22100,0,22100,0"
+tm "LocalDeclTextMgr"
+)
+declType 2
+)
+localPostDecl *73 (SmLocalDecl
+uid 299,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 300,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "0,0,10500,1000"
+st "Architecture Declarations"
+blo "0,800"
+)
+second (MLText
+uid 301,0
+va (VaSet
+isHidden 1
+font "Courier New,8,0"
+)
+xt "0,1000,0,1000"
+tm "LocalDeclTextMgr"
+)
+declType 3
+)
+processDecl *74 (SmProcessDecl
+uid 302,0
+stg "VerticalLayoutStrategy"
+textVec [
+*75 (Text
+uid 303,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "58100,-1000,67000,0"
+st "Process Declarations"
+blo "58100,-200"
+)
+*76 (Text
+uid 304,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "58100,0,65300,1000"
+st "Clocked Process:"
+blo "58100,800"
+)
+*77 (MLText
+uid 305,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "58100,-1000,58100,-1000"
+tm "ProcessDeclTextMgr"
+)
+*78 (Text
+uid 306,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "58100,1000,65000,2000"
+st "Output Process:"
+blo "58100,1800"
+)
+*79 (MLText
+uid 307,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "58100,2000,58100,2000"
+tm "ProcessDeclTextMgr"
+)
+]
+associable 1
+)
+defaultActions *80 (MlTextGroup
+uid 308,0
+stg "VerticalLayoutStrategy"
+textVec [
+*81 (Text
+uid 309,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "0,-1000,6200,0"
+st "Global Actions"
+blo "0,-200"
+)
+*82 (Text
+uid 310,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "0,0,5300,1000"
+st "Pre Actions:"
+blo "0,800"
+)
+*83 (MLText
+uid 311,0
+va (VaSet
+)
+xt "0,-1000,0,-1000"
+tm "Actions"
+)
+*84 (Text
+uid 312,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "0,1000,5800,2000"
+st "Post Actions:"
+blo "0,1800"
+)
+*85 (MLText
+uid 313,0
+va (VaSet
+)
+xt "0,2000,0,2000"
+tm "Actions"
+)
+]
+associable 1
+)
+archConcurrentStatementBlock *86 (BiTextGroup
+uid 314,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 315,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "9200,-1000,19100,0"
+st "Concurrent Statements"
+blo "9200,-200"
+)
+second (MLText
+uid 316,0
+va (VaSet
+)
+xt "9200,0,9200,0"
+tm "ArchConcStmtTextMgr"
+)
+associable 1
+)
+signalsGenStatus *87 (SmSignalGenStatus
+uid 320,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 321,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "35600,-1000,41300,0"
+st "Signal Status"
+blo "35600,-200"
+)
+second (MLText
+uid 322,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "35600,0,56600,2400"
+st "SIGNAL  MODE    DEFAULT  RESET  SCHEME 
+ep      OUT                     COMB   
+d       OUT                     COMB   "
+tm "SmSignalsGenStatusTextMgr"
+)
+)
+stateRegBlock *88 (BiTextGroup
+uid 317,0
+stg "VerticalLayoutStrategy"
+first (Text
+uid 318,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "44300,-1000,55100,0"
+st "State Register Statements"
+blo "44300,-200"
+)
+second (MLText
+uid 319,0
+va (VaSet
+)
+xt "44300,0,44300,0"
+tm "Actions"
+)
+associable 1
+)
+)
+genChar (SmGenChar
+uid 447,0
+nextStateClocking 0
+)
+encoding (Encoding
+scheme 3
+encodingStyles [
+(pair
+scheme 0
+style 0
+)
+(pair
+scheme 1
+style 1
+)
+(pair
+scheme 2
+style 0
+)
+(pair
+scheme 3
+style 0
+)
+(pair
+scheme 4
+style 0
+)
+(pair
+scheme 5
+style 0
+)
+]
+otherValues [
+(pair
+scheme 0
+otherValue ""
+)
+(pair
+scheme 1
+otherValue ""
+)
+(pair
+scheme 2
+otherValue ""
+)
+(pair
+scheme 3
+otherValue ""
+)
+(pair
+scheme 4
+otherValue ""
+)
+(pair
+scheme 5
+otherValue ""
+)
+]
+attribute 0
+synSafe 0
+outputEncodedLocals 0
+useVerilogParameterRange 0
+radix 2
+)
+stateOrder [
+&15
+&30
+&31
+&32
+&33
+&34
+&35
+]
+name "csm1"
+)
+]
+lastUid 0,0
+commonDM (CommonDM
+ldm (LogicalDM
+emptyRow *89 (LEmptyRow
+)
+uid 212,0
+optionalChildren [
+*90 (RefLabelRowHdr
+)
+*91 (TitleRowHdr
+)
+*92 (FilterRowHdr
+)
+*93 (RefLabelColHdr
+tm "RefLabelColHdrMgr"
+)
+*94 (RowExpandColHdr
+tm "RowExpandColHdrMgr"
+)
+*95 (GroupColHdr
+tm "GroupColHdrMgr"
+)
+*96 (NameColHdr
+tm "SmNameColHdrMgr"
+)
+*97 (ModeColHdr
+tm "SmModeColHdrMgr"
+)
+*98 (TypeColHdr
+tm "SmTypeColHdrMgr"
+)
+*99 (BoundsColHdr
+tm "SmBoundsColHdrMgr"
+)
+*100 (InitColHdr
+tm "SmInitColHdrMgr"
+)
+*101 (ColumnHdr
+tm "SmCategoryColHdrMgr"
+)
+*102 (ColumnHdr
+tm "SmAssignColHdrMgr"
+)
+*103 (ColumnHdr
+tm "SmExprColHdrMgr"
+)
+*104 (ColumnHdr
+tm "SmSchemeColHdrMgr"
+)
+*105 (ColumnHdr
+tm "SmDefValColHdrMgr"
+)
+*106 (ColumnHdr
+tm "SmRstValColHdrMgr"
+)
+*107 (EolColHdr
+tm "SmEolColHdrMgr"
+)
+*108 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "m5"
+t "std_logic"
+o 3
+)
+)
+uid 231,0
+)
+*109 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "m10"
+t "std_logic"
+o 2
+)
+)
+uid 232,0
+)
+*110 (LeafLogPort
+port (LogicalPort
+m 1
+decl (Decl
+n "ep"
+t "std_logic"
+o 6
+)
+)
+uid 233,0
+scheme 0
+)
+*111 (LeafLogPort
+port (LogicalPort
+m 1
+decl (Decl
+n "d"
+t "std_logic"
+o 5
+)
+)
+uid 234,0
+scheme 0
+)
+*112 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "clk"
+t "std_logic"
+o 1
+)
+)
+uid 235,0
+cat 1
+expr "clk'EVENT AND clk = '1'"
+)
+*113 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "rst"
+t "std_logic"
+o 4
+)
+)
+uid 1013,0
+cat 9
+ass ""
+expr "rst = '1'"
+)
+]
+)
+pdm (PhysicalDM
+displayShortBounds 1
+editShortBounds 1
+uid 237,0
+optionalChildren [
+*114 (Sheet
+sheetRow (SheetRow
+headerVa (MVa
+cellColor "49152,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+cellVa (MVa
+cellColor "65535,65535,65535"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+groupVa (MVa
+cellColor "39936,56832,65280"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+emptyMRCItem *115 (MRCItem
+litem &89
+pos 6
+dimension 20
+)
+uid 239,0
+optionalChildren [
+*116 (MRCItem
+litem &90
+pos 0
+dimension 20
+uid 240,0
+)
+*117 (MRCItem
+litem &91
+pos 1
+dimension 23
+uid 241,0
+)
+*118 (MRCItem
+litem &92
+pos 2
+hidden 1
+dimension 20
+uid 242,0
+)
+*119 (MRCItem
+litem &108
+pos 0
+dimension 20
+uid 243,0
+)
+*120 (MRCItem
+litem &109
+pos 1
+dimension 20
+uid 244,0
+)
+*121 (MRCItem
+litem &110
+pos 2
+dimension 20
+uid 245,0
+)
+*122 (MRCItem
+litem &111
+pos 3
+dimension 20
+uid 246,0
+)
+*123 (MRCItem
+litem &112
+pos 4
+dimension 20
+uid 247,0
+)
+*124 (MRCItem
+litem &113
+pos 5
+dimension 20
+uid 1012,0
+)
+]
+)
+sheetCol (SheetCol
+propVa (MVa
+cellColor "0,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+textAngle 90
+)
+uid 249,0
+optionalChildren [
+*125 (MRCItem
+litem &93
+pos 0
+dimension 20
+uid 250,0
+)
+*126 (MRCItem
+litem &95
+pos 1
+dimension 50
+uid 251,0
+)
+*127 (MRCItem
+litem &96
+pos 2
+dimension 70
+uid 252,0
+)
+*128 (MRCItem
+litem &97
+pos 3
+dimension 50
+uid 253,0
+)
+*129 (MRCItem
+litem &98
+pos 4
+dimension 80
+uid 254,0
+)
+*130 (MRCItem
+litem &99
+pos 5
+dimension 80
+uid 255,0
+)
+*131 (MRCItem
+litem &100
+pos 6
+dimension 40
+uid 256,0
+)
+*132 (MRCItem
+litem &101
+pos 7
+dimension 100
+uid 257,0
+)
+*133 (MRCItem
+litem &102
+pos 8
+dimension 60
+uid 258,0
+)
+*134 (MRCItem
+litem &103
+pos 9
+dimension 130
+uid 259,0
+)
+*135 (MRCItem
+litem &104
+pos 10
+dimension 56
+uid 260,0
+)
+*136 (MRCItem
+litem &105
+pos 11
+dimension 50
+uid 261,0
+)
+*137 (MRCItem
+litem &106
+pos 12
+dimension 50
+uid 262,0
+)
+*138 (MRCItem
+litem &107
+pos 13
+dimension 80
+uid 263,0
+)
+]
+)
+fixedCol 4
+fixedRow 2
+name "Ports"
+uid 238,0
+vaOverrides [
+]
+)
+]
+)
+uid 211,0
+)
+cdmCsm &14
+genericsCommonDM (CommonDM
+ldm (LogicalDM
+emptyRow *139 (LEmptyRow
+)
+uid 265,0
+optionalChildren [
+*140 (RefLabelRowHdr
+)
+*141 (TitleRowHdr
+)
+*142 (FilterRowHdr
+)
+*143 (RefLabelColHdr
+tm "RefLabelColHdrMgr"
+)
+*144 (RowExpandColHdr
+tm "RowExpandColHdrMgr"
+)
+*145 (GroupColHdr
+tm "GroupColHdrMgr"
+)
+*146 (NameColHdr
+tm "GenericNameColHdrMgr"
+)
+*147 (TypeColHdr
+tm "GenericTypeColHdrMgr"
+)
+*148 (InitColHdr
+tm "GenericValueColHdrMgr"
+)
+*149 (PragmaColHdr
+tm "GenericPragmaColHdrMgr"
+)
+*150 (EolColHdr
+tm "GenericEolColHdrMgr"
+)
+]
+)
+pdm (PhysicalDM
+displayShortBounds 1
+editShortBounds 1
+uid 277,0
+optionalChildren [
+*151 (Sheet
+sheetRow (SheetRow
+headerVa (MVa
+cellColor "49152,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+cellVa (MVa
+cellColor "65535,65535,65535"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+groupVa (MVa
+cellColor "39936,56832,65280"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+emptyMRCItem *152 (MRCItem
+litem &139
+pos 3
+dimension 20
+)
+uid 279,0
+optionalChildren [
+*153 (MRCItem
+litem &140
+pos 0
+dimension 20
+uid 280,0
+)
+*154 (MRCItem
+litem &141
+pos 1
+dimension 23
+uid 281,0
+)
+*155 (MRCItem
+litem &142
+pos 2
+hidden 1
+dimension 20
+uid 282,0
+)
+]
+)
+sheetCol (SheetCol
+propVa (MVa
+cellColor "0,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+textAngle 90
+)
+uid 283,0
+optionalChildren [
+*156 (MRCItem
+litem &143
+pos 0
+dimension 20
+uid 284,0
+)
+*157 (MRCItem
+litem &145
+pos 1
+dimension 50
+uid 285,0
+)
+*158 (MRCItem
+litem &146
+pos 2
+dimension 100
+uid 286,0
+)
+*159 (MRCItem
+litem &147
+pos 3
+dimension 100
+uid 287,0
+)
+*160 (MRCItem
+litem &148
+pos 4
+dimension 50
+uid 288,0
+)
+*161 (MRCItem
+litem &149
+pos 5
+dimension 50
+uid 289,0
+)
+*162 (MRCItem
+litem &150
+pos 6
+dimension 80
+uid 290,0
+)
+]
+)
+fixedCol 3
+fixedRow 2
+name "Ports"
+uid 278,0
+vaOverrides [
+]
+)
+]
+)
+uid 264,0
+type 1
+)
+signalSuffix "_int"
+clockSuffix "_cld"
+defaultState (State
+shape (Circle
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "0,32768,49152"
+lineWidth 2
+)
+xt "-3000,-3000,3000,3000"
+radius 3000
+)
+name (Text
+va (VaSet
+font "Arial,10,1"
+)
+xt "0,0,1800,1200"
+st "s0"
+ju 0
+blo "900,1000"
+tm "ONodeName"
+)
+wait (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "1000,900,4600,2100"
+st "wait 2"
+blo "1000,1900"
+tm "SmWaitText"
+)
+)
+encoding (Text
+va (VaSet
+font "Arial,8,1"
+)
+blo "0,0"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "3900,3100,4100,3300"
+)
+autoResize 1
+tline (Line
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+pts [
+"0,0"
+"0,0"
+]
+)
+bline (Line
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+pts [
+"0,0"
+"0,0"
+]
+)
+ttri (Triangle
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "-450,-175,-100,175"
+)
+btri (Triangle
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "-450,-175,-100,175"
+)
+entryActions (MLText
+va (VaSet
+)
+tm "Actions"
+)
+inActions (MLText
+va (VaSet
+)
+tm "Actions"
+)
+exitActions (MLText
+va (VaSet
+)
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+ps "CenterOffsetStrategy"
+text (MLText
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "-1600,1000,3400,2000"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+defaultWaitState (State
+shape (CircleInOctagon
+va (VaSet
+vasetType 1
+fg "0,65535,65535"
+lineColor "26368,26368,26368"
+lineWidth 2
+)
+xt "-529,-529,6529,6529"
+)
+name (Text
+va (VaSet
+font "Arial,10,1"
+)
+xt "0,0,1800,1200"
+st "s0"
+ju 0
+blo "900,1000"
+tm "ONodeName"
+)
+wait (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+isHidden 1
+fg "0,0,32768"
+font "arial,10,1"
+)
+xt "1000,900,4600,2100"
+st "wait 2"
+blo "1000,1900"
+tm "SmWaitText"
+)
+)
+encoding (Text
+va (VaSet
+font "Arial,8,1"
+)
+blo "0,0"
+tm "SmEncodingMgr"
+)
+actionBlk (SmStateActionsBlock
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "8900,6100,9100,6300"
+)
+autoResize 1
+tline (Line
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "5000,3000,5000,3000"
+pts [
+"5000,3000"
+"5000,3000"
+]
+)
+bline (Line
+va (VaSet
+vasetType 3
+isHidden 1
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "5000,3000,5000,3000"
+pts [
+"5000,3000"
+"5000,3000"
+]
+)
+ttri (Triangle
+ro 90
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "4550,2825,4900,3175"
+)
+btri (Triangle
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "0,32768,49152"
+bg "0,0,0"
+lineColor "39936,56832,65280"
+lineWidth -1
+)
+xt "4550,2825,4900,3175"
+)
+entryActions (MLText
+va (VaSet
+)
+xt "5000,3000,5000,3000"
+tm "Actions"
+)
+inActions (MLText
+va (VaSet
+)
+xt "5000,3000,5000,3000"
+tm "Actions"
+)
+exitActions (MLText
+va (VaSet
+)
+xt "5000,3000,5000,3000"
+tm "Actions"
+)
+)
+caseExpr (TextAssociate
+ps "CenterOffsetStrategy"
+text (MLText
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "-1600,1000,3400,2000"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+isWait 1
+)
+defaultCompositeState (CompositeState
+shape (TripleCircle
+va (VaSet
+vasetType 1
+fg "29952,39936,65280"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "-3000,-3000,3000,3000"
+radius 3000
+)
+name (Text
+va (VaSet
+font "Arial,10,1"
+)
+xt "-900,-600,900,600"
+st "s0"
+ju 0
+blo "0,400"
+tm "ONodeName"
+)
+childDiagram &0
+)
+defaultJunction (Junction
+shape (Diamond
+va (VaSet
+vasetType 1
+fg "59904,39936,65280"
+)
+xt "-1150,-1150,2150,2150"
+)
+symbol (Text
+va (VaSet
+font "Arial,10,1"
+)
+xt "-150,-100,1150,1100"
+st "&"
+ju 0
+blo "500,900"
+)
+name (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "2000,1000,2000,1000"
+blo "2000,1000"
+tm "JunctionName"
+)
+)
+caseExpr (TextAssociate
+ps "CenterOffsetStrategy"
+text (MLText
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "-1850,2000,3150,3000"
+st "CASE: expr"
+tm "SmCaseExpr"
+)
+)
+)
+defaultEntryPoint (EntryPoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "29952,39936,65280"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-875,875,1375,1875"
+)
+(Line
+sl 0
+ro 270
+xt "1375,1375,1875,1375"
+pts [
+"1375,1375"
+"1875,1375"
+]
+)
+]
+)
+)
+defaultInterruptPoint (InterruptPoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,0,0"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-875,875,1375,1875"
+)
+(Line
+sl 0
+ro 270
+xt "1375,1375,1875,1375"
+pts [
+"1375,1375"
+"1875,1375"
+]
+)
+(CustomPolygon
+pts [
+"-625,1600"
+"-625,1300"
+"25,1425"
+"-75,1150"
+"1025,1350"
+"200,1350"
+"375,1600"
+]
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+bg "65535,0,0"
+lineColor "65535,65535,0"
+)
+xt "-625,1150,1025,1600"
+)
+]
+)
+)
+defaultLink (Link
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+bg "0,0,0"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-375,875,1875,1875"
+)
+(Line
+sl 0
+ro 270
+xt "-875,1375,-375,1375"
+pts [
+"-875,1375"
+"-375,1375"
+]
+)
+]
+)
+name (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "2375,875,4375,1875"
+st "Link"
+blo "2375,1675"
+tm "LinkName"
+)
+)
+)
+defaultExitPoint (ExitPoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "29952,39936,65280"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-375,875,1875,1875"
+)
+(Line
+sl 0
+ro 270
+xt "-875,1375,-375,1375"
+pts [
+"-875,1375"
+"-375,1375"
+]
+)
+]
+)
+)
+defaultTransition (Transition
+shape (Spline
+va (VaSet
+vasetType 3
+)
+pts [
+"0,0"
+"0,0"
+]
+arrow 1
+)
+ss 0
+es 0
+cond "condition"
+tb (TransitionBlock
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+lineColor "0,32768,49152"
+)
+xt "-500,-500,3900,1500"
+)
+autoResize 1
+lineShape (Line
+va (VaSet
+vasetType 3
+isHidden 1
+)
+xt "1700,1400,1700,1400"
+pts [
+"1700,1400"
+"1700,1400"
+]
+)
+condition (MLText
+va (VaSet
+)
+xt "0,0,3400,1000"
+st "condition"
+tm "Condition"
+)
+actions (MLText
+va (VaSet
+)
+xt "1700,1800,1700,1800"
+tm "Actions"
+)
+)
+tp (TransitionPriority
+ps "PercentageFromStartStrategy"
+shape (Circle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "-781,-781,781,781"
+radius 781
+)
+pr (Text
+va (VaSet
+)
+xt "-400,-500,400,500"
+st "1"
+ju 0
+blo "0,300"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+)
+defaultClk (SmClockPoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-625,625,1625,1625"
+)
+(OrthoPolyLine
+sl 0
+ro 270
+va (VaSet
+vasetType 3
+)
+xt "275,825,874,1425"
+pts [
+"275,1425"
+"574,1425"
+"574,825"
+"874,825"
+]
+)
+(Arc2D
+pts [
+"-116,1278"
+"-371,972"
+"-116,972"
+]
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+transparent 1
+)
+xt "-441,926,-116,1323"
+)
+]
+)
+name (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+font "arial,8,0"
+)
+xt "-2425,625,-1125,1625"
+st "clk"
+ju 2
+blo "-1125,1425"
+tm "SmControlSignalNameMgr"
+)
+)
+cond (SmControlCondition
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,32768,49152"
+)
+xt "1625,525,3825,1725"
+)
+autoResize 1
+cond (MLText
+va (VaSet
+font "arial,8,0"
+)
+xt "1725,625,3725,1625"
+st "cond"
+tm "SmControlConditionMgr"
+)
+)
+)
+defaultEnable (SmEnablePoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-625,625,1625,1625"
+)
+(OrthoPolyLine
+sl 0
+ro 270
+va (VaSet
+vasetType 3
+)
+xt "275,825,874,1425"
+pts [
+"874,1425"
+"574,1425"
+"574,825"
+"275,825"
+]
+)
+(Arc2D
+pts [
+"-130,1263"
+"-415,1064"
+"-76,1064"
+]
+layer 10
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+transparent 1
+)
+xt "-425,943,-76,1304"
+)
+(Line
+sl 0
+ro 270
+xt "-415,1064,-106,1064"
+pts [
+"-415,1064"
+"-106,1064"
+]
+)
+]
+)
+name (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+font "arial,8,0"
+)
+xt "-3725,625,-1125,1625"
+st "enable"
+ju 2
+blo "-1125,1425"
+tm "SmControlSignalNameMgr"
+)
+)
+cond (SmControlCondition
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,32768,49152"
+)
+xt "1625,525,3825,1725"
+)
+autoResize 1
+cond (MLText
+va (VaSet
+font "arial,8,0"
+)
+xt "1725,625,3725,1625"
+st "cond"
+tm "SmControlConditionMgr"
+)
+)
+)
+defaultRst (SmResetPoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-625,625,1625,1625"
+)
+(OrthoPolyLine
+sl 0
+ro 270
+va (VaSet
+vasetType 3
+)
+xt "275,825,874,1425"
+pts [
+"874,1425"
+"574,1425"
+"574,825"
+"275,825"
+]
+)
+(Line
+sl 0
+ro 270
+xt "-376,950,-276,1000"
+pts [
+"-376,1000"
+"-276,950"
+]
+)
+(Line
+sl 0
+ro 270
+xt "-376,950,-376,1300"
+pts [
+"-376,1300"
+"-376,950"
+]
+)
+(Circle
+layer 10
+sl 0
+ro 270
+va (VaSet
+vasetType 1
+isHidden 1
+fg "65535,65535,0"
+)
+xt "424,975,724,1275"
+radius 150
+)
+]
+)
+cond (SmControlCondition
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,32768,49152"
+)
+xt "-625,-975,1575,225"
+)
+autoResize 1
+cond (MLText
+va (VaSet
+font "arial,8,0"
+)
+xt "-525,-875,1475,125"
+st "cond"
+tm "SmControlConditionMgr"
+)
+)
+prio (TransitionPriority
+ps "PercentageFromStartStrategy"
+shape (Circle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+bg "0,0,0"
+)
+xt "1625,344,3187,1906"
+radius 781
+)
+pr (Text
+va (VaSet
+)
+xt "2006,625,2806,1625"
+st "1"
+ju 0
+blo "2406,1425"
+tm "TransitionPriority"
+)
+padding "100,100"
+)
+name (TextAssociate
+ps "CenterOffsetStrategy"
+text (Text
+va (VaSet
+font "arial,8,0"
+)
+xt "-1925,625,-625,1625"
+st "rst"
+ju 2
+blo "-625,1425"
+tm "SmControlSignalNameMgr"
+)
+)
+actions (TextAssociate
+ps "CenterOffsetStrategy"
+text (MLText
+va (VaSet
+isHidden 1
+font "arial,8,0"
+)
+xt "4750,2625,10250,3625"
+st "< Automatic >"
+tm "Actions"
+)
+)
+)
+defaultRecStatePt (SmRecoveryStatePoint
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,0,0"
+)
+optionalChildren [
+(Circle
+sl 0
+xt "-900,-900,900,900"
+radius 900
+)
+(Line
+sl 0
+va (VaSet
+vasetType 3
+lineColor "65535,65535,0"
+lineWidth 1
+)
+xt "-426,-426,426,426"
+pts [
+"-426,426"
+"426,-426"
+]
+)
+(Line
+sl 0
+va (VaSet
+vasetType 3
+lineColor "65535,65535,0"
+lineWidth 1
+)
+xt "-426,-426,426,426"
+pts [
+"426,426"
+"-426,-426"
+]
+)
+]
+)
+)
+LanguageMgr "VhdlLangMgr"
+)
+)
+]
+shape (Rectangle
+uid 110,0
+va (VaSet
+vasetType 1
+fg "65535,65535,37120"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "30000,8000,38000,18000"
+)
+oxt "29000,9000,37000,19000"
+ttg (MlTextGroup
+uid 111,0
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*163 (Text
+uid 112,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "33150,12000,34850,13000"
+st "eb1"
+blo "33150,12800"
+tm "HdlTextNameMgr"
+)
+*164 (Text
+uid 113,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "33150,13000,33950,14000"
+st "1"
+blo "33150,13800"
+tm "HdlTextNumberMgr"
+)
+]
+)
+viewicon (ZoomableIcon
+uid 114,0
+sl 0
+va (VaSet
+vasetType 1
+fg "49152,49152,49152"
+)
+xt "30250,16250,31750,17750"
+iconName "StateMachineViewIcon.png"
+iconMaskName "StateMachineViewIcon.msk"
+ftype 3
+)
+viewiconposition 0
+)
+*165 (Net
+uid 125,0
+decl (Decl
+n "m5"
+t "std_logic"
+o 1
+suid 2,0
+)
+declText (MLText
+uid 126,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,3600,30500,4400"
+st "m5  : std_logic"
+)
+)
+*166 (PortIoIn
+uid 133,0
+shape (CompositeShape
+uid 134,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 135,0
+sl 0
+ro 270
+xt "20000,9625,21500,10375"
+)
+(Line
+uid 136,0
+sl 0
+ro 270
+xt "21500,10000,22000,10000"
+pts [
+"21500,10000"
+"22000,10000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 137,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 138,0
+va (VaSet
+)
+xt "17600,9500,19000,10500"
+st "m5"
+ju 2
+blo "19000,10300"
+tm "WireNameMgr"
+)
+)
+)
+*167 (Net
+uid 139,0
+decl (Decl
+n "m10"
+t "std_logic"
+o 2
+suid 3,0
+)
+declText (MLText
+uid 140,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,2800,30500,3600"
+st "m10 : std_logic"
+)
+)
+*168 (PortIoIn
+uid 147,0
+shape (CompositeShape
+uid 148,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 149,0
+sl 0
+ro 270
+xt "20000,11625,21500,12375"
+)
+(Line
+uid 150,0
+sl 0
+ro 270
+xt "21500,12000,22000,12000"
+pts [
+"21500,12000"
+"22000,12000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 151,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 152,0
+va (VaSet
+)
+xt "17200,11500,19000,12500"
+st "m10"
+ju 2
+blo "19000,12300"
+tm "WireNameMgr"
+)
+)
+)
+*169 (Net
+uid 153,0
+decl (Decl
+n "ep"
+t "std_logic"
+o 3
+suid 4,0
+)
+declText (MLText
+uid 154,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,6000,30500,6800"
+st "ep  : std_logic"
+)
+)
+*170 (PortIoOut
+uid 161,0
+shape (CompositeShape
+uid 162,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 163,0
+sl 0
+ro 270
+xt "47500,10625,49000,11375"
+)
+(Line
+uid 164,0
+sl 0
+ro 270
+xt "47000,11000,47500,11000"
+pts [
+"47000,11000"
+"47500,11000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 165,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 166,0
+va (VaSet
+)
+xt "50000,10500,51200,11500"
+st "ep"
+blo "50000,11300"
+tm "WireNameMgr"
+)
+)
+)
+*171 (Net
+uid 167,0
+decl (Decl
+n "d"
+t "std_logic"
+o 4
+suid 5,0
+)
+declText (MLText
+uid 168,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,5200,30500,6000"
+st "d   : std_logic"
+)
+)
+*172 (PortIoOut
+uid 175,0
+shape (CompositeShape
+uid 176,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 177,0
+sl 0
+ro 270
+xt "47500,14625,49000,15375"
+)
+(Line
+uid 178,0
+sl 0
+ro 270
+xt "47000,15000,47500,15000"
+pts [
+"47000,15000"
+"47500,15000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 179,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 180,0
+va (VaSet
+)
+xt "50000,14500,50800,15500"
+st "d"
+blo "50000,15300"
+tm "WireNameMgr"
+)
+)
+)
+*173 (Net
+uid 181,0
+decl (Decl
+n "clk"
+t "std_logic"
+o 5
+suid 6,0
+)
+declText (MLText
+uid 182,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,2000,30500,2800"
+st "clk : std_logic"
+)
+)
+*174 (PortIoIn
+uid 189,0
+shape (CompositeShape
+uid 190,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 191,0
+sl 0
+ro 270
+xt "20000,13625,21500,14375"
+)
+(Line
+uid 192,0
+sl 0
+ro 270
+xt "21500,14000,22000,14000"
+pts [
+"21500,14000"
+"22000,14000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 193,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 194,0
+va (VaSet
+)
+xt "17700,13500,19000,14500"
+st "clk"
+ju 2
+blo "19000,14300"
+tm "WireNameMgr"
+)
+)
+)
+*175 (Net
+uid 195,0
+decl (Decl
+n "rst"
+t "std_logic"
+o 6
+suid 7,0
+)
+declText (MLText
+uid 196,0
+va (VaSet
+font "Courier New,8,0"
+)
+xt "22000,4400,30500,5200"
+st "rst : std_logic"
+)
+)
+*176 (PortIoIn
+uid 203,0
+shape (CompositeShape
+uid 204,0
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+uid 205,0
+sl 0
+ro 270
+xt "20000,15625,21500,16375"
+)
+(Line
+uid 206,0
+sl 0
+ro 270
+xt "21500,16000,22000,16000"
+pts [
+"21500,16000"
+"22000,16000"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+uid 207,0
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 208,0
+va (VaSet
+)
+xt "17700,15500,19000,16500"
+st "rst"
+ju 2
+blo "19000,16300"
+tm "WireNameMgr"
+)
+)
+)
+*177 (Wire
+uid 127,0
+shape (OrthoPolyLine
+uid 128,0
+va (VaSet
+vasetType 3
+)
+xt "22000,10000,30000,10000"
+pts [
+"22000,10000"
+"30000,10000"
+]
+)
+start &166
+end &12
+sat 32
+eat 1
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 131,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 132,0
+va (VaSet
+isHidden 1
+)
+xt "24000,9000,25400,10000"
+st "m5"
+blo "24000,9800"
+tm "WireNameMgr"
+)
+)
+on &165
+)
+*178 (Wire
+uid 141,0
+shape (OrthoPolyLine
+uid 142,0
+va (VaSet
+vasetType 3
+)
+xt "22000,12000,30000,12000"
+pts [
+"22000,12000"
+"30000,12000"
+]
+)
+start &168
+end &12
+sat 32
+eat 1
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 145,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 146,0
+va (VaSet
+isHidden 1
+)
+xt "24000,11000,25800,12000"
+st "m10"
+blo "24000,11800"
+tm "WireNameMgr"
+)
+)
+on &167
+)
+*179 (Wire
+uid 155,0
+shape (OrthoPolyLine
+uid 156,0
+va (VaSet
+vasetType 3
+)
+xt "38000,11000,47000,11000"
+pts [
+"38000,11000"
+"47000,11000"
+]
+)
+start &12
+end &170
+sat 2
+eat 32
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 159,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 160,0
+va (VaSet
+isHidden 1
+)
+xt "40000,10000,41200,11000"
+st "ep"
+blo "40000,10800"
+tm "WireNameMgr"
+)
+)
+on &169
+)
+*180 (Wire
+uid 169,0
+shape (OrthoPolyLine
+uid 170,0
+va (VaSet
+vasetType 3
+)
+xt "38000,15000,47000,15000"
+pts [
+"38000,15000"
+"47000,15000"
+]
+)
+start &12
+end &172
+sat 2
+eat 32
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 173,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 174,0
+va (VaSet
+isHidden 1
+)
+xt "40000,14000,40800,15000"
+st "d"
+blo "40000,14800"
+tm "WireNameMgr"
+)
+)
+on &171
+)
+*181 (Wire
+uid 183,0
+shape (OrthoPolyLine
+uid 184,0
+va (VaSet
+vasetType 3
+)
+xt "22000,14000,30000,14000"
+pts [
+"22000,14000"
+"30000,14000"
+]
+)
+start &174
+end &12
+sat 32
+eat 1
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 187,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 188,0
+va (VaSet
+isHidden 1
+)
+xt "24000,13000,25300,14000"
+st "clk"
+blo "24000,13800"
+tm "WireNameMgr"
+)
+)
+on &173
+)
+*182 (Wire
+uid 197,0
+shape (OrthoPolyLine
+uid 198,0
+va (VaSet
+vasetType 3
+)
+xt "22000,16000,30000,16000"
+pts [
+"22000,16000"
+"30000,16000"
+]
+)
+start &176
+end &12
+sat 32
+eat 1
+stc 0
+st 0
+sf 1
+si 0
+tg (WTG
+uid 201,0
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+uid 202,0
+va (VaSet
+isHidden 1
+)
+xt "24000,15000,25300,16000"
+st "rst"
+blo "24000,15800"
+tm "WireNameMgr"
+)
+)
+on &175
+)
+]
+bg "65535,65535,65535"
+grid (Grid
+origin "0,0"
+isVisible 1
+isActive 1
+xSpacing 1000
+xySpacing 1000
+xShown 1
+yShown 1
+color "26368,26368,26368"
+)
+packageList *183 (PackageList
+uid 41,0
+stg "VerticalLayoutStrategy"
+textVec [
+*184 (Text
+uid 42,0
+va (VaSet
+font "arial,8,1"
+)
+xt "0,0,5400,1000"
+st "Package List"
+blo "0,800"
+)
+*185 (MLText
+uid 43,0
+va (VaSet
+)
+xt "0,1000,10900,4000"
+st "LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.std_logic_arith.all;"
+tm "PackageList"
+)
+]
+)
+compDirBlock (MlTextGroup
+uid 44,0
+stg "VerticalLayoutStrategy"
+textVec [
+*186 (Text
+uid 45,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,0,28100,1000"
+st "Compiler Directives"
+blo "20000,800"
+)
+*187 (Text
+uid 46,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,1000,29600,2000"
+st "Pre-module directives:"
+blo "20000,1800"
+)
+*188 (MLText
+uid 47,0
+va (VaSet
+isHidden 1
+)
+xt "20000,2000,27500,4000"
+st "`resetall
+`timescale 1ns/10ps"
+tm "BdCompilerDirectivesTextMgr"
+)
+*189 (Text
+uid 48,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,4000,30100,5000"
+st "Post-module directives:"
+blo "20000,4800"
+)
+*190 (MLText
+uid 49,0
+va (VaSet
+isHidden 1
+)
+xt "20000,0,20000,0"
+tm "BdCompilerDirectivesTextMgr"
+)
+*191 (Text
+uid 50,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,5000,29900,6000"
+st "End-module directives:"
+blo "20000,5800"
+)
+*192 (MLText
+uid 51,0
+va (VaSet
+isHidden 1
+)
+xt "20000,6000,20000,6000"
+tm "BdCompilerDirectivesTextMgr"
+)
+]
+associable 1
+)
+windowSize "0,0,1441,876"
+viewArea "9600,-400,104199,51281"
+cachedDiagramExtent "0,0,73000,49000"
+hasePageBreakOrigin 1
+pageBreakOrigin "0,0"
+lastUid 1334,0
+defaultCommentText (CommentText
+shape (Rectangle
+layer 0
+va (VaSet
+vasetType 1
+fg "65280,65280,46080"
+lineColor "0,0,32768"
+)
+xt "0,0,15000,5000"
+)
+text (MLText
+va (VaSet
+fg "0,0,32768"
+)
+xt "200,200,2000,1200"
+st "
+Text
+"
+tm "CommentText"
+wrapOption 3
+visibleHeight 4600
+visibleWidth 14600
+)
+)
+defaultRequirementText (RequirementText
+shape (ZoomableIcon
+layer 0
+va (VaSet
+vasetType 1
+fg "59904,39936,65280"
+lineColor "0,0,32768"
+)
+xt "0,0,1500,1750"
+iconName "reqTracerRequirement.bmp"
+iconMaskName "reqTracerRequirement.msk"
+)
+autoResize 1
+text (MLText
+va (VaSet
+fg "0,0,32768"
+font "arial,8,0"
+)
+xt "500,2150,1400,3150"
+st "
+Text
+"
+tm "RequirementText"
+wrapOption 3
+visibleHeight 1350
+visibleWidth 1100
+)
+)
+defaultPanel (Panel
+shape (RectFrame
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "32768,0,0"
+lineWidth 3
+)
+xt "0,0,20000,20000"
+)
+title (TextAssociate
+ps "TopLeftStrategy"
+text (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "1000,1000,3800,2000"
+st "Panel0"
+blo "1000,1800"
+tm "PanelText"
+)
+)
+)
+defaultBlk (Blk
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "39936,56832,65280"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "0,0,8000,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*193 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "2200,3500,5800,4500"
+st "<library>"
+blo "2200,4300"
+tm "BdLibraryNameMgr"
+)
+*194 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "2200,4500,5600,5500"
+st "<block>"
+blo "2200,5300"
+tm "BlkNameMgr"
+)
+*195 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "2200,5500,4000,6500"
+st "U_0"
+blo "2200,6300"
+tm "InstanceNameMgr"
+)
+]
+)
+ga (GenericAssociation
+ps "EdgeToEdgeStrategy"
+matrix (Matrix
+text (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+xt "2200,13500,2200,13500"
+)
+header ""
+)
+elements [
+]
+)
+viewicon (ZoomableIcon
+sl 0
+va (VaSet
+vasetType 1
+fg "49152,49152,49152"
+)
+xt "0,0,1500,1500"
+iconName "UnknownFile.png"
+iconMaskName "UnknownFile.msk"
+)
+viewiconposition 0
+)
+defaultMWComponent (MWC
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+lineColor "0,32896,0"
+lineWidth 2
+)
+xt "0,0,8000,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*196 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "550,3500,3450,4500"
+st "Library"
+blo "550,4300"
+)
+*197 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "550,4500,7450,5500"
+st "MWComponent"
+blo "550,5300"
+)
+*198 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "550,5500,2350,6500"
+st "U_0"
+blo "550,6300"
+tm "InstanceNameMgr"
+)
+]
+)
+ga (GenericAssociation
+ps "EdgeToEdgeStrategy"
+matrix (Matrix
+text (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+xt "-6450,1500,-6450,1500"
+)
+header ""
+)
+elements [
+]
+)
+portVis (PortSigDisplay
+)
+prms (Property
+pclass "params"
+pname "params"
+ptn "String"
+)
+visOptions (mwParamsVisibilityOptions
+)
+)
+defaultSaComponent (SaComponent
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+lineColor "0,32896,0"
+lineWidth 2
+)
+xt "0,0,8000,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*199 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "900,3500,3800,4500"
+st "Library"
+blo "900,4300"
+tm "BdLibraryNameMgr"
+)
+*200 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "900,4500,7100,5500"
+st "SaComponent"
+blo "900,5300"
+tm "CptNameMgr"
+)
+*201 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "900,5500,2700,6500"
+st "U_0"
+blo "900,6300"
+tm "InstanceNameMgr"
+)
+]
+)
+ga (GenericAssociation
+ps "EdgeToEdgeStrategy"
+matrix (Matrix
+text (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+xt "-6100,1500,-6100,1500"
+)
+header ""
+)
+elements [
+]
+)
+viewicon (ZoomableIcon
+sl 0
+va (VaSet
+vasetType 1
+fg "49152,49152,49152"
+)
+xt "0,0,1500,1500"
+iconName "UnknownFile.png"
+iconMaskName "UnknownFile.msk"
+)
+viewiconposition 0
+portVis (PortSigDisplay
+)
+archFileType "UNKNOWN"
+)
+defaultVhdlComponent (VhdlComponent
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+lineColor "0,32896,0"
+lineWidth 2
+)
+xt "0,0,8000,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*202 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "500,3500,3400,4500"
+st "Library"
+blo "500,4300"
+)
+*203 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "500,4500,7500,5500"
+st "VhdlComponent"
+blo "500,5300"
+)
+*204 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "500,5500,2300,6500"
+st "U_0"
+blo "500,6300"
+tm "InstanceNameMgr"
+)
+]
+)
+ga (GenericAssociation
+ps "EdgeToEdgeStrategy"
+matrix (Matrix
+text (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+xt "-6500,1500,-6500,1500"
+)
+header ""
+)
+elements [
+]
+)
+portVis (PortSigDisplay
+)
+entityPath ""
+archName ""
+archPath ""
+)
+defaultVerilogComponent (VerilogComponent
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+lineColor "0,32896,0"
+lineWidth 2
+)
+xt "-450,0,8450,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*205 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "50,3500,2950,4500"
+st "Library"
+blo "50,4300"
+)
+*206 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "50,4500,7950,5500"
+st "VerilogComponent"
+blo "50,5300"
+)
+*207 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "50,5500,1850,6500"
+st "U_0"
+blo "50,6300"
+tm "InstanceNameMgr"
+)
+]
+)
+ga (GenericAssociation
+ps "EdgeToEdgeStrategy"
+matrix (Matrix
+text (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+xt "-6950,1500,-6950,1500"
+)
+header ""
+)
+elements [
+]
+)
+entityPath ""
+)
+defaultHdlText (HdlText
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,37120"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "0,0,8000,10000"
+)
+ttg (MlTextGroup
+ps "CenterOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*208 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "3150,4000,4850,5000"
+st "eb1"
+blo "3150,4800"
+tm "HdlTextNameMgr"
+)
+*209 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "3150,5000,3950,6000"
+st "1"
+blo "3150,5800"
+tm "HdlTextNumberMgr"
+)
+]
+)
+viewicon (ZoomableIcon
+sl 0
+va (VaSet
+vasetType 1
+fg "49152,49152,49152"
+)
+xt "0,0,1500,1500"
+iconName "UnknownFile.png"
+iconMaskName "UnknownFile.msk"
+)
+viewiconposition 0
+)
+defaultEmbeddedText (EmbeddedText
+commentText (CommentText
+ps "CenterOffsetStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "0,0,18000,5000"
+)
+text (MLText
+va (VaSet
+)
+xt "200,200,2000,1200"
+st "
+Text
+"
+tm "HdlTextMgr"
+wrapOption 3
+visibleHeight 4600
+visibleWidth 17600
+)
+)
+)
+defaultGlobalConnector (GlobalConnector
+shape (Circle
+va (VaSet
+vasetType 1
+fg "65535,65535,0"
+)
+xt "-1000,-1000,1000,1000"
+radius 1000
+)
+name (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "-500,-500,500,500"
+st "G"
+blo "-500,300"
+)
+)
+defaultRipper (Ripper
+ps "OnConnectorStrategy"
+shape (Line2D
+pts [
+"0,0"
+"1000,1000"
+]
+va (VaSet
+vasetType 1
+)
+xt "0,0,1000,1000"
+)
+)
+defaultBdJunction (BdJunction
+ps "OnConnectorStrategy"
+shape (Circle
+va (VaSet
+vasetType 1
+)
+xt "-400,-400,400,400"
+radius 400
+)
+)
+defaultPortIoIn (PortIoIn
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "-2000,-375,-500,375"
+)
+(Line
+sl 0
+ro 270
+xt "-500,0,0,0"
+pts [
+"-500,0"
+"0,0"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "-1375,-1000,-1375,-1000"
+ju 2
+blo "-1375,-1000"
+tm "WireNameMgr"
+)
+)
+)
+defaultPortIoOut (PortIoOut
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Pentagon
+sl 0
+ro 270
+xt "500,-375,2000,375"
+)
+(Line
+sl 0
+ro 270
+xt "0,0,500,0"
+pts [
+"0,0"
+"500,0"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "625,-1000,625,-1000"
+blo "625,-1000"
+tm "WireNameMgr"
+)
+)
+)
+defaultPortIoInOut (PortIoInOut
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "0,0,32768"
+)
+optionalChildren [
+(Hexagon
+sl 0
+xt "500,-375,2000,375"
+)
+(Line
+sl 0
+xt "0,0,500,0"
+pts [
+"0,0"
+"500,0"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "0,-375,0,-375"
+blo "0,-375"
+tm "WireNameMgr"
+)
+)
+)
+defaultPortIoBuffer (PortIoBuffer
+shape (CompositeShape
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,0,32768"
+)
+optionalChildren [
+(Hexagon
+sl 0
+xt "500,-375,2000,375"
+)
+(Line
+sl 0
+xt "0,0,500,0"
+pts [
+"0,0"
+"500,0"
+]
+)
+]
+)
+stc 0
+sf 1
+tg (WTG
+ps "PortIoTextPlaceStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "0,-375,0,-375"
+blo "0,-375"
+tm "WireNameMgr"
+)
+)
+)
+defaultSignal (Wire
+shape (OrthoPolyLine
+va (VaSet
+vasetType 3
+)
+pts [
+"0,0"
+"0,0"
+]
+)
+ss 0
+es 0
+sat 32
+eat 32
+st 0
+sf 1
+si 0
+tg (WTG
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "0,0,1900,1000"
+st "sig0"
+blo "0,800"
+tm "WireNameMgr"
+)
+)
+)
+defaultBus (Wire
+shape (OrthoPolyLine
+va (VaSet
+vasetType 3
+lineWidth 2
+)
+pts [
+"0,0"
+"0,0"
+]
+)
+ss 0
+es 0
+sat 32
+eat 32
+sty 1
+st 0
+sf 1
+si 0
+tg (WTG
+ps "ConnStartEndStrategy"
+stg "STSignalDisplayStrategy"
+f (Text
+va (VaSet
+)
+xt "0,0,2400,1000"
+st "dbus0"
+blo "0,800"
+tm "WireNameMgr"
+)
+)
+)
+defaultBundle (Bundle
+shape (OrthoPolyLine
+va (VaSet
+vasetType 3
+lineColor "32768,0,0"
+lineWidth 2
+)
+pts [
+"0,0"
+"0,0"
+]
+)
+ss 0
+es 0
+sat 32
+eat 32
+textGroup (BiTextGroup
+ps "ConnStartEndStrategy"
+stg "VerticalLayoutStrategy"
+first (Text
+va (VaSet
+)
+xt "0,0,3000,1000"
+st "bundle0"
+blo "0,800"
+tm "BundleNameMgr"
+)
+second (MLText
+va (VaSet
+)
+xt "0,1000,1000,2000"
+st "()"
+tm "BundleContentsMgr"
+)
+)
+bundleNet &0
+)
+defaultPortMapFrame (PortMapFrame
+ps "PortMapFrameStrategy"
+shape (RectFrame
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "0,0,32768"
+lineWidth 2
+)
+xt "0,0,10000,12000"
+)
+portMapText (BiTextGroup
+ps "BottomRightOffsetStrategy"
+stg "VerticalLayoutStrategy"
+first (MLText
+va (VaSet
+)
+)
+second (MLText
+va (VaSet
+)
+tm "PortMapTextMgr"
+)
+)
+)
+defaultGenFrame (Frame
+shape (RectFrame
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "26368,26368,26368"
+lineStyle 2
+lineWidth 3
+)
+xt "0,0,20000,20000"
+)
+title (TextAssociate
+ps "TopLeftStrategy"
+text (MLText
+va (VaSet
+)
+xt "0,-1100,12600,-100"
+st "g0: FOR i IN 0 TO n GENERATE"
+tm "FrameTitleTextMgr"
+)
+)
+seqNum (FrameSequenceNumber
+ps "TopLeftStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+)
+xt "50,50,1250,1450"
+)
+num (Text
+va (VaSet
+)
+xt "250,250,1050,1250"
+st "1"
+blo "250,1050"
+tm "FrameSeqNumMgr"
+)
+)
+decls (MlTextGroup
+ps "BottomRightOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*210 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "14100,20000,22000,21000"
+st "Frame Declarations"
+blo "14100,20800"
+)
+*211 (MLText
+va (VaSet
+)
+xt "14100,21000,14100,21000"
+tm "BdFrameDeclTextMgr"
+)
+]
+)
+)
+defaultBlockFrame (Frame
+shape (RectFrame
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+lineColor "26368,26368,26368"
+lineStyle 1
+lineWidth 3
+)
+xt "0,0,20000,20000"
+)
+title (TextAssociate
+ps "TopLeftStrategy"
+text (MLText
+va (VaSet
+)
+xt "0,-1100,7400,-100"
+st "b0: BLOCK (guard)"
+tm "FrameTitleTextMgr"
+)
+)
+seqNum (FrameSequenceNumber
+ps "TopLeftStrategy"
+shape (Rectangle
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+)
+xt "50,50,1250,1450"
+)
+num (Text
+va (VaSet
+)
+xt "250,250,1050,1250"
+st "1"
+blo "250,1050"
+tm "FrameSeqNumMgr"
+)
+)
+decls (MlTextGroup
+ps "BottomRightOffsetStrategy"
+stg "VerticalLayoutStrategy"
+textVec [
+*212 (Text
+va (VaSet
+font "Arial,8,1"
+)
+xt "14100,20000,22000,21000"
+st "Frame Declarations"
+blo "14100,20800"
+)
+*213 (MLText
+va (VaSet
+)
+xt "14100,21000,14100,21000"
+tm "BdFrameDeclTextMgr"
+)
+]
+)
+style 3
+)
+defaultSaCptPort (CptPort
+ps "OnEdgeStrategy"
+shape (Triangle
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "0,0,750,750"
+)
+tg (CPTG
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+va (VaSet
+)
+xt "0,750,1800,1750"
+st "Port"
+blo "0,1550"
+)
+)
+thePort (LogicalPort
+decl (Decl
+n "Port"
+t ""
+o 0
+)
+)
+)
+defaultSaCptPortBuffer (CptPort
+ps "OnEdgeStrategy"
+shape (Diamond
+va (VaSet
+vasetType 1
+fg "65535,65535,65535"
+)
+xt "0,0,750,750"
+)
+tg (CPTG
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+va (VaSet
+)
+xt "0,750,1800,1750"
+st "Port"
+blo "0,1550"
+)
+)
+thePort (LogicalPort
+m 3
+decl (Decl
+n "Port"
+t ""
+o 0
+)
+)
+)
+defaultDeclText (MLText
+va (VaSet
+font "Courier New,8,0"
+)
+)
+archDeclarativeBlock (BdArchDeclBlock
+uid 1,0
+stg "BdArchDeclBlockLS"
+declLabel (Text
+uid 2,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "20000,0,25400,1000"
+st "Declarations"
+blo "20000,800"
+)
+portLabel (Text
+uid 3,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "20000,1000,22700,2000"
+st "Ports:"
+blo "20000,1800"
+)
+preUserLabel (Text
+uid 4,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,0,23800,1000"
+st "Pre User:"
+blo "20000,800"
+)
+preUserText (MLText
+uid 5,0
+va (VaSet
+isHidden 1
+font "Courier New,8,0"
+)
+xt "20000,0,20000,0"
+tm "BdDeclarativeTextMgr"
+)
+diagSignalLabel (Text
+uid 6,0
+va (VaSet
+font "Arial,8,1"
+)
+xt "20000,6800,27100,7800"
+st "Diagram Signals:"
+blo "20000,7600"
+)
+postUserLabel (Text
+uid 7,0
+va (VaSet
+isHidden 1
+font "Arial,8,1"
+)
+xt "20000,0,24700,1000"
+st "Post User:"
+blo "20000,800"
+)
+postUserText (MLText
+uid 8,0
+va (VaSet
+isHidden 1
+font "Courier New,8,0"
+)
+xt "20000,0,20000,0"
+tm "BdDeclarativeTextMgr"
+)
+)
+commonDM (CommonDM
+ldm (LogicalDM
+suid 7,0
+usingSuid 1
+emptyRow *214 (LEmptyRow
+)
+uid 54,0
+optionalChildren [
+*215 (RefLabelRowHdr
+)
+*216 (TitleRowHdr
+)
+*217 (FilterRowHdr
+)
+*218 (RefLabelColHdr
+tm "RefLabelColHdrMgr"
+)
+*219 (RowExpandColHdr
+tm "RowExpandColHdrMgr"
+)
+*220 (GroupColHdr
+tm "GroupColHdrMgr"
+)
+*221 (NameColHdr
+tm "BlockDiagramNameColHdrMgr"
+)
+*222 (ModeColHdr
+tm "BlockDiagramModeColHdrMgr"
+)
+*223 (TypeColHdr
+tm "BlockDiagramTypeColHdrMgr"
+)
+*224 (BoundsColHdr
+tm "BlockDiagramBoundsColHdrMgr"
+)
+*225 (InitColHdr
+tm "BlockDiagramInitColHdrMgr"
+)
+*226 (EolColHdr
+tm "BlockDiagramEolColHdrMgr"
+)
+*227 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "m5"
+t "std_logic"
+o 1
+suid 2,0
+)
+)
+uid 448,0
+)
+*228 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "m10"
+t "std_logic"
+o 2
+suid 3,0
+)
+)
+uid 450,0
+)
+*229 (LeafLogPort
+port (LogicalPort
+m 1
+decl (Decl
+n "ep"
+t "std_logic"
+o 3
+suid 4,0
+)
+)
+uid 452,0
+)
+*230 (LeafLogPort
+port (LogicalPort
+m 1
+decl (Decl
+n "d"
+t "std_logic"
+o 4
+suid 5,0
+)
+)
+uid 454,0
+)
+*231 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "clk"
+t "std_logic"
+o 5
+suid 6,0
+)
+)
+uid 456,0
+)
+*232 (LeafLogPort
+port (LogicalPort
+decl (Decl
+n "rst"
+t "std_logic"
+o 6
+suid 7,0
+)
+)
+uid 458,0
+)
+]
+)
+pdm (PhysicalDM
+displayShortBounds 1
+editShortBounds 1
+uid 67,0
+optionalChildren [
+*233 (Sheet
+sheetRow (SheetRow
+headerVa (MVa
+cellColor "49152,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+cellVa (MVa
+cellColor "65535,65535,65535"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+groupVa (MVa
+cellColor "39936,56832,65280"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+emptyMRCItem *234 (MRCItem
+litem &214
+pos 6
+dimension 20
+)
+uid 69,0
+optionalChildren [
+*235 (MRCItem
+litem &215
+pos 0
+dimension 20
+uid 70,0
+)
+*236 (MRCItem
+litem &216
+pos 1
+dimension 23
+uid 71,0
+)
+*237 (MRCItem
+litem &217
+pos 2
+hidden 1
+dimension 20
+uid 72,0
+)
+*238 (MRCItem
+litem &227
+pos 0
+dimension 20
+uid 449,0
+)
+*239 (MRCItem
+litem &228
+pos 1
+dimension 20
+uid 451,0
+)
+*240 (MRCItem
+litem &229
+pos 2
+dimension 20
+uid 453,0
+)
+*241 (MRCItem
+litem &230
+pos 3
+dimension 20
+uid 455,0
+)
+*242 (MRCItem
+litem &231
+pos 4
+dimension 20
+uid 457,0
+)
+*243 (MRCItem
+litem &232
+pos 5
+dimension 20
+uid 459,0
+)
+]
+)
+sheetCol (SheetCol
+propVa (MVa
+cellColor "0,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+textAngle 90
+)
+uid 73,0
+optionalChildren [
+*244 (MRCItem
+litem &218
+pos 0
+dimension 20
+uid 74,0
+)
+*245 (MRCItem
+litem &220
+pos 1
+dimension 50
+uid 75,0
+)
+*246 (MRCItem
+litem &221
+pos 2
+dimension 100
+uid 76,0
+)
+*247 (MRCItem
+litem &222
+pos 3
+dimension 50
+uid 77,0
+)
+*248 (MRCItem
+litem &223
+pos 4
+dimension 100
+uid 78,0
+)
+*249 (MRCItem
+litem &224
+pos 5
+dimension 100
+uid 79,0
+)
+*250 (MRCItem
+litem &225
+pos 6
+dimension 50
+uid 80,0
+)
+*251 (MRCItem
+litem &226
+pos 7
+dimension 80
+uid 81,0
+)
+]
+)
+fixedCol 4
+fixedRow 2
+name "Ports"
+uid 68,0
+vaOverrides [
+]
+)
+]
+)
+uid 53,0
+)
+genericsCommonDM (CommonDM
+ldm (LogicalDM
+emptyRow *252 (LEmptyRow
+)
+uid 83,0
+optionalChildren [
+*253 (RefLabelRowHdr
+)
+*254 (TitleRowHdr
+)
+*255 (FilterRowHdr
+)
+*256 (RefLabelColHdr
+tm "RefLabelColHdrMgr"
+)
+*257 (RowExpandColHdr
+tm "RowExpandColHdrMgr"
+)
+*258 (GroupColHdr
+tm "GroupColHdrMgr"
+)
+*259 (NameColHdr
+tm "GenericNameColHdrMgr"
+)
+*260 (TypeColHdr
+tm "GenericTypeColHdrMgr"
+)
+*261 (InitColHdr
+tm "GenericValueColHdrMgr"
+)
+*262 (PragmaColHdr
+tm "GenericPragmaColHdrMgr"
+)
+*263 (EolColHdr
+tm "GenericEolColHdrMgr"
+)
+]
+)
+pdm (PhysicalDM
+displayShortBounds 1
+editShortBounds 1
+uid 95,0
+optionalChildren [
+*264 (Sheet
+sheetRow (SheetRow
+headerVa (MVa
+cellColor "49152,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+cellVa (MVa
+cellColor "65535,65535,65535"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+groupVa (MVa
+cellColor "39936,56832,65280"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+)
+emptyMRCItem *265 (MRCItem
+litem &252
+pos 0
+dimension 20
+)
+uid 97,0
+optionalChildren [
+*266 (MRCItem
+litem &253
+pos 0
+dimension 20
+uid 98,0
+)
+*267 (MRCItem
+litem &254
+pos 1
+dimension 23
+uid 99,0
+)
+*268 (MRCItem
+litem &255
+pos 2
+hidden 1
+dimension 20
+uid 100,0
+)
+]
+)
+sheetCol (SheetCol
+propVa (MVa
+cellColor "0,49152,49152"
+fontColor "0,0,0"
+font "Tahoma,10,0"
+textAngle 90
+)
+uid 101,0
+optionalChildren [
+*269 (MRCItem
+litem &256
+pos 0
+dimension 20
+uid 102,0
+)
+*270 (MRCItem
+litem &258
+pos 1
+dimension 50
+uid 103,0
+)
+*271 (MRCItem
+litem &259
+pos 2
+dimension 100
+uid 104,0
+)
+*272 (MRCItem
+litem &260
+pos 3
+dimension 100
+uid 105,0
+)
+*273 (MRCItem
+litem &261
+pos 4
+dimension 50
+uid 106,0
+)
+*274 (MRCItem
+litem &262
+pos 5
+dimension 50
+uid 107,0
+)
+*275 (MRCItem
+litem &263
+pos 6
+dimension 80
+uid 108,0
+)
+]
+)
+fixedCol 3
+fixedRow 2
+name "Ports"
+uid 96,0
+vaOverrides [
+]
+)
+]
+)
+uid 82,0
+type 1
+)
+activeModelName "BlockDiag"
+)

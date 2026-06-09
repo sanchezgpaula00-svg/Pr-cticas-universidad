@@ -1,0 +1,201 @@
+;**************************************************
+; Practica 1: Realizacion de Subrutinas. Operaciones con 32 bits
+; Paula Sanchez Gomez
+; Grado en Ingenieria de Computadores
+; 20/03/2022
+;**************************************************
+;
+;-----FICHERO SFR -----------
+;
+	.list off
+	.include sfr.inc
+	.list on
+;
+;
+;----- Definicion de simbolos ------- Placa 3DKM16C/62PU ---------------
+;
+VramTOP .equ 000400h ; inicio RAM
+VramEND .equ 007D00h ; final RAM
+VprogTOP .equ 0A0000h ; inicio ROM
+Vvector		.equ	0FFFDCh		; inicio tabla de interrupciones fija
+Vintbase	.equ	0FA000h		; inicio tabla de interrupciones variable
+VIstack		.equ	007CFFh		; puntero de pila (SP)
+SB_base		.equ	000380h		; direccion base de SB
+;
+;;----- area de datos RAM ----------------------------------------
+;
+.section memoriadatos, data
+.org VramTOP
+lenght .equ 10 ; Longitud del área
+block1: .BLKB length ; Área fuente de transferencia
+block2: .BLKB length ; Área destino de transferencia
+;
+;----- area de código ROM/Flash --------------------------------
+;
+.section programa, code
+.org VprogTOP
+;
+;----- Limpieza de la RAM -------------------------------
+;
+reset:
+	mov.w	#0,R0						; 0 clear
+	mov.w	#(VramEND+1-VramTOP)/2,R3	; number of times
+	mov.w	#VramTOP,A1					; start address
+	sstr.w
+
+	bset	PD2_0		; activa la salida P2_0 para poder encender el led
+
+;----- Programa principal ----------------------------
+;
+;
+;----PARTE 1: OPERACIONES ARITMETICAS (SIN MEMORIA)-----
+;
+; -- Suma 32 bits --
+;
+main:
+ mov.w #0500h, R0    ; Meto el primer valor en R0
+ mov.w #3000h, R1    ; Meto el segundo valor en R1
+ mov.w #0010h, R2    ; Meto el un valor inmediato
+ mov.w #0001h, R3    ; Meto el un valor inmediato
+
+ add.w R1, R0        ; Sumo R1 más R0 y lo guardo en R0
+ adcf.w R0			 
+ add.w R3, R2        ; Sumo el registro R3 más R2 y guardo en R2
+ jmp resta
+;
+;
+; -- Resta 32 bits --
+;
+resta:
+ mov.w #2000h, R0     ; Meto el primer valor en R0
+ mov.w #1000h, R1     ; Meto el segundo valor en R1
+ mov.w #0010h, R2     ; Meto un valor inmediato
+ mov.w #0005h, R3     ; Meto un cuarto valor inmediato
+
+ sub.w R1, R0         ; Resto el registro R1 menos R0 y guardo en R0
+ sub.w R3, R2         ; Resto el registro R3 menos R2 y guardo en R2
+ jmp comparacion
+ ;
+ ;
+; -- Comparacion --
+;
+comparacion:
+ mov.w #0010h, R0     ; Meto el primer valor a comparar en R0
+ mov.w #0070h, R1     ; Meto el segundo valor a comparar en R1
+
+ mov.w #0080h, R2     ; Meto otro valor a comparar en R2
+ mov.w #0080h, R3     ; Meto otro segundo valor a comparar en R3
+
+ cmp.w R1, R0         ; Comparo el registro R1 con R0
+ jne neq			  ; Si no son iguales salto a 'neq' para hacer otra comparacion
+ bnot	P2_0          ;Si son iguales enciendo un led
+ bnot	P2_0		  ;Apago el led
+ neq:
+ cmp.w R2, R3         ; Comparo el registro R1 con R0
+ jne neq2			  ; Si no son iguales salto a 'neq2'
+ bnot	P2_0          ;Si son iguales enciendo un led
+ bnot	P2_0		  ;Apago el led
+
+ neq2:
+ jmp main2
+;
+;
+;
+;----PARTE 2: OPERACIONES ARITMETICAS (CON MEMORIA)-----
+;
+; -- Suma 32 bits --
+;
+main2:
+ mov.w 0[A0], R0     ; Se carga el registro con el valor de la memoria
+ mov.w 2[A0], R1
+ mov.w 4[A1], R2
+ mov.w 6[A1], R3
+
+ add.w R1, R0        ; Sumo R1 más R0 y lo guardo en R0
+ adcf.w R0			 ; Guardo el acarreo en R2
+ add.w R3, R2        ; Sumo el registro R3 más R2 y guardo en R2
+ jmp resta2
+;
+;
+; -- Resta 32 bits --
+;
+resta2:
+ mov.w 0[A0], R0    ; Se carga el registro con el valor de la memoria
+ mov.w 2[A0], R1
+ mov.w 4[A1], R2
+ mov.w 6[A1], R3
+
+ sub.w R1, R0         ; Resto el registro R1 menos R0 y guardo en R0
+ sub.w R3, R2         ; Resto el registro R3 menos R2 y guardo en R2
+ jmp comparacion2
+ ;
+ 
+; -- Comparacion --
+;
+comparacion2:
+ mov.w 0[A0], R0    ; Se carga el registro con el valor de la memoria
+ mov.w 2[A0], R1
+ mov.w 4[A1], R2
+ mov.w 6[A1], R3
+
+ cmp.w R1, R0         ; Comparo el registro R1 con R0
+ jne neq3			  ; Si no son iguales salto a 'neq' para hacer otra comparacion
+ bnot	P2_0          ; Si son iguales enciendo un led
+ bnot	P2_0		  ; Apago el led
+ neq3:
+ cmp.w R2, R3         ; Comparo el registro R1 con R0
+ jne neq4			  ; Si no son iguales salto a 'neq2'
+ bnot	P2_0          ; Si son iguales enciendo un led
+ bnot	P2_0		  ; Apago el led
+
+ neq4:
+ jmp main3
+;
+;
+;
+;---PARTE 3: CONTAR EL NUMERO DE 'UNOS'----
+;
+;
+main3:    								; Movemos los valores a las posiciones de memoria para poder contarlos
+ mov.w #0010010000101001b, 400h[A0]     ; 5
+ mov.w #0000000000000000b, 402h[A0]     ; 0
+ mov.w #0000000001000000b, 404h[A0]	 	; 1
+ mov.w #0000110000000001b, 406h[A0] 	; 3
+ mov.w #0111111111111111b, 408h[A0]     ; 15
+
+ mov.w #400h, A0						; Iniciamos A0 en la posicion de memoria 400 que es donde empezamos
+ mov.w #0h, R2                          ; Vaciamos R2 para ser nuestro contador de unos
+
+ loop1:									; Creo el bucle para que vaya guardando los unos contados en R2
+ mov.w 0h[A0], R0
+ mov.w #0h, R1         					; Vaciamos R1 para ser nuestro contador para el loop1
+
+ loop2:
+ rolc.w R0                              ; rolc desplaza el codigo a la izquierda incluyendo el acarreo
+ adcf.w R2								; adcf hace una suma del acarreo
+ add.w #1, R1							; Cada vez que encuentra un '1', lo añade a R2
+ cmp.w #16, R1						    ; Ejecuta el bucle 16 veces
+ jne loop2								; Si no son iguales se ejecuta el bucle otra vez
+
+ add.w #2h, A0							; Sumo de 2 en 2 las posiciones de memoria hasta acabar
+ cmp.w A0, 410h							; Comparo los valores hasta llegar a uno vacio
+ jne loop1
+;
+jmp main  								 ; Cuando acabe de contar el programa se acaba y vuelve al main del primer ejercicio
+;
+;
+;---Operaciones con cadena de caracteres (string):----
+;mov.w #length, R3 ; número de transferencias realizadas
+;mov.w #block1 & 0FFFFH, A0 ; bits bajo orden de la dirección fuente
+;mov.b #block1>>16, R1H ; bits alto orden de la dirección fuente
+;mov.w #block2, A1 ; dirección destino
+;smovf.b ; Ejecuta la transferencia de bloques
+
+;----- INTERRUPCIÓN DE RESET (INICIALIZA PC a VprogTOP) -----------------------------------
+;
+	.section	int_reset,romdata
+	.org		Vvector+(8*4)
+	.lword		reset
+;
+;----- Fin del programa ----------------------------
+.end
